@@ -1,0 +1,20 @@
+state = {
+	id = 229
+	name="STATE_229"
+	provinces = {
+		711 4717 4722 5372 5374 
+	}
+	history = {
+		owner = NGA
+		add_core_of = BIA
+		victory_points = { 4722 5 }
+		victory_points = { 5372 3 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	manpower = 3242500
+	buildings_max_level_factor = 1
+	state_category = pastoral
+	local_supplies = 0
+}

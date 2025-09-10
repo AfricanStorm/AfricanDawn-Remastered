@@ -1,0 +1,99 @@
+characters = {
+    JNA_Iyad_Ag_Ghaly = {
+		name = JNA_Iyad_Ag_Ghaly
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/JNA/JNA_Iyad_Ag_Ghaly.dds"
+				small = "gfx/interface/ideas/JNA/JNA_Iyad_Ag_Ghaly.dds"
+			}
+			army = {
+				large = "gfx/leaders/JNA/JNA_Iyad_Ag_Ghaly.png"
+				small = "gfx/interface/ideas/JNA/JNA_Iyad_Ag_Ghaly.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_IYAD_AG_GHALY_DESC"
+			ideology = fundamentalism_subtype_salafism 
+		}
+		field_marshal = {
+			traits = { media_personality war_hero trait_cautious harsh_leader desert_fox }
+			skill = 6
+			attack_skill = 6
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 4
+		}
+	}
+	
+	JNA_Amadou_Koufa  = {
+		name = JNA_Amadou_Koufa
+		portraits = {
+			army = {
+				large = "gfx/leaders/JNA/JNA_Amadou_Koufa.dds"
+				small = "gfx/interface/ideas/JNA/JNA_Amadou_Koufa.dds"
+			}
+		}
+		corps_commander={
+			traits={ ambusher brilliant_strategist desert_fox }
+			skill=4
+			attack_skill=5
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=3
+		}
+	}
+	
+	JNA_Djaffar_Dicko  = {
+		name = JNA_Djaffar_Dicko
+		portraits = {
+			army = {
+				large = "gfx/leaders/JNA/JNA_Djaffar_Dicko.dds"
+				small = "gfx/interface/ideas/JNA/JNA_Djaffar_Dicko.dds"
+			}
+		}
+		corps_commander={
+			traits={ ambusher trait_reckless }
+			skill=2
+			attack_skill=1
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=3
+		}
+	}
+	
+	JNA_Sidane_Ag_Hita = {
+		name = JNA_Sidane_Ag_Hita
+		portraits = {
+			army = {
+				large = "gfx/leaders/JNA/JNA_Sidane_Ag_Hita.dds"
+				small = "gfx/interface/ideas/JNA/JNA_Sidane_Ag_Hita.dds"
+			}
+		}
+		corps_commander={
+			traits={ ambusher inflexible_strategist desert_fox }
+			skill=4
+			attack_skill=5
+			defense_skill=3
+			planning_skill=2
+			logistics_skill=3
+		}
+	}
+	
+	JNA_Abderrahmane_Talha = {
+		name = JNA_Abderrahmane_Talha
+		portraits = {
+			army = {
+				large = "gfx/leaders/JNA/JNA_Abderrahmane_Talha.dds"
+				small = "gfx/interface/ideas/JNA/JNA_Abderrahmane_Talha.dds"
+			}
+		}
+		corps_commander={
+			traits={ ambusher inflexible_strategist desert_fox }
+			skill=4
+			attack_skill=2
+			defense_skill=5
+			planning_skill=1
+			logistics_skill=4
+		}
+	}
+}

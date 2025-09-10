@@ -1,0 +1,64 @@
+add_namespace = AD_NGA
+
+#Восстание Биафры
+country_event = {
+	id = AD_NGA.0
+	title = AD_NGA.0.t
+	desc = AD_NGA.0.d
+	picture = GFX_report_event_hol_cabinet_de_geer
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): event AD_NGR.0" }
+	option = {
+		name = AD_NGA.0.a
+		BIA = {
+			transfer_state = 101
+			set_province_controller = 183
+			set_province_controller = 711
+			set_province_controller = 4715
+			set_province_controller = 4716
+			set_province_controller = 4720
+			set_province_controller = 5370
+			set_province_controller = 5373
+			set_province_controller = 5374
+			declare_war_on = { target = ROOT type = civil_war }
+			add_civil_war_target = ROOT
+			add_ideas = {
+				AD_surrender_limit_spirit_idea
+				AD_lack_of_social_programs
+				AD_our_lands
+			}
+			add_manpower = 14000
+			ROOT = { add_civil_war_target = BIA }
+			load_oob = "BIA_uprising_oob"
+		}
+		add_threat = 0.07
+		set_province_controller = 3774
+		set_province_controller = 5350
+		set_province_controller = 5356
+		set_province_controller = 5361
+		set_province_controller = 5368
+	}
+}
+
+#ИГ-ЗА против БХ
+country_event = {
+	id = AD_NGA.1
+	title = AD_NGA.1.t
+	desc = AD_NGA.1.d
+	picture = GFX_report_event_hol_cabinet_de_geer
+	is_triggered_only = yes
+	immediate = { log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): event AD_NGR.1" }
+	option = {
+		name = AD_NGA.1.a
+		remove_ideas = ISW_BH_conflict
+		random_list = {
+			50 = {
+				kill_country_leader = yes
+				promote_character = ISW_Abubakar_Shekau  
+			}
+			50 = {
+				retire_character = ISW_Abubakar_Shekau
+			}
+		}
+	}
+}

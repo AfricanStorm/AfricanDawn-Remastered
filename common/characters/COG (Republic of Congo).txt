@@ -1,0 +1,15 @@
+characters = {
+	COG_Denis_Sassou_Nguesso = {
+		name = COG_Denis_Sassou_Nguesso
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COG/COG_Denis_Sassou_Nguesso.dds"
+				small = "gfx/interface/ideas/COG/COG_Denis_Sassou_Nguesso.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_DENIS_SASSOU_NGUESSO_DESC"
+			ideology = social_democracy_subtype_african_socialism
+		}
+	}
+}

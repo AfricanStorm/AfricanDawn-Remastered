@@ -1,0 +1,14 @@
+characters = {
+	CSM_Provisional_Government = {
+		name = CSM_Provisional_Government
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CSM/CSM_Provisional_Government.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_CSM_PROVISIONAL_GOVERNMENT_DESC"
+			ideology = centrism_subtype_right_wing_populism
+		}
+	}
+}

@@ -1,0 +1,26 @@
+characters = {
+	GAT_Ali_Kanna_Sulayman = {
+		name = GAT_Ali_Kanna_Sulayman
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GAT/GAT_Ali_Kanna_Sulayman.dds"
+				small = "gfx/interface/ideas/GAT/GAT_Ali_Kanna_Sulayman.dds"
+			}
+			army = {
+				large = "gfx/leaders/GAT/GAT_Ali_Kanna_Sulayman.dds"
+				small = "gfx/interface/ideas/GAT/GAT_Ali_Kanna_Sulayman.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_ALI_KANA_SULAYMAN_DESC"
+			ideology = centrism_subtype_irregular_organization
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+}

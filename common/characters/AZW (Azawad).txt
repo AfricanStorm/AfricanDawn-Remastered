@@ -1,0 +1,71 @@
+characters = {
+    AZW_Bilal_Ag_Acherif = {
+		name = AZW_Bilal_Ag_Acherif
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZW/AZW_Bilal_Ag_Acherif.dds"
+				small = "gfx/interface/ideas/AZW/AZW_Bilal_Ag_Acherif.dds"
+			}
+			army = {
+				large = "gfx/leaders/AZW/AZW_Bilal_Ag_Acherif.dds"
+				small = "gfx/interface/ideas/AZW/AZW_Bilal_Ag_Acherif.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_BILAL_AG_ACHERIF_DESC"
+			ideology = centrism_subtype_irregular_organization
+		}
+		field_marshal = {
+			traits = { media_personality infantry_officer war_hero desert_fox }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 4
+			logistics_skill = 4
+		}
+	}
+
+	AZW_Mohamed_Ag_Najem = {
+		name = AZW_Mohamed_Ag_Najem
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_4.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+			}
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_4.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+			}
+		}
+		corps_commander = {
+			traits = { career_officer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 3
+		}
+	}
+
+	AZW_Inkinane_Ag_Attaher = {
+		name = AZW_Inkinane_Ag_Attaher
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/AZW/AZW_Inkinane_Ag_Attaher.dds"
+				small = "gfx/interface/ideas/AZW/AZW_Inkinane_Ag_Attaher.dds"
+			}
+			army = {
+				large = "gfx/leaders/AZW/AZW_Inkinane_Ag_Attaher.dds"
+				small = "gfx/interface/ideas/AZW/AZW_Inkinane_Ag_Attaher.dds"
+			}
+		}
+		corps_commander={
+			traits={ camouflage_expert }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=2
+		}
+	}
+}

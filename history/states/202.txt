@@ -1,0 +1,26 @@
+state = {
+	id = 202
+	name = "STATE_202"
+	provinces = {
+		936 3693 5319 
+	}
+	resources = {
+		oil = 4
+	}
+	history = {
+		owner = UNS
+		add_core_of = SUD
+		add_core_of = SSD
+		add_core_of = UNS
+		#add_contested_owner = SSD
+		#set_demilitarized_zone = yes
+		victory_points = { 5319 5 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower = 55000
+	buildings_max_level_factor = 1
+	state_category = town
+	local_supplies = 0
+}

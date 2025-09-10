@@ -1,0 +1,19 @@
+capital = 202
+# set_oob = "UNS_oob"
+
+set_technology = {
+	Rifle_pizods = 1
+	AK_tech = 1
+}
+
+recruit_character = UNS_Security_Council
+set_politics = { ruling_party = centrism elections_allowed = no }
+
+set_popularities = {
+	centrism = 100
+}
+
+set_convoys = 3
+starting_train_buffer = 5
+
+set_research_slots = 2

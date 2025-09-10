@@ -1,0 +1,15 @@
+characters = {
+	RUS_Yunus-bek_Yevkurov = {
+		name = RUS_Yunus-bek_Yevkurov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/RUS/RUS_Yunus-bek_Yevkurov.dds"
+				small = "gfx/interface/ideas/RUS/RUS_Yunus-bek_Yevkurov.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_RUS_YUNUS-BEK_YEVKUROV_DESC"
+			ideology = centrism_subtype_right_wing_populism
+		}
+	}
+}

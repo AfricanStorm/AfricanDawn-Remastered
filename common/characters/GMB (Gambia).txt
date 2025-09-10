@@ -1,0 +1,15 @@
+characters = {
+	GMB_Adama_Barrow = {
+		name = GMB_Adama_Barrow
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GMB/GMB_Adama_Barrow.dds"
+				small = "gfx/interface/ideas/GMB/GMB_Adama_Barrow.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_ADAMA_BARROW_DESC"
+			ideology = centrism_subtype_right_wing_populism
+		}
+	}
+}

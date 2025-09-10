@@ -1,0 +1,29 @@
+state = {
+	id = 102
+	name = "STATE_102"
+	provinces = {
+		41 363 576 2278 2642 2839 3758 4723 4724 4727 4732 4807 5382 5383 5385 5388
+	}
+	resources = {
+		oil = 16
+		steel = 4
+	}
+	history = {
+		owner = NGA
+		add_core_of = NGA
+		add_core_of = BNI
+		victory_points = { 2839 5 }
+		victory_points = { 4807 10 }
+		victory_points = { 4723 3 }
+		victory_points = { 4732 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			air_base = 1
+		}
+	}
+	manpower = 10886100 
+	buildings_max_level_factor = 1
+	state_category = rural
+	local_supplies = 0
+}

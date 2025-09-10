@@ -1,0 +1,45 @@
+capital = 13
+set_oob = "CMR_oob"
+set_air_oob = "CMR_air_oob"
+
+set_technology = {
+	Rifle_pizods = 1
+	AK_tech = 1
+	handmade_atgm_tech = 1
+	modern_camouflage_tech = 1
+	handmade_manpads_tech = 1
+	handmade_artillery_tech = 1
+	howitzer_d30_tech = 1
+	handmade_manpads_tech = 1
+	manpads_strela_tech = 1
+	basic_train = 1
+	tech_specnaz = 1
+	tech_support = 1
+	tech_ifv_1  = 1
+	tech_mrap  = 1
+}
+
+recruit_character = CMR_Paul_Biya
+recruit_character = CMR_Tiokap_Pierre_Loti
+recruit_character = CMR_Mpans_Ndjem_Michel
+recruit_character = CMR_Ezoo_Mvondo_Simon
+recruit_character = CMR_Kodji_Jacob
+recruit_character = CMR_Nka_Valere
+recruit_character = CMR_Ndjonkep_Mehomy_Frederic
+recruit_character = CMR_Bouba_Dobekreo
+set_politics = { ruling_party = centrism elections_allowed = no }
+
+set_popularities = {
+	centrism = 99
+	social_democracy = 1
+}
+
+set_variable = { AD_fog_source_of_power = 1 }
+set_variable = { AD_fog_power_structure = 0 }
+
+set_convoys = 3
+starting_train_buffer = 5
+
+set_research_slots = 2
+set_stability = 0.3
+set_war_support = -0.33

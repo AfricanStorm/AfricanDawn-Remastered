@@ -1,0 +1,22 @@
+state = {
+	id = 211
+	name = "STATE_211"
+	provinces = {
+		46 201 705 775 1995 2203 2393 2448 2549 2589 5302 5303 5305 
+	}
+	history = {
+		owner = SSD
+		add_core_of = SSD
+		victory_points = { 201 3 }
+		victory_points = { 705 3 }
+		victory_points = { 1995 5 }
+		victory_points = { 5305 2 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower = 650140
+	buildings_max_level_factor = 1
+	state_category = pastoral
+	local_supplies = 0
+}

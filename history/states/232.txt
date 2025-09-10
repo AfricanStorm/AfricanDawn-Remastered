@@ -1,0 +1,21 @@
+state = {
+	id = 232
+	name = "STATE_232"
+	provinces = {
+		183 4712 4814 5359 5364 5366 5367 5370 
+	}
+	history = {
+		owner = NGA
+		add_core_of = BIA
+		victory_points = { 183 3 }
+		victory_points = { 5366 5 }
+		victory_points = { 4814 3 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	manpower = 5459300
+	buildings_max_level_factor = 1
+	state_category = rural
+	local_supplies = 0
+}

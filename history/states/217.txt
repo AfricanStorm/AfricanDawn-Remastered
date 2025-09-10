@@ -1,0 +1,22 @@
+state = {
+	id = 217
+	name = "STATE_217"
+	provinces = {
+		919 5287 5288 5290 5294 5295 
+	}
+	resources = {
+		oil = 4
+	}
+	history = {
+		owner = SSD
+		add_core_of = SSD
+		victory_points = { 5290 3 }
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	manpower = 192937
+	buildings_max_level_factor = 1
+	state_category = pastoral
+	local_supplies = 0
+}

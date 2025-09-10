@@ -1,0 +1,28 @@
+characters = {
+	BRD_Pierre_Nkurunziza = {
+		name = BRD_Pierre_Nkurunziza
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRD/BRD_Pierre_Nkurunziza.dds"
+				small = "gfx/interface/ideas/BRD/BRD_Pierre_Nkurunziza.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_PIERRE_NKURUNZIZA_DESC"
+			ideology = social_democracy_subtype_social_democracy
+		}
+	}
+	BRD_Evariste_Ndayishimiye = {
+		name = BRD_Evariste_Ndayishimiye
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BRD/BRD_Evariste_Ndayishimiye.dds"
+				small = "gfx/interface/ideas/BRD/BRD_Evariste_Ndayishimiye.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_EVARISTE_NDAYISHIMIYE_DESC"
+			ideology = social_democracy_subtype_social_democracy
+		}
+	}
+}

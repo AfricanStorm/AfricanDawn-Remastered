@@ -1,0 +1,141 @@
+characters = {
+	CMR_Paul_Biya = {
+		name = CMR_Paul_Biya
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CMR/CMR_Paul_Biya.dds"
+				small = "gfx/interface/ideas/CMR/CMR_Paul_Biya.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_PAUL_BIYA_DESC"
+			ideology = centrism_subtype_anocracy
+		}
+	}
+
+	CMR_Tiokap_Pierre_Loti = {
+		name = CMR_Tiokap_Pierre_Loti
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer jungle_rat }
+			skill=2
+			attack_skill=1
+			defense_skill=3
+			planning_skill=1
+			logistics_skill=3
+		}
+	}
+
+	CMR_Mpans_Ndjem_Michel = {
+		name = CMR_Mpans_Ndjem_Michel
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ harsh_leader }
+			skill=1
+			attack_skill=1
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=1
+		}
+	}
+	
+	CMR_Ezoo_Mvondo_Simon = {
+		name = CMR_Ezoo_Mvondo_Simon
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_3.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ trait_reckless }
+			skill=1
+			attack_skill=1
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=1
+		}
+	}
+	
+	CMR_Kodji_Jacob = {
+		name = CMR_Kodji_Jacob
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_4.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ trait_reckless }
+			skill=2
+			attack_skill=2
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=2
+		}
+	}
+	
+	CMR_Nka_Valere = {
+		name = CMR_Nka_Valere
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_5.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_5_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ ranger }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=2
+		}
+	}
+	
+	CMR_Ndjonkep_Mehomy_Frederic = {
+		name = CMR_Ndjonkep_Mehomy_Frederic
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_6.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_6_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ organizer }
+			skill=1
+			attack_skill=1
+			defense_skill=2
+			planning_skill=1
+			logistics_skill=1
+		}
+	}
+	
+	CMR_Bouba_Dobekreo = {
+		name = CMR_Bouba_Dobekreo
+		portraits = {
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
+		}
+		corps_commander={
+			traits={ brilliant_strategist }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=2
+			logistics_skill=1
+		}
+	}
+}

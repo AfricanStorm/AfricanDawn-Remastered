@@ -1,0 +1,15 @@
+characters = {
+	EGY_Abdel_Fattah_el_Sisi = {
+		name = EGY_Abdel_Fattah_el_Sisi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/EGY/EGY_Abdel_Fattah_el_Sisi.dds"
+				small = "gfx/interface/ideas/EGY/EGY_Abdel_Fattah_el_Sisi.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_ABDEL_FATTAH_EL_SISI_DESC"
+			ideology = centrism_subtype_anocracy
+		}
+	}
+}

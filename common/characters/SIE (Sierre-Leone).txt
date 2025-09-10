@@ -1,0 +1,15 @@
+characters = {
+	SIE_Julius_Maada_Bio = {
+		name = SIE_Julius_Maada_Bio
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIE/SIE_Julius_Maada_Bio.dds"
+				small = "gfx/interface/ideas/SIE/SIE_Julius_Maada_Bio.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_JULIUS_MAADA_BIO_VAZ_DESC"
+			ideology = centrism_subtype_right_wing_populism
+		}
+	}
+}

@@ -1,0 +1,257 @@
+capital = 36
+#set_oob = "SSD_oob"
+
+set_technology = {
+	Rifle_pizods = 1
+	AK_tech = 1
+}
+
+recruit_character = SSD_Salva_Kiir_Mayardit
+set_politics = { ruling_party = social_democracy elections_allowed = no }
+
+set_popularities = {
+	social_democracy = 99
+	centrism = 1
+}
+
+set_variable = { AD_fog_source_of_power = 0 }
+set_variable = { AD_fog_power_structure = 0 }
+
+set_convoys = 3
+starting_train_buffer = 5
+
+set_research_slots = 2
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_nuer_white_army
+	set_popularities = { centrism = 100 }
+	set_politics = { ruling_party = centrism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Kang_Makane
+	promote_character = SSD_Kang_Makane
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 217
+	#set_oob = "NWA_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_south_sudan_opposition_alliance
+	set_popularities = { centrism = 100 }
+	set_politics = { ruling_party = centrism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Gabriel_Changson_Chang
+	promote_character = SSD_Gabriel_Changson_Chang
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 216
+	set_province_controller = 2546
+	set_province_controller = 5308
+	set_province_controller = 5315
+	SSD = {
+		set_province_controller = 268
+		set_province_controller = 375
+		set_province_controller = 1434
+		set_province_controller = 1879
+		set_province_controller = 2880
+		set_province_controller = 5272
+		set_province_controller = 5273
+		set_province_controller = 5282
+		set_province_controller = 5283
+	}
+	#set_oob = "SOA_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_justice_and_equality_movement
+	set_popularities = { conservatism = 100 }
+	set_politics = { ruling_party = conservatism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Gibril_Ibrahim
+	promote_character = SSD_Gibril_Ibrahim
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 211
+	SSD = {
+		set_province_controller = 46
+		set_province_controller = 201
+		set_province_controller = 705
+		set_province_controller = 775
+		set_province_controller = 1995
+		set_province_controller = 2203
+		set_province_controller = 2393
+		set_province_controller = 2448
+		set_province_controller = 2549
+		set_province_controller = 2589
+		set_province_controller = 5303
+	}
+	#set_oob = "JEM_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_south_sudan_united_front
+	set_popularities = { conservatism = 100 }
+	set_politics = { ruling_party = conservatism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Thomas_Cirillo_Swaka
+	promote_character = SSD_Thomas_Cirillo_Swaka
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 209
+	set_province_controller = 5254
+	set_province_controller = 5256
+	set_province_controller = 5261
+	set_province_controller = 5258
+	SSD = {
+		set_province_controller = 48
+		set_province_controller = 1253
+		set_province_controller = 2210
+		set_province_controller = 3712
+		set_province_controller = 5237
+		set_province_controller = 5297
+		set_province_controller = 5299
+		set_province_controller = 5310
+		set_province_controller = 5316
+	}
+	#set_oob = "SUF_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_sudan_people_liberation_movement_in_opposition
+	set_popularities = { social_democracy = 100 }
+	set_politics = { ruling_party = social_democracy elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Riek_Machar
+	promote_character = SSD_Riek_Machar
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 218
+	set_province_controller = 559
+	set_province_controller = 617
+	set_province_controller = 1151
+	set_province_controller = 1292
+	set_province_controller = 1389
+	set_province_controller = 1472
+	set_province_controller = 1627
+	set_province_controller = 1796
+	set_province_controller = 1989
+	set_province_controller = 2296
+	set_province_controller = 2724
+	set_province_controller = 3771
+	set_province_controller = 5259
+	set_province_controller = 5263
+	set_province_controller = 5265
+	set_province_controller = 5267
+	set_province_controller = 5270
+	set_province_controller = 5271
+	set_province_controller = 5285
+	set_province_controller = 5286
+	set_province_controller = 5289
+	set_province_controller = 5298
+	set_province_controller = 5301
+	set_province_controller = 5304
+	set_province_controller = 5306
+	set_province_controller = 5314
+	set_province_controller = 5327
+	SSD = {
+		set_province_controller = 1501
+	}
+	#set_oob = "SPL_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+create_dynamic_country = {
+	original_tag = SSD
+	copy_tag = SSD
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = SSD_shilluk_agwelek
+	set_popularities = { centrism = 100 }
+	set_politics = { ruling_party = centrism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	recruit_character = SSD_Simon_Gatwech
+	recruit_character = SSD_John_Uliny
+	promote_character = SSD_John_Uliny
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+	}
+	
+	transfer_state = 221
+	SSD = {
+		set_province_controller = 2738
+	}
+	SPL = {
+		set_province_controller = 5317
+	}
+	#set_oob = "SAK_oob"
+	declare_war_on = { target = SSD type = civil_war }
+	add_civil_war_target = SSD
+	SSD = { add_civil_war_target = PREV }
+}
+
+SAK = {
+	SPL = { add_civil_war_target = PREV }
+	declare_war_on = { target = SPL type = civil_war }
+}

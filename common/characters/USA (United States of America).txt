@@ -1,0 +1,25 @@
+characters = {
+	USA_Michael_Langley = {
+		name = USA_Michael_Langley
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/USA_Michael_Langley.dds"
+				small = "gfx/interface/ideas/USA/USA_Michael_Langley.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_USA_MICHAEL_LANGLEY_DESC"
+			ideology = centrism_subtype_right_wing_populism
+		}
+	}
+	
+	USA_Stephen_Townsend = {
+		name = USA_Stephen_Townsend
+		portraits = {
+			army = {
+				large = "gfx/leaders/USA/USA_Stephen_Townsend.dds"
+				small = "gfx/interface/ideas/USA/USA_Stephen_Townsend.dds"
+			}
+		}
+	}
+}

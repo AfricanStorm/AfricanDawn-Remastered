@@ -1,0 +1,28 @@
+state = {
+	id = 210
+	name = "STATE_210"
+	provinces = {
+		170 466 1039 1769 2168 2431 2730 2830 3710 3714 5298 5301 5306 5314 5318 5320 5325 
+	}
+	resources = {
+		oil = 40
+	}
+	history = {
+		owner = SSD
+		add_core_of = SSD
+		victory_points = { 466 5 }
+		victory_points = { 2730 2 }
+		victory_points = { 2830 3 }
+		victory_points = { 3710 3 }
+		victory_points = { 5298 2 }
+		victory_points = { 5306 2 }
+		victory_points = { 5325 3 }
+		buildings = {
+			infrastructure = 2
+		}
+	}
+	manpower = 1229876
+	buildings_max_level_factor = 1
+	state_category = rural
+	local_supplies = 0
+}

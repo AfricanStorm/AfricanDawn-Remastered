@@ -1,0 +1,28 @@
+state = {
+	id = 30
+	name = "STATE_30"
+	provinces = {
+		157 385 395 507 733 828 876 1179 1353 1639 1688 1805 2410 2680 2802 3070 3078 3142 3160 5241 5242 5244 5245 
+	}
+	resources = {
+		steel = 4
+		chromium = 4
+		gold = 8
+	}
+	history = {
+		owner = KEN
+		add_core_of = KEN
+		victory_points = { 1353 10 }
+		victory_points = { 1805 3 }
+		victory_points = { 3078 3 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+			arms_factory = 1
+		}
+	}
+	manpower = 10006805
+	buildings_max_level_factor = 1
+	state_category = town
+	local_supplies = 0
+}

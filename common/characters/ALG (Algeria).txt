@@ -1,0 +1,15 @@
+characters = {
+	ALG_Abdelmadjid_Tebboune = {
+		name = ALG_Abdelmadjid_Tebboune
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALG/ALG_Abdelmadjid_Tebboune.dds"
+				small = "gfx/interface/ideas/ALG/ALG_Abdelmadjid_Tebboune.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_Abdelmadjid_Tebboune_DESC"
+			ideology = social_democracy_subtype_social_democracy
+		}
+	}
+}

@@ -1,0 +1,28 @@
+state = {
+	id = 36
+	name = "STATE_36"
+	provinces = {
+		480 612 816 1989 2314 2705 2724 3233 5254 5255 5256 5258 5260 5262 5266 5269 5328
+	}
+	history = {
+		owner = SSD
+		add_core_of = SSD
+		victory_points = { 1989 3 }
+		victory_points = { 2314 3 }
+		victory_points = { 2724 3 }
+		victory_points = { 5255 3 }
+		victory_points = { 5256 3 }
+		victory_points = { 5260 3 }
+		victory_points = { 5262 15 }
+		victory_points = { 5269 3 }
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
+		}
+	}
+	manpower = 1103592
+	buildings_max_level_factor = 1
+	state_category = town
+	local_supplies = 0
+}

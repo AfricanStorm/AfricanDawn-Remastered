@@ -1,0 +1,119 @@
+characters = {
+	SSD_Salva_Kiir_Mayardit = {
+		name = SSD_Salva_Kiir_Mayardit
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Salva_Kiir_Mayardit.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Salva_Kiir_Mayardit.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_SALVA_KIIR_MAYARDIT_DESC"
+			ideology = social_democracy_subtype_social_democracy
+		}
+	}
+	SSD_Gabriel_Changson_Chang = {
+		name = SSD_Gabriel_Changson_Chang
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Gabriel_Changson_Chang.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Gabriel_Changson_Chang.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_GABRIEL_CHANGSON_CHANG_DESC"
+			ideology = centrism_subtype_centrism
+		}
+	}
+	SSD_Gibril_Ibrahim = {
+		name = SSD_Gibril_Ibrahim
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Gibril_Ibrahim.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Gibril_Ibrahim.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_GIBRIL_IBRAHIM_DESC"
+			ideology = conservatism_subtype_islamic_democracy
+		}
+	}
+	SSD_John_Uliny = {
+		name = SSD_John_Uliny
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_John_Uliny.dds"
+				small = "gfx/interface/ideas/SSD/SSD_John_Uliny.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_JOHN_ULINY_DESC"
+			ideology = centrism_subtype_tribalism
+		}
+	}
+	SSD_Kang_Makane = {
+		name = SSD_Kang_Makane
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Kang_Makane.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Kang_Makane.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_KANG_MAKANE_DESC"
+			ideology = centrism_subtype_tribalism
+		}
+	}
+	SSD_Riek_Machar = {
+		name = SSD_Riek_Machar
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Riek_Machar.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Riek_Machar.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_RIEK_MACHAR_DESC"
+			ideology = social_democracy_subtype_social_democracy
+		}
+	}
+	SSD_Simon_Gatwech = {
+		name = SSD_Simon_Gatwech
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Simon_Gatwech.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Simon_Gatwech.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_SIMON_GATWECH_DESC"
+			ideology = centrism_subtype_tribalism
+		}
+	}
+	SSD_Stephen_Buay_Rolnyang = {
+		name = SSD_Stephen_Buay_Rolnyang
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Stephen_Buay_Rolnyang.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Stephen_Buay_Rolnyang.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_STEPHEN_BUAY_ROLNYANG_DESC"
+			ideology = conservatism_subtype_conservatism
+		}
+	}
+	SSD_Thomas_Cirillo_Swaka = {
+		name = SSD_Thomas_Cirillo_Swaka
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SSD/SSD_Thomas_Cirillo_Swaka.dds"
+				small = "gfx/interface/ideas/SSD/SSD_Thomas_Cirillo_Swaka.dds"
+			}
+		}
+		country_leader = {
+			desc = "POLITICS_THOMAS_CIRILLO_SWAKA_DESC"
+			ideology = conservatism_subtype_conservatism
+		}
+	}
+}
