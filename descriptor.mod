@@ -1,4 +1,4 @@
-name="Kursach-Geologia"
+name="African Dawn - Remastered"
 tags={
 	"Map"
 	"Utilities"
