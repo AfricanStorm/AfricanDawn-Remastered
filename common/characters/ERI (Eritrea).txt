@@ -1,10 +1,13 @@
 characters = {
+
 	ERI_Isaias_Afwerki = {
 		name = ERI_Isaias_Afwerki
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ERI/ERI_Isaias_Afwerki.dds"
-				small = "gfx/interface/ideas/ERI/ERI_Isaias_Afwerki.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

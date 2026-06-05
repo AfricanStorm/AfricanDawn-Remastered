@@ -88,7 +88,7 @@ guiTypes = {
 			quadTextureSprite = "instagram"
 			position = { x = 300 y = 11 }
 			pdx_tooltip = ""		
-			web_link = "https://github.com/African-Dawn-Remaster-Team/african-dawn-remastered"			
+			web_link = "https://www.instagram.com/hearts_of_iron_pdx"			
 		}
 		
 		#buttonType =

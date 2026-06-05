@@ -396,82 +396,82 @@ spriteTypes = {
 		name = "GFX_80_MLC"
 		texturefile = "gfx/interface/gui/CAR/80_MLC.dds"
 	}
-	###UPC###
+	###CAP###
 	spriteType = {
-		name = "GFX_23_UPC"
-		texturefile = "gfx/interface/gui/CAR/23_UPC.dds"
+		name = "GFX_23_CAP"
+		texturefile = "gfx/interface/gui/CAR/23_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_38_UPC"
-		texturefile = "gfx/interface/gui/CAR/38_UPC.dds"
+		name = "GFX_38_CAP"
+		texturefile = "gfx/interface/gui/CAR/38_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_39_UPC"
-		texturefile = "gfx/interface/gui/CAR/39_UPC.dds"
+		name = "GFX_39_CAP"
+		texturefile = "gfx/interface/gui/CAR/39_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_43_UPC"
-		texturefile = "gfx/interface/gui/CAR/43_UPC.dds"
+		name = "GFX_43_CAP"
+		texturefile = "gfx/interface/gui/CAR/43_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_44_UPC"
-		texturefile = "gfx/interface/gui/CAR/44_UPC.dds"
+		name = "GFX_44_CAP"
+		texturefile = "gfx/interface/gui/CAR/44_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_45_UPC"
-		texturefile = "gfx/interface/gui/CAR/45_UPC.dds"
+		name = "GFX_45_CAP"
+		texturefile = "gfx/interface/gui/CAR/45_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_46_UPC"
-		texturefile = "gfx/interface/gui/CAR/46_UPC.dds"
+		name = "GFX_46_CAP"
+		texturefile = "gfx/interface/gui/CAR/46_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_47_UPC"
-		texturefile = "gfx/interface/gui/CAR/47_UPC.dds"
+		name = "GFX_47_CAP"
+		texturefile = "gfx/interface/gui/CAR/47_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_48_UPC"
-		texturefile = "gfx/interface/gui/CAR/48_UPC.dds"
+		name = "GFX_48_CAP"
+		texturefile = "gfx/interface/gui/CAR/48_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_49_UPC"
-		texturefile = "gfx/interface/gui/CAR/49_UPC.dds"
+		name = "GFX_49_CAP"
+		texturefile = "gfx/interface/gui/CAR/49_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_50_UPC"
-		texturefile = "gfx/interface/gui/CAR/50_UPC.dds"
+		name = "GFX_50_CAP"
+		texturefile = "gfx/interface/gui/CAR/50_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_51_UPC"
-		texturefile = "gfx/interface/gui/CAR/51_UPC.dds"
+		name = "GFX_51_CAP"
+		texturefile = "gfx/interface/gui/CAR/51_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_53_UPC"
-		texturefile = "gfx/interface/gui/CAR/53_UPC.dds"
+		name = "GFX_53_CAP"
+		texturefile = "gfx/interface/gui/CAR/53_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_54_UPC"
-		texturefile = "gfx/interface/gui/CAR/54_UPC.dds"
+		name = "GFX_54_CAP"
+		texturefile = "gfx/interface/gui/CAR/54_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_56_UPC"
-		texturefile = "gfx/interface/gui/CAR/56_UPC.dds"
+		name = "GFX_56_CAP"
+		texturefile = "gfx/interface/gui/CAR/56_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_60_UPC"
-		texturefile = "gfx/interface/gui/CAR/60_UPC.dds"
+		name = "GFX_60_CAP"
+		texturefile = "gfx/interface/gui/CAR/60_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_76_UPC"
-		texturefile = "gfx/interface/gui/CAR/76_UPC.dds"
+		name = "GFX_76_CAP"
+		texturefile = "gfx/interface/gui/CAR/76_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_78_UPC"
-		texturefile = "gfx/interface/gui/CAR/78_UPC.dds"
+		name = "GFX_78_CAP"
+		texturefile = "gfx/interface/gui/CAR/78_CAP.dds"
 	}
 	spriteType = {
-		name = "GFX_80_UPC"
-		texturefile = "gfx/interface/gui/CAR/80_UPC.dds"
+		name = "GFX_80_CAP"
+		texturefile = "gfx/interface/gui/CAR/80_CAP.dds"
 	}
 	###MPC###
 	spriteType = {

@@ -4,11 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ISS/ISS_Adnan_Abu_Walid_al_Sahrawi.dds"
-				small = "gfx/interface/ideas/ISS/ISS_Adnan_Abu_Walid_al_Sahrawi.dds"
 			}
 			army = {
 				large = "gfx/leaders/ISS/ISS_Adnan_Abu_Walid_al_Sahrawi.dds"
-				small = "gfx/interface/ideas/ISS/ISS_Adnan_Abu_Walid_al_Sahrawi.dds"
 			}
 		}
 		country_leader = {

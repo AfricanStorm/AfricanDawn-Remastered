@@ -1,48 +1,63 @@
 ﻿l_english:
- #People's Democratic Republic of Algeria
- ALG_Abdelmadjid_Tebboune: "Abdelmadjid Tebboune"
- #Republic of Benin
- BNN_Patrice_Talon: "Patrice Talon"
- #Burkina Faso
- BFA_Roch_Christian_Kabore: "Roch Christian Kabore"
- POLITICS_ROCH_CHRISTIAN_KABORE_DESC: "Roch Marc Christian Kaboré — an experienced politician and President of Burkina Faso who strives to strengthen democratic institutions and stabilize the country after a period of political turmoil. A member of the political elite, Kaboré began his career as an ally of former President Blaise Compaoré but later distanced himself, becoming a symbol of democratic change. His agenda focuses on combating corruption, improving governance, and developing the economy, especially in rural areas. Kaboré advocates for social justice and has sought to attract investments to create jobs and improve infrastructure.\n\nHowever, his rule has been overshadowed by the growing threat of terrorism in the Sahel region, which has become the main challenge for his administration. Kaboré emphasized strengthening security through cooperation with international partners, including France and the G5 Sahel countries. Despite these efforts, his government has been criticized for insufficient effectiveness in countering jihadists and for the slow pace of economic reforms."
- BFA_Paul_Henri_Sandaogo_Damiba: "Paul-Henri Sandaogo Damiba"
- BFA_Ibrahim_Traore: "Ibrahim Traore"
- BFA_Eddie_Komboigo: "Eddie Komboigo"
- BFA_Zephirin_Diabre: "Zephirin Diabre"
- BFA_Serj_Bambara: "Serj Bambara"
- BFA_Thomas_Sawadogo: "Thomas Sawadogo"
- BFA_David_Kabre: "David Kabre"
- BFA_Kiswendsida_Farouk_Azaria_Tobouan: "Kiswendsida Farouk Azaria Tobouan"
- BFA_Moussa_Diallo: "Moussa Diallo"
- BFA_Celestin_Simpore: "Celestin Simpore"
- #Gabonese Republic
- GAB_Ali_Bongo_Ondimba: "Ali Bongo Ondimba"
- GAB_Brice_Oligui_Nguema: "Brice Oligui Nguema"
- #Republic of The Gambia
+ #EQG
+ EQG_Teodoro_Obiang_Nguema_Mbasogo: "Teodoro Obiang Nguema Mbasogo"
+ POLITICS_TEODORO_OBIANG_NGUEMA_MBASOGO_DESC: "The rule of Teodoro Obiang Nguema Mbasogo brought significant changes to Equatorial Guinea, especially economically. After coming to power, he facilitated the discovery of major oil fields in the 1990s, which significantly increased the country's revenues. These funds were directed toward infrastructure development, including the construction of roads, schools, hospitals, and improvements in urban living conditions. Equatorial Guinea's economy became one of the fastest-growing in Africa, making the country an important player in the global oil market.\n\nIn addition to economic reforms, Obiang achieved relative stability after the brutal regime of his predecessor. He maintained order and national unity while working to improve the country's international relations. The government invested in education and healthcare, which helped increase literacy rates and access to medical services. Stability and abundant resources helped Equatorial Guinea become more significant in regional and international politics."
+ EQG_Severo_Moto: "Severo Moto"
+ EQG_Andres_Esono_Ondo: "Andres Esono Ondo"
+ EQG_Gabriel_Nse_Obiang: "Gabriel Nse Obiang"
+ EQG_Teodoro_Biyogo_Nsue_Okomo: "Teodoro Biyogo Nsue Okomo"
+ EQG_Victoriano_Bibang_Nsue_Okomo: "Victoriano Bibang Nsue Okomo"
+ EQG_Juan_Olo_Mbah_Nseng: "Juan Olo Mbah Nseng"
+ EQG_Armengol_Ondo_Ngema: "Armengol Ondo Ngema"
+ EQG_Antonio_Oburu_Ondo: "Antonio Oburu Ondo"
+ EQG_Teodoro_Nguema_Obiang_Manga: "Teodoro Nguema Obiang Manga"
+ EQG_Gabriel_Mbanga_Obiang_Lima: "Gabriel Mbanga Obiang Lima"
+ 
+ #GMB
  GMB_Adama_Barrow: "Adama Barrow"
- #Republic of Ghana
- GHA_Nana_Addo_Dankwa_Akufo_Addo: "Nana Akufo-Addo"
- GHA_John_Dramani_Mahama: "John Dramani Mahama"
- WTL_Provisional_Government: "Provisional Government"
- #Republic of Guinea
+ 
+ #SEN
+ SEN_Maki_Sall: "Macky Sall"
+ SEN_Bassirou_Diomaye_Faye: "Bassirou Diomaye Faye"
+ 
+ #CSM
+ CSM_Provisional_Government: "Provisional Government"
+ 
+ #WSR
+ WSR_Brahim_Ghali: "Brahim Ghali"
+ 
+ #SOM
+ SOM_Mohamed_Abdullahi_Mohamed: "Mohamed Abdullahi Mohamed"
+ SOM_Hassan_Sheikh_Mohamud: "Hassan Sheikh Mohamud"
+ 
+ #GNB
+ GNB_Jose_Mario_Vaz: "Jose Mario Vaz"
+ 
+ #SIE
+ SIE_Julius_Maada_Bio: "Julius Maada Bio"
+ 
+ #GNA
  GNA_Alpha_Conde: "Alpha Kone"
  GNA_Mamady_Doumbouya: "Mamady Doumbouy"
- #Republic of Guinea-Bissau
- GNB_Jose_Mario_Vaz: "Jose Mario Vaz"
- GNB_Umaro_Sissoco_Embalo: "Umaro Sissoco Embalo"
- GNB_Victor_Tchongo: "Victor Tchongo"
- #Republic of Djibouti
- DJI_Ismail_Omar_Guelleh: "Ismail Omar Guelleh"
- #Democratic Republic of the Congo
- DRC_Felix_Tshisekedi: "Felix Tshisekedi"
- DRC_Musa_Baluku: "Musa Baluku"
- DRC_Tseni_Adrionzi_Raymond: "Tseni Adrionzi Raymond"
- #Arab Republic of Egypt
- EGY_Abdel_Fattah_el_Sisi: "Abdel Fattah el-Sisi"
- #Kingdom of Spain
- SPA_Pedro_Sanchez: "Pedro Sanchez"
- #Republic of Cameroon
+ 
+ #LIB
+ LIB_George_Weah: "George Weah"
+ LIB_Joseph_Boakai: "Joseph Boakai"
+ 
+ #IVO
+ IVO_Alassane_Dramane_Ouattara: "Alassane Ouattara"
+ 
+ #GHA
+ GHA_Nana_Addo_Dankwa_Akufo_Addo: "Nana Akufo-Addo"
+ GHA_John_Dramani_Mahama: "John Dramani Mahama"
+
+ #WTL
+ WTL_Provisional_Government: "Provisional Government"
+ 
+ #TOG
+ TOG_Faure_Essozimna_Gnassingbe: "Faure Essozimna Gnassingbe"
+ 
+ #CMR
  CMR_Paul_Biya: "Paul Biya"
  CMR_Tiokap_Pierre_Loti: "Tiokap Pierre Loti"
  CMR_Mpans_Ndjem_Michel: "Mpans Ndjem Michel"
@@ -51,130 +66,133 @@
  CMR_Nka_Valere: "Nka Valere"
  CMR_Ndjonkep_Mehomy_Frederic: "Ndjonkep Mehomy Frederic"
  CMR_Bouba_Dobekreo: "Bouba Dobekreo"
+    
+ #AMB
  AMB_Ngong_Emmanuel: "Ngong Emmanuel"
  AMB_General_No_Pity: "Clement Mbashi"
  AMB_Benedict_Nwana_Kuah: "Benedict Nwana Kuah"
  AMB_Desmond_Koa: "Desmond Koa"
- #Republic of Kenya
- KEN_Uhuru_Kenyatta: "Uhuru Kenyatta"
- KEN_William_Ruto: "William Ruto"
- #Republic of the Congo
- COG_Denis_Sassou_Nguesso: "Denis Sassou Nguesso"
- #Islamic State – Sahel Province
- ISS_Adnan_Abu_Walid_al_Sahrawi: "Adnan Abu Walid al-Sahrawi"
- ISS_Abou_al_Bara_al_Sahraoui: "Abou al-Bara al-Sahraoui"
- ISS_Abdulaziz_Mahwaz_Al_Jamal: "Abdulaziz Mahwaz Al-Jamal"
- ISS_Ibrahim_Doundou_Chefou: "Ibrahim Doundou Chefou"
- ISS_Abu_Huzeifa: "Abu Huzeifa"
- #Republic of Cote d'Ivoire
- IVO_Alassane_Dramane_Ouattara: "Alassane Ouattara"
- #Jama'at Nasr al-Islam wal-Muslimin
+    
+ #NGA
+ NGA_Muhammadu_Buhari: "Muhammadu Buhari"
+ NGA_Bola_Tinubu: "Bola Tinubu"
+ 
+ #ISW
+ ISW_Abu_Musab_Umar_Al_Barnawi: "Abu Musab al-Barnawi"
+ ISW_Abubakar_Shekau: "Abubakar Shekau"
+ 
+ #BIA
+ BIA_Nnamdi_Kanu: "Nnamdi Kanu"
+ 
+ #TUN
+ TUN_Kais_Saied: "Kais Saied"
+ 
+ #MLI
+ MLI_Ibrahim_Boubacar_Keita: "Ibrahim Boubacar Keïta"
+ MLI_Boubou_Cisse: "Boubou Cisse"
+ MLI_Assimi_Goita: "Assimi Goita"
+ 
+ #AZW
+ AZW_Bilal_Ag_Acherif: "Bilalb Ag Acherif"
+ AZW_Mohamed_Ag_Najem: "Mohamed Ag Najem"
+ AZW_Inkinane_Ag_Attaher: "Inkinane Ag Attaher"
+ 
+ #GTI
+ GTI_El_Hadj_Ag_Gamou: "El Hadj Ag Gamou"
+ GTI_Fahad_Ag_Almahmoud: "Fahad Ag Almahmoud"
+ 
+ #JNA
  JNA_Iyad_Ag_Ghaly: "Iyad Ag Ghaly"
  JNA_Amadou_Koufa: "Amadou Koufa"
  JNA_Djaffar_Dicko: "Djaffar Dicko"
  JNA_Sidane_Ag_Hita: "Sidane Ag Hita"
  JNA_Abderrahmane_Talha: "Abderrahmane Talha"
  JNA_Mokhtar_Belmokhtar: "Mokhtar Belmokhtar"
- #Republic of Liberia
- LIB_George_Weah: "George Weah"
- LIB_Joseph_Boakai: "Joseph Boakai"
- #State of Libya
+ 
+ #ISS
+ ISS_Adnan_Abu_Walid_al_Sahrawi: "Adnan Abu Walid al-Sahrawi"
+ ISS_Abdulaziz_Mahwaz_Al_Jamal: "Abdulaziz Mahwaz Al-Jamal"
+ ISS_Ibrahim_Doundou_Chefou: "Ibrahim Doundou Chefou"
+ ISS_Abu_Huzeifa: "Abu Huzeifa"
+ 
+ #BNN 
+ BNN_Patrice_Talon: "Patrice Talon"
+ 
+ #LBY
  LBY_Mohamed_al_Menfi: "Mohamed al-Menfi"
  LBY_Khalifa_Haftar: "Khalifa Haftar"
  LBY_Fayez_al_Sarraj: "Fayez al-Sarraj"
  LBY_Issa_Abdel_Majid_Mansur: "Issa Abdel Majid Mansur"
+
+ #GAT
  GAT_Ali_Kanna_Sulayman: "Ali Kanna Sulayman"
- #Republic of Mali
- MLI_Ibrahim_Boubacar_Keita: "Ibrahim Boubacar Keïta"
- POLITICS_IBRAHIM_BOUBACAR_KEITA_DESC: "Ibrahim Boubacar Keïta, an experienced politician and President of Mali, strives to maintain stability in the country despite growing domestic and external challenges. His determination and connections with the political elite help him retain power, but increasing public discontent and pressure from opposition forces limit his opportunities."
- MLI_Boubou_Cisse: "Boubou Cisse"
- MLI_Assimi_Goita: "Assimi Goita"
- MLI_Amadu_Sankare: "Amadu Sankare"
- MLI_Tyemoko_Sangare: "Tyemoko Sangare"
- MLI_Mahmud_Dikko: "Mahmud Dikko"
- MLI_Bubu_Sisse: "Bubu Sisse"
- MLI_Moctar_Ouane: "Moctar Ouane"
- MLI_Shogel_Maiga: "Shogel Maiga"
- MLI_Suleiman_Dukure: "Suleiman Dukure"
- MLI_Tyebile_Drame: "Tyebile Drame"
- MLI_Abdulai_Diop: "Abdulai Diop"
- MLI_Aliu_Badara_Diallo: "Aliu Badara Diallo"
- MLI_Fatumate_Nafo_Traore: "Fatumate Nafo Traore"
- MLI_Mamadu_Kamara: "Mamadu Kamara"
- MLI_Imam_Mahmud_Dikko: "Imam Mahmud Dikko"
- MLI_Aminata_Traore: "Aminata Traore"
- MLI_Sadio_Camara: "Sadio Camara"
- MLI_Oumar_Diarra: "Oumar Diarra"
- MLI_Keba_Sangare: "Keba Sangare"
- MLI_Abdoulaye_Coulibaly: "Abdoulaye Coulibaly"
- MLI_Ismael_Wague: "Ismael Wague"
- AZW_Bilal_Ag_Acherif: "Bilal Ag Acherif"
- AZW_Mohamed_Ag_Najem: "Mohamed Ag Najem"
- AZW_Inkinane_Ag_Attaher: "Inkinane Ag Attaher"
- GTI_El_Hadj_Ag_Gamou: "El Hadj Ag Gamou"
- GTI_Fahad_Ag_Almahmoud: "Fahad Ag Almahmoud"
- #Kingdom of Morocco
- MOR_Mohammed_VI: "Mohammed VI"
- #Islamic Republic of Mauritania
+ 
+ #MRT
  MRT_Mohamed_Ould_Ghazouani: "Mohamed Ould Ghazouani"
- #Republic of Niger
- NGR_Mahamadou_Issoufou: "Mahamadou Issoufou"
- POLITICS_MAHAMADOU_ISSOUFOU_DESC: "Mahamadou Issoufou — Nigerien politician and statesman who served as President of Niger from 2011. Born in 1952, Issoufou began his political career in the 1970s, becoming a key opposition figure during the period of authoritarian rule. He is the founder and leader of the Nigerien Party for Democracy and Socialism (PNDS-Tarayya), which plays a significant role in the country's political life.\n\nIssoufou came to power following his victory in the 2011 elections, which marked an important step in Niger's democratization. His tenure was characterized by efforts to combat poverty, develop infrastructure, and strengthen security amid the threat of terrorism in the Sahel region. However, his presidency was also marred by criticism over restrictions on freedom of speech and political repression."
- NGR_Mohamed_Bazoum: "Mohamed Bazoum"
- NGR_Abdourahamane_Tchiani: "Abdourahamane Tchiani"
- NGR_Mahamane_Usmane: "Mahamane Usmane"
- NGR_Abdou_Sidikou_Issa: "Abdou Sidikou Issa"
- NGR_Mamane_Sani_Kiaou: "Mamane Sani Kiaou"
- NGR_Mohamed_Toumba: "Mohamed Toumba"
- NGR_Amadou_Abdramane: "Amadou Abdramane"
- NGR_Moussa_Salaou_Barmou: "Moussa Salaou Barmou"
- NGR_Salifou_Mody: "Salifou Mody"
- #Federal Republic of Nigeria
- NGA_Muhammadu_Buhari: "Muhammadu Buhari"
- NGA_Bola_Tinubu: "Bola Tinubu"
- BIA_Provisional_Government: "Provisional Government"
- BIA_Nnamdi_Kanu: "Nnamdi Kanu"
- BIA_Simon_Ekpa: "Simon Ekpa"
- ISW_Abu_Musab_Umar_Al_Barnawi: "Abu Musab al-Barnawi"
- ISW_Abubakar_Shekau: "Abubakar Shekau"
- #Russian Federation
- RUS_Yunus-bek_Yevkurov: "Yunus-bek Yevkurov"
- #Democratic Republic of Sao Tome and Principe
+ 
+ #MOR
+ MOR_Mohammed_VI: "Mohammed VI"
+ 
+ #CHA
+ CHA_Idriss_Deby: "Idriss Deby"
+ CHA_Mahamat_Deby: "Mahamat Deby"
+ CHA_Mahamat_Mahdi_Ali: "Mahamat Mahdi Ali"
+ 
+ #ALG
+ ALG_Abdelmadjid_Tebboune: "Abdelmadjid Tebboune"
+ 
+ #SNT
  SNT_Evaristo_Carvalho: "Evaristo Carvalho"
  SNT_Carlos_Vila_Nova: "Carlos Vila Nova"
- SNT_Arlecio_Costa: "Arlecio Costa"
- #Sahrawi Arab Democratic Republic
- WSR_Brahim_Ghali: "Brahim Ghali"
- #Republic of Senegal
- SEN_Maki_Sall: "Macky Sall"
- SEN_Bassirou_Diomaye_Faye: "Bassirou Diomaye Faye"
- CSM_Provisional_Government: "Provisional Government"
- #Federal Republic of Somalia
- SOM_Mohamed_Abdullahi_Mohamed: "Mohamed Abdullahi Mohamed"
- SOM_Hassan_Sheikh_Mohamud: "Hassan Sheikh Mohamud"
- #United States of America
- USA_Michael_Langley: "Michael Langley"
- USA_Stephen_Townsend: "Stephen Townsend"
- #Republic of Sudan
- SUD_Abdel_Fattah_al_Burhan: "Abdel Fattah al-Burhan"
- SUD_Hemetti: "Mohamed Hamdan Dagalo"
- #Republic of Sierra Leone
- SIE_Julius_Maada_Bio: "Julius Maada Bio"
- #Togolese Republic
- TOG_Faure_Essozimna_Gnassingbe: "Faure Essozimna Gnassingbe"
- #Republic of Tunisia
- TUN_Kais_Saied: "Kais Saied"
- #Republic of Turkey
- TUR_Hulusi_Akar: "Hulusi Akar"
- #Republic of Uganda
+ 
+ #GAB
+ GAB_Ali_Bongo_Ondimba: "Ali Bongo Ondimba"
+ GAB_Brice_Oligui_Nguema: "Brice Oligui Nguema"
+ 
+ #COG
+ COG_Denis_Sassou_Nguesso: "Denis Sassou Nguesso"
+ 
+ #DRC
+ DRC_Felix_Tshisekedi: "Felix Tshisekedi"
+ DRC_Musa_Baluku: "Musa Baluku"
+ DRC_Tseni_Adrionzi_Raymond: "Tseni Adrionzi Raymond"
+ 
+ #UGA
  UGA_Yoweri_Museveni: "Yoweri Museveni"
  UGA_Joseph_Kony: "Joseph Kony"
  UGA_Doctor_Achaye: "Doctor Achaye"
- #United Nations
- UNS_Security_Council: "Security Council"
- #French Republic
- FRA_Ianni_Pascal: "Ianni Pascal"
- #Central African Republic
+ 
+ #KEN
+ KEN_Uhuru_Kenyatta: "Uhuru Kenyatta"
+ KEN_William_Ruto: "William Ruto"
+ 
+ #DJI
+ DJI_Ismail_Omar_Guelleh: "Ismail Omar Guelleh"
+ 
+ #ETH
+ ETH_Abiy_Ahmed: "Abiy Ahmed Ali"
+
+ #TIG
+ TIG_Debretsion_Gebremichael: "Debretsion Gebremichael"
+ 
+ #ERI
+ ERI_Isaias_Afwerki: "Isaias Afwerki"
+ 
+ #SSD
+ SSD_Salva_Kiir_Mayardit: "Salva Kiir Mayardit"
+ 
+ #SUD
+ SUD_Abdel_Fattah_al_Burhan: "Abdel Fattah al-Burhan"
+ SUD_Hemetti: "Mohamed Hamdan Dagalo"
+ 
+ #EGY
+ EGY_Abdel_Fattah_el_Sisi: "Abdel Fattah el-Sisi"
+ 
+ #NGR
+ NGR_Mohamed_Bazoum: "Mohamed Bazoum"
+ NGR_Abdourahamane_Tchiani: "Abdourahamane Tchiani"
+ 
+ #CAR
  CAR_Faustin_Archange_Touadera: "Faustin-Archange Touadera"
  CAR_Francois_Bozize: "Francois Bozize"
  CAR_Anicet_Georges_Dologuele: "Anicet-Georges Dologuele"
@@ -194,52 +212,55 @@
  CAR_Abdou_Aziz_Fall: "Abdou Aziz Fall"
  CAR_General_Liman: "General Liman"
  CAR_Gilles_Potolot: "Gilles Potolot"
+    
+ #FPR
+ CAR_Noureddine_Adam: "Noureddine Adam"
+ CAR_Abdoulaye_Hissene: "Abdoulaye Hissene"
+    
+ #RPR
+ CAR_Zakaria_Damane: "Zakaria Damane"
+    
+ #MLC
+ CAR_Abakar_Sabone: "Abakar Sabone"
+    
+ #RRR
+ CAR_Bi_Sidi_Souleymane: "Sidi Souleymane"
+ CAR_Doborodje_Goska: "Doborodje Goska"
+    
+ #CAP
+ CAR_Ali_Darassa: "Ali Darassa Mahamat"
+ CAR_Abakar_Amadou: "Abakar Amadou"
+ CAR_Ibrahim_Garga: "Ibrahim Garga"
+    
+ #ABK
  CAR_Maxime_Mokom: "Maxim Mokom"
  CAR_Bienvenue_Nguiambi: "Bienvenue Nguiambi"
  CAR_Dimitri_Ayoloma: "Dimitri Ayoloma"
  CAR_Marcel_Ndale: "Marcel Ndale"
- CAR_Ali_Darassa: "Ali Darassa Mahamat"
- CAR_Abakar_Amadou: "Abakar Amadou"
- CAR_Ibrahim_Garga: "Ibrahim Garga"
- CAR_Abakar_Sabone: "Abakar Sabone"
- CAR_Mohammed_Adam: "Mohammed Adam"
+    
+ #MPC
  CAR_Mahamat_Al_Khatim: "Mahamat Al-Khatim"
  CAR_Ahmat_Bahar: "Ahmat Bahar"
- CAR_Zakaria_Damane: "Zakaria Damane"
- CAR_Noureddine_Adam: "Noureddine Adam"
- CAR_Abdoulaye_Hissene: "Abdoulaye Hissene"
- CAR_Bi_Sidi_Souleymane: "Sidi Souleymane"
- CAR_Doborodje_Goska: "Doborodje Goska"
- #Republic of Chad
- CHA_Idriss_Deby: "Idriss Deby"
- CHA_Mahamat_Deby: "Mahamat Deby"
- CHA_Mahamat_Mahdi_Ali: "Mahamat Mahdi Ali"
- CHA_Rachid_Mahamat_Tahir: "Rachid Mahamat Tahir"
- #State of Eritrea
- ERI_Isaias_Afwerki: "Isaias Afwerki"
- #Federal Democratic Republic of Ethiopia
- ETH_Abiy_Ahmed: "Abiy Ahmed Ali"
- TIG_Debretsion_Gebremichael: "Debretsion Gebremichael"
- #Republic of Equatorial Guinea
- EQG_Teodoro_Obiang_Nguema_Mbasogo: "Teodoro Obiang Nguema Mbasogo"
- POLITICS_TEODORO_OBIANG_NGUEMA_MBASOGO_DESC: "The rule of Teodoro Obiang Nguema Mbasogo brought significant changes to Equatorial Guinea, especially economically. After coming to power, he facilitated the discovery of major oil fields in the 1990s, which significantly increased the country's revenues. These funds were directed toward infrastructure development, including the construction of roads, schools, hospitals, and improvements in urban living conditions. Equatorial Guinea's economy became one of the fastest-growing in Africa, making the country an important player in the global oil market.\n\nIn addition to economic reforms, Obiang achieved relative stability after the brutal regime of his predecessor. He maintained order and national unity while working to improve the country's international relations. The government invested in education and healthcare, which helped increase literacy rates and access to medical services. Stability and abundant resources helped Equatorial Guinea become more significant in regional and international politics."
- EQG_Severo_Moto: "Severo Moto"
- EQG_Andres_Esono_Ondo: "Andres Esono Ondo"
- EQG_Gabriel_Nse_Obiang: "Gabriel Nse Obiang"
- EQG_Teodoro_Biyogo_Nsue_Okomo: "Teodoro Biyogo Nsue Okomo"
- EQG_Victoriano_Bibang_Nsue_Okomo: "Victoriano Bibang Nsue Okomo"
- EQG_Juan_Olo_Mbah_Nseng: "Juan Olo Mbah Nseng"
- EQG_Armengol_Ondo_Ngema: "Armengol Ondo Ngema"
- EQG_Antonio_Oburu_Ondo: "Antonio Oburu Ondo"
- EQG_Teodoro_Nguema_Obiang_Manga: "Teodoro Nguema Obiang Manga"
- EQG_Gabriel_Mbanga_Obiang_Lima: "Gabriel Mbanga Obiang Lima"
- #Republic of South Sudan
- SSD_Salva_Kiir_Mayardit: "Salva Kiir Mayardit"
- SSD_Gabriel_Changson_Chang: "Gabriel Changson Chang"
- SSD_Gibril_Ibrahim: "Gibril Ibrahim"
- SSD_John_Uliny: "John Uliny"
- SSD_Kang_Makane: "Kang Makane"
- SSD_Riek_Machar: "Riek Machar"
- SSD_Simon_Gatwech: "Simon Gatwech"
- SSD_Stephen_Buay_Rolnyang: "Stephen Buay Rolnyang"
- SSD_Thomas_Cirillo_Swaka: "Thomas Cirillo Swaka"
+    
+ #MSA
+ CAR_Mohammed_Adam: "Mohammed Adam"
+
+ #BFA
+ BFA_Roch_Christian_Kabore: "Roch Christian Kabore"
+ BFA_Paul_Henri_Sandaogo_Damiba: "Paul-Henri Sandaogo Damiba"
+ BFA_Ibrahim_Traore: "Ibrahim Traore"
+
+ #FRA
+ FRA_Ianni_Pascal: "Ianni Pascal"
+
+ #USA
+ USA_Michael_Langley: "Michael Langley"
+
+ #RUS
+ RUS_Yunus-bek_Yevkurov: "Yunus-bek Yevkurov"
+
+ #TUR
+ TUR_Hulusi_Akar: "Hulusi Akar"
+
+ #SPA
+ SPA_Pedro_Sanchez: "Pedro Sanchez"

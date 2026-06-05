@@ -178,7 +178,7 @@
     
     AD_france_superiority_var_tt: "Влияние §YФранции§! изменится на $RIGHT|=+0%$, что даст:"
     AD_russia_superiority_var_tt: "Влияние §YРоссии§! изменится на $RIGHT|=+0%$, что даст:"
-    AD_fo_position_discount_effect_tt: " стоимость [RUS.GetFlag]§Hроссийск.§! техники изменится на: $RUS_DISC$;\n стоимость [FRA.GetFlag]§Hфранцузск.§! техники изменится на: $FRA_DISC$."
+    AD_fo_position_discount_effect_tt: " Стоимость [RUS.GetFlag]§Hроссийск.§! техники изменена на: $RUS_DISC$;\n Стоимость [FRA.GetFlag]§Hфранцузск.§! техники изменена на: $FRA_DISC$."
     AD_market_discount_RUS_tt: "[?rus_discount|-=%1]"
     AD_market_discount_FRA_tt: "[?fra_discount|-=%1]"
     AD_russia_superiority_greater_than_or_equals_tt: "Влияние §YРоссии§! больше или равно [?AD_russia_superiority_temp_var|0Y%]"

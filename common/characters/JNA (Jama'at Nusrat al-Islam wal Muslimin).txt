@@ -4,11 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/JNA/JNA_Iyad_Ag_Ghaly.dds"
-				small = "gfx/interface/ideas/JNA/JNA_Iyad_Ag_Ghaly.dds"
 			}
 			army = {
 				large = "gfx/leaders/JNA/JNA_Iyad_Ag_Ghaly.png"
-				small = "gfx/interface/ideas/JNA/JNA_Iyad_Ag_Ghaly.dds"
 			}
 		}
 		country_leader = {
@@ -16,7 +14,7 @@ characters = {
 			ideology = fundamentalism_subtype_salafism 
 		}
 		field_marshal = {
-			traits = { media_personality war_hero trait_cautious harsh_leader desert_fox }
+			traits = { media_personality war_hero trait_cautious harsh_leader master_of_desert_warfare }
 			skill = 6
 			attack_skill = 6
 			defense_skill = 3
@@ -28,9 +26,13 @@ characters = {
 	JNA_Amadou_Koufa  = {
 		name = JNA_Amadou_Koufa
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/JNA/JNA_Amadou_Koufa.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/JNA/JNA_Amadou_Koufa.dds"
-				small = "gfx/interface/ideas/JNA/JNA_Amadou_Koufa.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
 			}
 		}
 		corps_commander={
@@ -46,9 +48,13 @@ characters = {
 	JNA_Djaffar_Dicko  = {
 		name = JNA_Djaffar_Dicko
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/JNA/JNA_Djaffar_Dicko.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/JNA/JNA_Djaffar_Dicko.dds"
-				small = "gfx/interface/ideas/JNA/JNA_Djaffar_Dicko.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
 		}
 		corps_commander={
@@ -64,13 +70,17 @@ characters = {
 	JNA_Sidane_Ag_Hita = {
 		name = JNA_Sidane_Ag_Hita
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/JNA/JNA_Sidane_Ag_Hita.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/JNA/JNA_Sidane_Ag_Hita.dds"
-				small = "gfx/interface/ideas/JNA/JNA_Sidane_Ag_Hita.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
 			}
 		}
 		corps_commander={
-			traits={ ambusher inflexible_strategist desert_fox }
+			traits={ ambusher inflexible_strategist master_of_desert_warfare }
 			skill=4
 			attack_skill=5
 			defense_skill=3
@@ -82,13 +92,17 @@ characters = {
 	JNA_Abderrahmane_Talha = {
 		name = JNA_Abderrahmane_Talha
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/JNA/JNA_Abderrahmane_Talha.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/JNA/JNA_Abderrahmane_Talha.dds"
-				small = "gfx/interface/ideas/JNA/JNA_Abderrahmane_Talha.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
 			}
 		}
 		corps_commander={
-			traits={ ambusher inflexible_strategist desert_fox }
+			traits={ ambusher inflexible_strategist master_of_desert_warfare }
 			skill=4
 			attack_skill=2
 			defense_skill=5

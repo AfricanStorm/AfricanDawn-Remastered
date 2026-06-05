@@ -1,38 +1,4 @@
 ﻿l_english:
- #People's Democratic Republic of Algeria
- STATE_18: "Algeria"
- STATE_161: "Bеchar"
- STATE_162: "Tamanrasset"
- STATE_163: "Oran"
- STATE_164: "Annaba"
- #Republic of Benin
- STATE_11: "Porto-Novo"
- #Burkina Faso
- STATE_10: "Ouagadougou"
- STATE_121: "Ouahigouya"
- STATE_122: "Fada N'gourma"
- STATE_123: "Bobo-Dioulasso"
- #Gabonese Republic
- STATE_26: "Woleu-Ntem"
- STATE_70: "Mbanie"
- STATE_71: "Estuary"
- STATE_72: "Ogooue-Ivindo"
- #Republic of The Gambia
- STATE_1: "Banjul"
- #Republic of Ghana
- STATE_8: "Tamale"
- STATE_93: "Ho"
- STATE_94: "Greater Accra"
- STATE_95: "Ashanti"
- #Republic of Guinea
- STATE_4: "Conakry"
- STATE_96: "Nzerekore"
- STATE_97: "Faranah"
- STATE_98: "Labe"
- #Republic of Guinea-Bissau
- STATE_3: "Bissau"
- #Republic of Djibouti
- STATE_32: "Djibouti"
  #Democratic Republic of Congo
  STATE_28: "Northern Ubangi"
  STATE_61: "Southern Ubangi"
@@ -45,148 +11,24 @@
  STATE_68: "Upper Uele"
  STATE_69: "Lower Uele"
  STATE_196: "Garamba National Park"
- #Arab Republic of Egypt
- STATE_35: "Egypt"
- #Kingdom of Spain
- STATE_142: "Ceuta and Melilla"
- #Republic of Cameroon
- STATE_13: "Yaounde"
- STATE_81: "Maroua"
- STATE_82: "Bamenda"
- STATE_83: "Bertoua"
- STATE_84: "Garoua"
- STATE_85: "Ebolowa"
- STATE_86: "Bafoussam"
- STATE_87: "Douala"
- STATE_88: "Ngaoundere"
- #Republic of Kenya
- STATE_30: "Eldoret"
- STATE_203: "Kaiemothia"
- STATE_204: "Lokomarinyang"
- STATE_205: "Mandera"
- STATE_206: "Marsabit"
- STATE_207: "Kakamega"
- #People's Republic of China
- #Republic of the Congo
+ STATE_197: "Kamango"
+ STATE_198: "Bunia"
+ #Equatorial Guinea
+ STATE_24: "Rio Muni"
+ STATE_40: "Bioko"
+ STATE_73: "Corisco"
+ #Gabon
+ STATE_26: "Woleu-Ntem"
+ STATE_70: "Mbanie"
+ STATE_71: "Estuary"
+ STATE_72: "Ogooue-Ivindo"
+ #Sao Tome and Principe
+ STATE_25: "Sao Tome"
+ STATE_41: "Principe"
+ #Congo
  STATE_27: "Sangha"
  STATE_42: "Likouala"
  STATE_74: "Western Cuvette"
- #Republic of Cote d'Ivoire
- STATE_7: "Yamoussoukro"
- STATE_99: "Sassandra"
- STATE_100: "Bouake"
- #Republic of Liberia
- STATE_6: "Monrovia"
- #State of Libya
- STATE_21: "Tripoli"
- STATE_145: "Benghazi"
- STATE_146: "Al Butnan"
- STATE_147: "Al Wahat"
- STATE_148: "Ma'tan as-Sarra"
- STATE_149: "Al Jawf"
- STATE_150: "Qatrun"
- STATE_151: "Murzuk"
- STATE_152: "Ghat"
- STATE_153: "Wadi al Hayaa"
- STATE_154: "Sabha"
- STATE_155: "Wadi al Shatii"
- STATE_156: "Al Jufra"
- STATE_157: "Sirte"
- STATE_158: "Nalut"
- STATE_159: "Jabal al Gharbi"
- STATE_160: "Misrata"
- #Republic of Mali
- STATE_15: "Bamako"
- STATE_124: "Kayes"
- STATE_125: "Sikasso"
- STATE_126: "Ségou"
- STATE_127: "Mopti"
- STATE_128: "Taoudenni"
- STATE_129: "Arawan"
- STATE_130: "Kidal"
- STATE_131: "Tin-Essako"
- STATE_132: "Ménaka"
- STATE_133: "Timbuktu"
- STATE_134: "Gao"
- STATE_135: "Bourem"
- STATE_136: "Takalafa"
- #Kingdom of Morocco
- STATE_17: "Rabat"
- STATE_138: "Dakhla"
- STATE_139: "El Aaiun"
- STATE_140: "Agadir"
- STATE_141: "Meknes"
- #Islamic Republic of Mauritania
- STATE_14: "Nouakchott"
- STATE_113: "Hodh El Gharbi"
- STATE_114: "Assaba"
- STATE_115: "Tiris Zemmour"
- STATE_144: "Mbera Refugee Camp"
- #Republic of the Niger
- STATE_20: "Niamey"
- STATE_116: "Agadez"
- STATE_117: "Diffa"
- STATE_118: "Zinder"
- STATE_119: "Maradi"
- STATE_120: "Tahoua"
- #Federal Republic of Nigeria
- STATE_12: "Minna"
- STATE_101: "Abia"
- STATE_102: "Benin"
- STATE_103: "Oyo"
- STATE_104: "Sokoto"
- STATE_105: "Borno"
- STATE_106: "Adamawa"
- STATE_107: "Bauchi"
- STATE_108: "Kano"
- STATE_109: "Abuja"
- STATE_225: "Bayelsa"
- STATE_226: "Port Harcourt"
- STATE_227: "Akwa Ibom"
- STATE_228: "Cross River"
- STATE_229: "Ebonyi"
- STATE_230: "Enugu"
- STATE_231: "Anambra"
- STATE_232: "Imo"
- STATE_233: "Unyene"
- STATE_234: "Bakassi"
- #Russian Federation
- #Democratic Republic of Sao Tome and Principe
- STATE_25: "Sao Tome"
- STATE_41: "Principe"
- #Sahrawi Arab Democratic Republic
- STATE_16: "La Güera"
- STATE_137: "Tifariti"
- #Republic of Senegal
- STATE_2: "Dakar"
- STATE_90: "Ziguinchor"
- STATE_91: "Tambacounda"
- STATE_92: "Saint-Louis"
- #Federal Republic of Somalia
- STATE_31: "Somalia"
- #United States of America
- #Republic of the Sudan
- STATE_37: "Sudan"
- STATE_77: "Umbelasha"
- STATE_191: "West Sudan"
- STATE_197: "Kafia Kingi"
- STATE_202: "Abyei"
- STATE_208: "Hufrat an Nahas"
- STATE_235: "Diffra"
- #Republic of Sierra Leone
- STATE_5: "Freetown"
- #Togolese Republic
- STATE_9: "Lome"
- #Republic of Tunisia
- STATE_19: "Tunis"
- STATE_143: "Gabes"
- #Republic of Turkey
- #Republic of Uganda
- STATE_29: "Kampala"
- STATE_199: "Gulu"
- STATE_200: "Mbale"
- STATE_201: "Hoima"
- #French Republic
  #Central African Republic
  STATE_23: "Lobaye"
  STATE_38: "Mambere-Kadeï"
@@ -211,6 +53,7 @@
  STATE_60: "Upper Mbomou"
  STATE_75: "Chinko Reserve"
  STATE_76: "Bangui"
+ STATE_77: "Umbelasha"
  STATE_78: "Kabo"
  STATE_79: "Obo"
  STATE_80: "Koui"
@@ -218,51 +61,152 @@
  STATE_193: "Koumboli"
  STATE_194: "Liboua"
  STATE_195: "Bambouti"
- #Republic of Chad
+ STATE_202: "Yemen"
+ #Cameroon
+ STATE_81: "Far North Region"
+ STATE_84: "North Region"
+ STATE_83: "East Region"
+ STATE_13: "Central Region"
+ STATE_85: "South Region"
+ STATE_86: "West Region"
+ STATE_87: "Coastal Region"
+ STATE_82: "Ambazonia"
+ STATE_88: "Adamaoua"
+ #Guinea-Bissau
+ STATE_3: "Guinea-Bissau"
+ #Gambia
+ STATE_1: "Gambia"
+ #Senegal
+ STATE_2: "Dakar"
+ STATE_90: "Casamance"
+ STATE_91: "Tambacounda"
+ STATE_92: "Saint-Louis"
+ #Sierra Leone
+ STATE_5: "Sierra Leone"
+ #Liberia
+ STATE_6: "Liberia"
+ #Benin
+ STATE_11: "Benin"
+ STATE_187: "Potential Military Base"
+ #Togo
+ STATE_9: "Togo"
+ STATE_188: "Potential Military Base"
+ #Ghana
+ STATE_8: "Savannah Region"
+ STATE_93: "Western Togoland"
+ STATE_94: "Greater Accra"
+ STATE_95: "Ashanti"
+ #Guinea
+ STATE_4: "Conakry"
+ STATE_96: "Nzerekore"
+ STATE_97: "Faranah"
+ STATE_98: "Labe"
+ #Côte d'Ivoire
+ STATE_7: "Yamoussoukro"
+ STATE_99: "Sassandra"
+ STATE_100: "Savanes Region"
+ #Nigeria
+ STATE_12: "Minna"
+ STATE_101: "Biafra"
+ STATE_102: "Benin"
+ STATE_103: "Oyo"
+ STATE_104: "Sokoto"
+ STATE_105: "Borno"
+ STATE_106: "Adamawa"
+ STATE_107: "Bauchi"
+ STATE_108: "Kano"
+ STATE_109: "Abuja"
+ STATE_171: "Potential Military Base"
+ #Chad
  STATE_22: "N'Djamena"
  STATE_110: "Aouzou Strip"
  STATE_111: "Borkou-Ennedi-Tibesti"
  STATE_112: "Kanem"
- #State of Eritrea
- STATE_33: "Eritrea"
- #Federal Democratic Republic of Ethiopia
- STATE_34: "Ethiopia"
- STATE_192: "Tigray"
- #Republic of Equatorial Guinea
- STATE_24: "Rio Muni"
- STATE_40: "Bioko"
- STATE_73: "Corisco"
- #Republic of South Sudan
- STATE_36: "Juba"
- STATE_198: "Gbudwe"
- STATE_209: "Aweil"
- STATE_210: "Malakal"
- STATE_211: "Lol"
- STATE_212: "Wau"
- STATE_213: "Warrap"
- STATE_214: "Liech"
- STATE_215: "Rumbek"
- STATE_216: "Pibor"
- STATE_217: "Akobo"
- STATE_218: "Fangak"
- STATE_219: "Jonglei"
- STATE_220: "Imatong"
- STATE_221: "Fashoda"
- #Military Bases
+ #Mauritania
+ STATE_14: "Nouakchott"
+ STATE_113: "Hodh El Gharbi"
+ STATE_114: "Assaba"
+ STATE_115: "Tiris Zemmour"
+ STATE_144: "Mbera Refugee Camp"
+ #Niger
+ STATE_20: "Niamey"
+ STATE_116: "Agadez"
+ STATE_117: "Diffa"
+ STATE_118: "Zinder"
+ STATE_119: "Maradi"
+ STATE_120: "Tahoua"
+ #Burkina Faso
+ STATE_10: "Ouagadougou"
+ STATE_121: "Ouahigouya"
+ STATE_122: "Fada N'gourma"
+ STATE_123: "Bobo-Dioulasso"
+ #Mali
+ STATE_15: "Bamako"
+ STATE_124: "Kayes"
+ STATE_125: "Sikasso"
+ STATE_126: "Ségou"
+ STATE_127: "Mopti"
+ STATE_128: "Taoudenni"
+ STATE_129: "Arawan"
+ STATE_130: "Kidal"
+ STATE_131: "Tin-Essako"
+ STATE_132: "Ménaka"
+ STATE_133: "Timbuktu"
+ STATE_134: "Gao"
+ STATE_135: "Bourem"
+ STATE_136: "Takalafa"
+ #Morocco
+ STATE_17: "Rabat"
+ STATE_138: "Dakhla"
+ STATE_139: "El Aaiun"
+ STATE_140: "Agadir"
+ STATE_141: "Meknes"
+ STATE_142: "Ceuta and Melilla"
+ #Sahrawi
+ STATE_16: "La Güera"
+ STATE_137: "Tifariti"
+ #Tunisia
+ STATE_19: "Tunis"
+ STATE_143: "Gabes"
+ #Libya
+ STATE_21: "Tripoli"
+ STATE_145: "Benghazi"
+ STATE_146: "Al Butnan"
+ STATE_147: "Al Wahat"
+ STATE_148: "Ma'tan as-Sarra"
+ STATE_149: "Al Jawf"
+ STATE_150: "Qatrun"
+ STATE_151: "Murzuk"
+ STATE_152: "Ghat"
+ STATE_153: "Wadi al Hayaa"
+ STATE_154: "Sabha"
+ STATE_155: "Wadi al Shatii"
+ STATE_156: "Al Jufra"
+ STATE_157: "Sirte"
+ STATE_158: "Nalut"
+ STATE_159: "Jabal al Gharbi"
+ STATE_160: "Misrata"
+ #Algeria
+ STATE_18: "Algeria"
+ STATE_161: "Bеchar"
+ STATE_162: "Tamanrasset"
+ STATE_163: "Oran"
+ STATE_164: "Annaba"
+ #Turkey
  STATE_165: "Turkish Military Base"
  STATE_166: "Turkish Military Base"
  STATE_167: "Turkish Military Base"
  STATE_168: "Turkish Military Base"
+ #Russia
  STATE_169: "Russian Military Base"
+ #French
  STATE_170: "French Military Base"
- STATE_171: "Potential Military Base"
  STATE_172: "French Military Base"
  STATE_173: "French Military Base"
  STATE_174: "French Military Base"
  STATE_175: "French Military Base"
- STATE_176: "USA Military Base"
  STATE_177: "French Military Base"
- STATE_178: "UN Military Base"
+ STATE_178: "French Military Base"
  STATE_179: "French Military Base"
  STATE_180: "French Military Base"
  STATE_181: "French Military Base"
@@ -270,15 +214,32 @@
  STATE_183: "French Military Base"
  STATE_184: "French Military Base"
  STATE_185: "French Military Base"
- STATE_186: "USA Military Base"
- STATE_187: "Potential Military Base"
- STATE_188: "Potential Military Base"
- STATE_189: "USA Military Base"
  STATE_190: "French Military Base"
- STATE_222: "USA Military Base"
- STATE_223: "USA Military Base"
- STATE_224: "USA Military Base"
- STATE_236: "UN Military Base"
- STATE_237: "UN Military Base"
- STATE_238: "UN Military Base"
+ #USA 
+ STATE_176: "USA Military Base"
+ STATE_186: "USA Military Base"
+ STATE_189: "USA Military Base"
+ #Egypt
+ STATE_35: "Egypt"
+ #Sudan
+ STATE_37: "Sudan"
+ STATE_191: "West Sudan"
+ #South Sudan
+ STATE_36: "South Sudan"
+ #Uganda
+ STATE_29: "Kampala"
+ STATE_199: "Gulu"
+ STATE_200: "Mbale"
+ STATE_201: "Hoima"
+ #Kenya
+ STATE_30: "Kenya"
+ #Somalia
+ STATE_31: "Somalia"
+ #Djibouti
+ STATE_32: "Djibouti"
+ #Eritrea
+ STATE_33: "Eritrea"
+ #Ethiopia
+ STATE_34: "Ethiopia"
+ STATE_192: "Tigray"
  #STATE_: ""

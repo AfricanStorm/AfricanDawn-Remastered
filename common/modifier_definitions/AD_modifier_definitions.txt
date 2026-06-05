@@ -40,29 +40,6 @@ AD_france_superiority_modifier_weekly = {
 	precision = 2
 }
 
-### СОСТОЯНИЯ ГОСУДАРСТВА ###
-
-AD_unemployment_rate_modifier = {
-	color_type = good
-	value_type = number
-	category = country
-	precision = 2
-}
-
-AD_food_supply_modifier = {
-	color_type = good
-	value_type = number
-	category = country
-	precision = 2
-}
-
-AD_poverty_level_modifier = {
-	color_type = good
-	value_type = number
-	category = country
-	precision = 2
-}
-
 ###ЭКОНОМИКА###
 
 AD_municipal_management_cost_modifier = {
@@ -171,6 +148,27 @@ AD_personal_value_modifier = {
 }
 
 AD_conditions_of_the_country_modifier = {
+	color_type = good
+	value_type = number
+	category = country
+	precision = 2
+}
+
+AD_unemployment_rate_modifier = {
+	color_type = good
+	value_type = number
+	category = country
+	precision = 2
+}
+
+AD_food_supply_modifier = {
+	color_type = good
+	value_type = number
+	category = country
+	precision = 2
+}
+
+AD_poverty_level_modifier = {
 	color_type = good
 	value_type = number
 	category = country

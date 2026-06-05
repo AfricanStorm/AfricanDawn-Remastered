@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/TIG/TIG_Debretsion_Gebremichael.dds"
-				small = "gfx/interface/ideas/TIG/TIG_Debretsion_Gebremichael.dds"
+			}
+			army = {
+				large = "gfx/leaders/TIG/TIG_Debretsion_Gebremichael.dds"
 			}
 		}
 		country_leader = {

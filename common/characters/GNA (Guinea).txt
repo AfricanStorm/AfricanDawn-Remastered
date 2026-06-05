@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GNA/GNA_Alpha_Conde.dds"
-				small = "gfx/interface/ideas/GNA/GNA_Alpha_Conde.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GNA/GNA_Mamady_Doumbouya.dds"
-				small = "gfx/interface/ideas/GNA/GNA_Mamady_Doumbouya.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

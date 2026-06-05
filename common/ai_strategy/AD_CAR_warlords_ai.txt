@@ -29,7 +29,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = alliance 			   id = ABK value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = RRR value = -500 					   			 }
-	ai_strategy = { type = alliance 			   id = UPC value = -500 					   			 }
+	ai_strategy = { type = alliance 			   id = CAP value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = FPR value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = MPC value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = RPR value = -500 					   			 }
@@ -38,7 +38,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = support 			   	   id = ABK value = -500 					   			 }
 	ai_strategy = { type = support 			       id = RRR value = -500 					   			 }
-	ai_strategy = { type = support 			   	   id = UPC value = -500 					   			 }
+	ai_strategy = { type = support 			   	   id = CAP value = -500 					   			 }
 	ai_strategy = { type = support 			   	   id = FPR value = -500 					   			 }
 	ai_strategy = { type = support 			  	   id = MPC value = -500 					   			 }
 	ai_strategy = { type = support 			   	   id = RPR value = -500 					   			 }
@@ -47,7 +47,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = military_access 		 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = military_access 		 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = RPR value = -1000 target = military_access 		 }
@@ -56,7 +56,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = offer_military_access }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = offer_military_access }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = RPR value = -1000 target = offer_military_access }
@@ -65,7 +65,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = non_aggression_pact   }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = non_aggression_pact   }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = RPR value = -1000 target = non_aggression_pact   }
@@ -74,7 +74,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = join_allies 			 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = join_allies 			 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RPR value = -1000 target = join_allies 			 }
@@ -83,7 +83,7 @@ CAR_dont_be_friendly_common = {
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = call_allies 			 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = call_allies 			 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RPR value = -1000 target = call_allies 			 }
@@ -103,48 +103,48 @@ CAR_dont_be_friendly = {
 	
 	ai_strategy = { type = alliance 			   id = ABK value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = RRR value = -500 					   			 }
-	ai_strategy = { type = alliance 			   id = UPC value = -500 					   			 }
+	ai_strategy = { type = alliance 			   id = CAP value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = FPR value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = MPC value = -500 					   			 }
 	ai_strategy = { type = alliance 			   id = LRA value = -500 					   			 }
 	
 	ai_strategy = { type = support 			   	   id = ABK value = -500 					   			 }
 	ai_strategy = { type = support 			       id = RRR value = -500 					   			 }
-	ai_strategy = { type = support 			   	   id = UPC value = -500 					   			 }
+	ai_strategy = { type = support 			   	   id = CAP value = -500 					   			 }
 	ai_strategy = { type = support 			   	   id = FPR value = -500 					   			 }
 	ai_strategy = { type = support 			  	   id = LRA value = -500 					   			 }
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = military_access 		 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = military_access 		 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = military_access 		 }
 	ai_strategy = { type = diplo_action_acceptance id = LRA value = -1000 target = military_access 		 }
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = offer_military_access }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = offer_military_access }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = offer_military_access }
 	ai_strategy = { type = diplo_action_acceptance id = LRA value = -1000 target = offer_military_access }
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = non_aggression_pact   }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = non_aggression_pact   }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = non_aggression_pact   }
 	ai_strategy = { type = diplo_action_acceptance id = LRA value = -1000 target = non_aggression_pact   }
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = join_allies 			 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = join_allies 			 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = join_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = LRA value = -1000 target = join_allies 			 }
 	
 	ai_strategy = { type = diplo_action_acceptance id = ABK value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = RRR value = -1000 target = call_allies 			 }
-	ai_strategy = { type = diplo_action_acceptance id = UPC value = -1000 target = call_allies 			 }
+	ai_strategy = { type = diplo_action_acceptance id = CAP value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = FPR value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = MPC value = -1000 target = call_allies 			 }
 	ai_strategy = { type = diplo_action_acceptance id = LRA value = -1000 target = call_allies 			 }

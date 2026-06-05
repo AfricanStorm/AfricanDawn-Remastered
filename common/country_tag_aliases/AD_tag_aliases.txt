@@ -23,9 +23,9 @@ RRR = {
 	has_cosmetic_tag = CAR_return_recovery_rehabilitation
 }
 
-UPC = {
+CAP = {
 	original_tag = CAR
-	has_cosmetic_tag = CAR_union_for_peace_in_the_central_african_republic
+	has_cosmetic_tag = CAR_central_african_peace_union
 }
 
 FPR = {
@@ -111,6 +111,12 @@ TOU = {
 	has_cosmetic_tag = LBY_toubou_front_for_the_salvation_of_libya 
 }
 
+#CMR
+AMB = {
+	original_tag = CMR
+	has_cosmetic_tag = AMB
+}
+
 #SUD
 RSF = {
 	original_tag = SUD
@@ -137,36 +143,4 @@ ADF = {
 		has_cosmetic_tag = DRC_allied_democratic_forces
 		has_cosmetic_tag = DRC_islamic_state_central_africa_province
 	}
-}
-
-#SSD
-
-NWA = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_nuer_white_army
-}
-
-SOA = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_south_sudan_opposition_alliance
-}
-
-JEM = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_justice_and_equality_movement
-}
-
-SUF = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_south_sudan_united_front
-}
-
-SPL = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_sudan_people_liberation_movement_in_opposition
-}
-
-SAK = {
-	original_tag = SSD
-	has_cosmetic_tag = SSD_shilluk_agwelek
 }

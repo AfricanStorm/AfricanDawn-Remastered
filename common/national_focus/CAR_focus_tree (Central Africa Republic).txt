@@ -458,7 +458,7 @@ focus_tree = {
 					NOT = { country_exists = RPR }
 					NOT = { country_exists = FPR }
 					NOT = { country_exists = MPC }
-					NOT = { country_exists = UPC }
+					NOT = { country_exists = CAP }
 					NOT = { country_exists = LRA }
 					MLC = {
 						OR = {
@@ -504,9 +504,9 @@ focus_tree = {
 				hidden_effect = { activate_targeted_decision = { target = MPC decision = CAR_disarm_the_chadian_mercenaries } }
 			}
 			if = {
-				limit = { country_exists = UPC }
+				limit = { country_exists = CAP }
 				unlock_decision_tooltip = CAR_defeat_of_the_diamond_bandits
-				hidden_effect = { activate_targeted_decision = { target = UPC decision = CAR_defeat_of_the_diamond_bandits } }
+				hidden_effect = { activate_targeted_decision = { target = CAP decision = CAR_defeat_of_the_diamond_bandits } }
 			}
 		}
 	}
@@ -600,7 +600,7 @@ focus_tree = {
 				has_civil_war = no
 				AND = {
 					NOT = { country_exists = ABK }
-					NOT = { country_exists = UPC }
+					NOT = { country_exists = CAP }
 				}
 			}
 		}
@@ -614,9 +614,9 @@ focus_tree = {
 				hidden_effect = { activate_targeted_decision = { target = ABK decision = CAR_disarming_anti_balaka_units } }
 			}
 			if = {
-				limit = { country_exists = UPC }
+				limit = { country_exists = CAP }
 				unlock_decision_tooltip = CAR_disarmament_of_detachments_of_southeastern_groups
-				hidden_effect = { activate_targeted_decision = { target = UPC decision = CAR_disarmament_of_detachments_of_southeastern_groups } }
+				hidden_effect = { activate_targeted_decision = { target = CAP decision = CAR_disarmament_of_detachments_of_southeastern_groups } }
 			}
 		}
 	}
@@ -1915,7 +1915,7 @@ focus_tree = {
 		relative_position_id = CAR_abandon_the_coalition_with_the_ex_seleka
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): focus CAR_go_to_a_confrontation_with_the_upc"
-			UPC = { remove_ideas = AD_surrender_limit_spirit_idea  }
+			CAP = { remove_ideas = AD_surrender_limit_spirit_idea  }
 			add_manpower = 3000
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 320 producer = ROOT }
 		}

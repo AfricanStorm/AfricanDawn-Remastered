@@ -32,7 +32,7 @@ recruit_character = MLI_Amadu_Sankare
 recruit_character = MLI_Tyemoko_Sangare
 recruit_character = MLI_Mahmud_Dikko
 recruit_character = MLI_Bubu_Sisse
-recruit_character = MLI_Moctar_Ouane
+recruit_character = MLI_Moktar_Yan
 recruit_character = MLI_Shogel_Maiga
 recruit_character = MLI_Suleiman_Dukure
 recruit_character = MLI_Sadio_Camara
@@ -89,10 +89,7 @@ create_dynamic_country = {
 	reserve_dynamic_country = yes
 	
 	set_cosmetic_tag = AZW_national_movement_for_the_liberation_of_azawad
-		set_popularities = { 
-		centrism = 60
-		fundamentalism = 40
-	}
+	set_popularities = { centrism = 100 }
 	set_politics = { ruling_party = centrism elections_allowed = no }
 	set_variable = { AD_fog_source_of_power = 2 }
 	set_variable = { AD_fog_power_structure = 2 }
@@ -108,7 +105,7 @@ create_dynamic_country = {
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
-		AD_our_lands
+		AMB_our_lands
 		AZW_algerian_peace_agreement_idea
 	}
 	
@@ -351,7 +348,6 @@ every_other_country = {
 			original_tag = ROOT
 			NOT = {
 				tag = AZW
-				tag = JNA
 				has_war_with = PREV
 			}
 		}
@@ -371,18 +367,6 @@ ISS = {
 }
 
 JNA = {
-	every_other_country = {
-		limit = {
-			original_tag = ROOT
-			NOT = {
-				tag = AZW
-				has_war_with = PREV
-			}
-		}
-		add_civil_war_target = PREV
-		PREV = { add_civil_war_target = PREV }
-		declare_war_on = { target = PREV type = civil_war }
-	}
 	add_civil_war_target = BFA
 	add_civil_war_target = NGR
 	add_civil_war_target = BNN

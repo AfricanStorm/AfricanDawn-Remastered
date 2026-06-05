@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/KEN/KEN_Uhuru_Kenyatta.dds"
-				small = "gfx/interface/ideas/KEN/KEN_Uhuru_Kenyatta.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/KEN/KEN_William_Ruto.dds"
-				small = "gfx/interface/ideas/KEN/KEN_William_Ruto.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

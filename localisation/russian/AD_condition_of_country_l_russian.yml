@@ -3,8 +3,6 @@
  AD_coc_list_idea_tooltip: "[!name_click]" # TODO ?
  AD_coc_idea_status_down_tt: "§Y[AD_get_condition_category_name_tooltip]§! §Rухудшается§! на [AD_get_coc_idea_status_value] в месяц."
  AD_coc_idea_status_up_tt: "§Y[AD_get_condition_category_name_tooltip]§! §Gулучшается§! на [AD_get_coc_idea_status_value] в месяц."
- AD_coc_idea_status_medical_level: "[?AD_medical_level_growth|+=1%%]"
- AD_coc_idea_status_education_level: "[?AD_education_level_growth|+=1%%]"
  AD_coc_idea_status_food_supply: "[?AD_food_supply_level_growth|+=1%%]"
  AD_coc_idea_status_society_development: "[?AD_society_development_level_growth|+=1%%]"
  AD_coc_idea_status_unemployment_rate: "[?AD_unemployment_rate_level_growth|+=1%%]"

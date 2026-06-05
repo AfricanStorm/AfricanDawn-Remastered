@@ -5,11 +5,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SUD/SUD_Abdel_Fattah_al_Burhan.dds"
-				small = "gfx/interface/ideas/SUD/SUD_Abdel_Fattah_al_Burhan.dds"
 			}
 			army = {
-				large = "gfx/leaders/SUD/SUD_Abdel_Fattah_al_Burhan.dds"
-				small = "gfx/interface/ideas/SUD/SUD_Abdel_Fattah_al_Burhan.dds"
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +15,7 @@ characters = {
 			ideology = centrism_subtype_personalist_dictatorship
 		}
 		field_marshal = {
-			traits = { harsh_leader desert_fox }
+			traits = { harsh_leader master_of_desert_warfare }
 			skill = 2
 			attack_skill = 2
 			defense_skill = 2
@@ -31,11 +29,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SUD/SUD_Hemetti.dds"
-				small = "gfx/interface/ideas/SUD/SUD_Hemetti.dds"
 			}
 			army = {
 				large = "gfx/leaders/SUD/SUD_Hemetti.dds"
-				small = "gfx/interface/ideas/SUD/SUD_Hemetti.dds"
 			}
 		}
 		country_leader = {
@@ -43,7 +39,7 @@ characters = {
 			ideology = centrism_subtype_right_wing_populism
 		}
 		field_marshal = {
-			traits = { media_personality harsh_leader desert_fox }
+			traits = { media_personality harsh_leader master_of_desert_warfare }
 			skill = 3
 			attack_skill = 3
 			defense_skill = 3

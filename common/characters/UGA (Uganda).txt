@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/UGA/UGA_Yoweri_Museveni.dds"
-				small = "gfx/interface/ideas/UGA/UGA_Yoweri_Museveni.dds"
+			}
+			army = {
+				large = "gfx/leaders/UGA/UGA_Yoweri_Museveni.dds"
 			}
 		}
 		country_leader = {
@@ -17,11 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/UGA/UGA_Joseph_Kony.dds"
-				small = "gfx/interface/ideas/UGA/UGA_Joseph_Kony.dds"
 			}
 			army = {
 				large = "gfx/leaders/UGA/UGA_Joseph_Kony.dds"
-				small = "gfx/interface/ideas/UGA/UGA_Joseph_Kony.dds"
 			}
 		}
 		country_leader = {

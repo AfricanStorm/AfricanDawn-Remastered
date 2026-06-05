@@ -4,11 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/AZW/AZW_Bilal_Ag_Acherif.dds"
-				small = "gfx/interface/ideas/AZW/AZW_Bilal_Ag_Acherif.dds"
 			}
 			army = {
 				large = "gfx/leaders/AZW/AZW_Bilal_Ag_Acherif.dds"
-				small = "gfx/interface/ideas/AZW/AZW_Bilal_Ag_Acherif.dds"
 			}
 		}
 		country_leader = {
@@ -16,7 +14,7 @@ characters = {
 			ideology = centrism_subtype_irregular_organization
 		}
 		field_marshal = {
-			traits = { media_personality infantry_officer war_hero desert_fox }
+			traits = { media_personality infantry_officer war_hero master_of_desert_warfare }
 			skill = 3
 			attack_skill = 1
 			defense_skill = 2
@@ -29,12 +27,12 @@ characters = {
 		name = AZW_Mohamed_Ag_Najem
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/ALL/ALL_Generic_land_4.dds"
-				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+				large = "gfx/leaders/AZW/AZW_Mohamed_Ag_Najem.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
 			}
 			army = {
-				large = "gfx/leaders/ALL/ALL_Generic_land_4.dds"
-				small = "gfx/leaders/ALL/ALL_Generic_land_4_small.dds"
+				large = "gfx/leaders/AZW/AZW_Mohamed_Ag_Najem.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
 			}
 		}
 		corps_commander = {
@@ -52,11 +50,11 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/AZW/AZW_Inkinane_Ag_Attaher.dds"
-				small = "gfx/interface/ideas/AZW/AZW_Inkinane_Ag_Attaher.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
 			army = {
 				large = "gfx/leaders/AZW/AZW_Inkinane_Ag_Attaher.dds"
-				small = "gfx/interface/ideas/AZW/AZW_Inkinane_Ag_Attaher.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
 		}
 		corps_commander={

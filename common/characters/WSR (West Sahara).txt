@@ -1,10 +1,13 @@
 characters = {
+
 	WSR_Brahim_Ghali = {
 		name = WSR_Brahim_Ghali
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/WSR/WSR_Brahim_Ghali.dds"
-				small = "gfx/interface/ideas/WSR/WSR_Brahim_Ghali.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

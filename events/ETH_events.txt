@@ -18,7 +18,7 @@ country_event = {
 			add_ideas = {
 				AD_surrender_limit_spirit_idea
 				AD_lack_of_social_programs
-				AD_our_lands
+				AMB_our_lands
 			}
 			add_threat = 0.04
 			add_manpower = 14000

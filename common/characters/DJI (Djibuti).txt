@@ -1,10 +1,13 @@
 characters = {
+
 	DJI_Ismail_Omar_Guelleh = {
 		name = DJI_Ismail_Omar_Guelleh
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/DJI/DJI_Ismail_Omar_Guelleh.dds"
-				small = "gfx/interface/ideas/DJI/DJI_Ismail_Omar_Guelleh.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

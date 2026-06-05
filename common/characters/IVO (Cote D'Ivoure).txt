@@ -1,10 +1,13 @@
 characters = {
+
 	IVO_Alassane_Dramane_Ouattara = {
 		name = IVO_Alassane_Dramane_Ouattara
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/IVO/IVO_Alassane_Dramane_Ouattara.dds"
-				small = "gfx/interface/ideas/IVO/IVO_Alassane_Dramane_Ouattara.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

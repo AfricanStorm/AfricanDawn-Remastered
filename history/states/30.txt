@@ -1,28 +1,22 @@
-state = {
-	id = 30
-	name = "STATE_30"
-	provinces = {
-		157 385 395 507 733 828 876 1179 1353 1639 1688 1805 2410 2680 2802 3070 3078 3142 3160 5241 5242 5244 5245 
+
+state={
+	id=30
+	name="STATE_30"
+	provinces={
+		101 157 364 385 395 507 533 649 715 733 750 828 876 1179 1206 1353 1382 1426 1440 1456 1503 1639 1688 1805 1908 1914 1975 1982 2257 2259 2308 2410 2491 2595 2606 2609 2629 2680 2802 2861 2957 2975 3070 3078 3142 3160 3252 3257 3275 3798 3799 3802 3805 3810 
 	}
-	resources = {
-		steel = 4
-		chromium = 4
-		gold = 8
-	}
-	history = {
+	history={
 		owner = KEN
 		add_core_of = KEN
-		victory_points = { 1353 10 }
-		victory_points = { 1805 3 }
-		victory_points = { 3078 3 }
+		victory_points = { 1805 15 }
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 3
 			arms_factory = 1
 		}
 	}
-	manpower = 10006805
-	buildings_max_level_factor = 1
-	state_category = town
-	local_supplies = 0
+	manpower=51990000
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
 }

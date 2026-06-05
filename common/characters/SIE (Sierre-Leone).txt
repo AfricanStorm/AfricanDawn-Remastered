@@ -1,10 +1,13 @@
 characters = {
+
 	SIE_Julius_Maada_Bio = {
 		name = SIE_Julius_Maada_Bio
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SIE/SIE_Julius_Maada_Bio.dds"
-				small = "gfx/interface/ideas/SIE/SIE_Julius_Maada_Bio.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

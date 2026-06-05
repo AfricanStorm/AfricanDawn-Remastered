@@ -5,7 +5,6 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Ibrahim_Boubacar_Keita.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Ibrahim_Boubacar_Keita.dds"
 			}
 		}
 		country_leader = {
@@ -20,7 +19,6 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Boubou_Cisse.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Boubou_Cisse.dds"
 			}
 		}
 		country_leader = {
@@ -34,7 +32,6 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Assimi_Goita.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Assimi_Goita.dds"
 			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Assimi_Goita.dds"
@@ -54,13 +51,16 @@ characters = {
 	MLI_Sadio_Camara = {
 		name = MLI_Sadio_Camara
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/MLI/MLI_Sadio_Camara.dds"
+			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Sadio_Camara.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Sadio_Camara.dds"
+				small = "gfx/interface/ideas/MLI/MLI_Sadio_Karama.dds"
 			}
 		}
 		field_marshal = {
-			traits = { media_personality desert_fox  }
+			traits = { media_personality master_of_desert_warfare  }
 			skill = 2
 			attack_skill = 1
 			defense_skill = 2
@@ -83,6 +83,9 @@ characters = {
 	MLI_Oumar_Diarra = {
 		name = MLI_Oumar_Diarra
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/MLI/MLI_Oumar_Diarra.dds"
+			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Oumar_Diarra.dds"
 				small = "gfx/interface/ideas/MLI/MLI_Oumar_Diarra.dds"
@@ -101,6 +104,9 @@ characters = {
 	MLI_Keba_Sangare = {
 		name = MLI_Keba_Sangare
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/MLI/MLI_Keba_Sangare.dds"
+			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Keba_Sangare.dds"
 				small = "gfx/interface/ideas/MLI/MLI_Keba_Sangare.dds"
@@ -119,6 +125,9 @@ characters = {
 	MLI_Abdoulaye_Coulibaly = {
 		name = MLI_Abdoulaye_Coulibaly
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/MLI/MLI_Abdoulaye_Coulibaly.dds"
+			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Abdoulaye_Coulibaly.dds"
 				small = "gfx/interface/ideas/MLI/MLI_Abdoulaye_Coulibaly.dds"
@@ -137,6 +146,9 @@ characters = {
 	MLI_Ismael_Wague = {
 		name = MLI_Ismael_Wague
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/MLI/MLI_Ismael_Wague.dds"
+			}
 			army = {
 				large = "gfx/leaders/MLI/MLI_Ismael_Wague.dds"
 				small = "gfx/interface/ideas/MLI/MLI_Ismael_Wague.dds"
@@ -157,11 +169,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Amadu_Sankare.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Amadu_Sankare.dds"
 			}
 		}
 		country_leader = {
-			desc = "POLITICS_AMADU_SANKARE_DESC"
 			ideology = liberalism_subtype_liberal_democracy
 		}
 	}
@@ -171,11 +181,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Tyemoko_Sangare.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Tyemoko_Sangare.dds"
 			}
 		}
 		country_leader = {
-			desc = "POLITICS_TYEMOKO_SANGARE_DESC"
 			ideology = social_democracy_subtype_social_democracy
 		}
 	}
@@ -185,23 +193,16 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MLI/MLI_Mahmud_Dikko.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Mahmud_Dikko.dds"
 			}
 		}
 		country_leader = {
-			desc = "POLITICS_MAHMUD_DIKKO_DESC"
 			ideology = fundamentalism_subtype_jihadism
 		}
 	}
 	
 	MLI_Bubu_Sisse = {
 		name = MLI_Bubu_Sisse
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Bubu_Sisse.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Bubu_Sisse.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Bubu_Sisse.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Bubu_Sisse
@@ -214,22 +215,17 @@ characters = {
 		}
 	}
 	
-	MLI_Moctar_Ouane = {
-		name = MLI_Moctar_Ouane
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI_Moctar_Ouane_Yan.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Moctar_Ouane.dds"
-			}
-		}
+	MLI_Moktar_Yan = {
+		name = MLI_Moktar_Yan
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Moktar_Yan.dds" } }
 		advisor = {
 			slot = political_advisor
-			idea_token = MLI_Moctar_Ouane
+			idea_token = MLI_Moktar_Yan
 			allowed = { original_tag = MLI }
 			visible = { THIS = { is_country_leader = no } }
 			available = {
 				has_completed_focus = MLI_formation_of_the_provisional_government
-				NOT = { has_completed_focus = MLI_dissolution_of_the_government_of_moctar_ouane }
+				NOT = { has_completed_focus = MLI_dissolution_of_the_government_of_moktar_one }
 			}
 			can_be_fired = no
 			traits = { MLI_transitional_manager }
@@ -241,17 +237,12 @@ characters = {
 	
 	MLI_Shogel_Maiga = {
 		name = MLI_Shogel_Maiga
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Shogel_Maiga.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Shogel_Maiga.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Shogel_Maiga.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Shogel_Maiga
 			allowed = { original_tag = MLI }
-			available = { has_completed_focus = MLI_dissolution_of_the_government_of_moctar_ouane }
+			available = { has_completed_focus = MLI_dissolution_of_the_government_of_moktar_one }
 			can_be_fired = no
 			traits = { MLI_extravagant_leader }
 			ai_will_do = {
@@ -262,12 +253,7 @@ characters = {
 	
 	MLI_Suleiman_Dukure = {
 		name = MLI_Suleiman_Dukure
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Suleiman_Dukure.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Suleiman_Dukure.dds"
-			}
-		}
+		portraits = { army = { small = "gfx/interface/ideas/MLI/MLI_Suleiman_Dukure.dds" } }
 		advisor = {
 			slot = high_command
 			idea_token = MLI_Suleiman_Dukure
@@ -283,12 +269,7 @@ characters = {
 	
 	MLI_Tyebile_Drame = {
 		name = MLI_Tyebile_Drame
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Tyebile_Drame.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Tyebile_Drame.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Tyebile_Drame.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Tyebile_Drame
@@ -302,12 +283,7 @@ characters = {
 	
 	MLI_Abdulai_Diop = {
 		name = MLI_Abdulai_Diop
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Abdulai_Diop.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Abdulai_Diop.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Abdulai_Diop.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Abdulai_Diop
@@ -321,12 +297,7 @@ characters = {
 	
 	MLI_Aliu_Badara_Diallo = {
 		name = MLI_Aliu_Badara_Diallo
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Aliu_Badara_Diallo.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Aliu_Badara_Diallo.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Aliu_Badara_Diallo.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Aliu_Badara_Diallo
@@ -340,12 +311,7 @@ characters = {
 	
 	MLI_Fatumate_Nafo_Traore = {
 		name = MLI_Fatumate_Nafo_Traore
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Fatumate_Nafo_Traore.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Fatumate_Nafo_Traore.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Fatumate_Nafo_Traore.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Fatumate_Nafo_Traore
@@ -361,12 +327,7 @@ characters = {
 	
 	MLI_Mamadu_Kamara = {
 		name = MLI_Mamadu_Kamara
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Mamadu_Kamara.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Mamadu_Kamara.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Mamadu_Kamara.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Mamadu_Kamara
@@ -380,12 +341,7 @@ characters = {
 	
 	MLI_Imam_Mahmud_Dikko = {
 		name = MLI_Imam_Mahmud_Dikko
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Imam_Mahmud_Dikko.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Imam_Mahmud_Dikko.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Imam_Mahmud_Dikko.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Imam_Mahmud_Dikko
@@ -399,12 +355,7 @@ characters = {
 	
 	MLI_Aminata_Traore = {
 		name = MLI_Aminata_Traore
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/MLI/MLI_Aminata_Traore.dds"
-				small = "gfx/interface/ideas/MLI/MLI_Aminata_Traore.dds"
-			}
-		}
+		portraits = { civilian = { small = "gfx/interface/ideas/MLI/MLI_Aminata_Traore.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = MLI_Aminata_Traore

@@ -1,10 +1,10 @@
 characters = {
+
 	BFA_Roch_Christian_Kabore = {
 		name = BFA_Roch_Christian_Kabore
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BFA/BFA_Roch_Christian_Kabore.dds"
-				small = "gfx/interface/ideas/BFA/BFA_Roch_Christian_Kabore.dds"
 			}
 		}
 		country_leader = {
@@ -18,6 +18,10 @@ characters = {
 		name = BFA_Eddie_Komboigo
 		portraits = {
 			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
+			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
@@ -35,6 +39,10 @@ characters = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
 			}
+			army = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
 		}
 		country_leader = {
 			ideology = liberalism_subtype_liberal_democracy
@@ -46,6 +54,10 @@ characters = {
 		name = BFA_Serj_Bambara
 		portraits = {
 			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
+			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
@@ -61,11 +73,11 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BFA/BFA_Paul_Henri_Sandaogo_Damiba.dds"
-				small = "gfx/interface/ideas/BFA/BFA_Paul_Henri_Sandaogo_Damiba.dds"
 			}
 		}
 		country_leader = {
 			ideology = centrism_subtype_right_wing_populism
+			
 		}
 	}
 	
@@ -74,11 +86,11 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BFA/BFA_Ibrahim_Traore.dds"
-				small = "gfx/interface/ideas/BFA/BFA_Ibrahim_Traore.dds"
 			}
 		}
 		country_leader = {
 			ideology = centrism_subtype_anocracy
+			
 		}
 	}
 	

@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GHA/GHA_Nana_Addo_Dankwa_Akufo_Addo.dds"
-				small = "gfx/interface/ideas/GHA/GHA_Nana_Addo_Dankwa_Akufo_Addo.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GHA/GHA_John_Dramani_Mahama.dds"
-				small = "gfx/interface/ideas/GHA/GHA_John_Dramani_Mahama.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

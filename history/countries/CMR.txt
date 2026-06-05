@@ -43,3 +43,58 @@ starting_train_buffer = 5
 set_research_slots = 2
 set_stability = 0.3
 set_war_support = -0.33
+
+create_dynamic_country = {
+	original_tag = CMR
+	copy_tag = CMR
+	reserve_dynamic_country = yes
+	
+	set_cosmetic_tag = AMB
+	set_popularities = { centrism = 100 }
+	set_politics = { ruling_party = centrism elections_allowed = no }
+	set_variable = { AD_fog_source_of_power = 2 }
+	set_variable = { AD_fog_power_structure = 0 }
+	set_country_flag = militia_bandits
+	every_core_state = { remove_core_of = PREV }
+	recruit_character = AMB_Ngong_Emmanuel
+	recruit_character = AMB_General_No_Pity
+	recruit_character = AMB_Benedict_Nwana_Kuah
+	recruit_character = AMB_Desmond_Koa
+	promote_character = AMB_Ngong_Emmanuel
+	
+	
+	add_ideas = {
+		AD_surrender_limit_spirit_idea
+		AD_lack_of_social_programs
+		AMB_our_lands
+	}
+	
+	transfer_state = 82
+	82 = { add_core_of = PREV }
+	
+	set_oob = "AMB_oob"
+	declare_war_on = { target = CMR type = civil_war }
+	add_civil_war_target = CMR
+	add_relation_modifier = {
+		target = CMR
+		modifier = CMR_anglophone_crisis
+	}
+	CMR = {
+		add_civil_war_target = PREV
+		set_province_controller = 4812
+		set_province_controller = 3291
+		set_province_controller = 3784
+		set_province_controller = 3527
+		set_province_controller = 2980
+		set_province_controller = 3295
+		set_province_controller = 3755
+		set_province_controller = 3777
+		set_province_controller = 3527
+		set_province_controller = 2944
+		set_province_controller = 138
+		add_relation_modifier = {
+			target = PREV
+			modifier = CMR_anglophone_crisis
+		}
+	}
+}

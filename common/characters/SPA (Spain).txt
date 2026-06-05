@@ -5,7 +5,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SPA/SPA_Pedro_Sanchez.dds"
-				small = "gfx/interface/ideas/SPA/SPA_Pedro_Sanchez.dds"
+			}
+			army = {
+				large = "gfx/leaders/SPA/SPA_Pedro_Sanchez.dds"
 			}
 		}
 		country_leader = {

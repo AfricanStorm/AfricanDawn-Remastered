@@ -5,7 +5,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/TUN/TUN_Kais_Saied.dds"
-				small = "gfx/interface/ideas/TUN/TUN_Kais_Saied.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

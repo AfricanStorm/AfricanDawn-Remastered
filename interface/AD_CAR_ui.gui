@@ -755,136 +755,136 @@ guiTypes = {
 				scale = 0.7
 				pdx_tooltip = "CAR_80_controller"
 			}
-			###UPC###
+			###CAP###
 			iconType = {
-				name = "GFX_23_UPC"
-				spriteType = "GFX_23_UPC"
+				name = "GFX_23_CAP"
+				spriteType = "GFX_23_CAP"
 				position = { x = 122 y = 213 }
 				scale = 0.8
 				pdx_tooltip = "CAR_23_controller"
 			}
 			iconType = {
-				name = "GFX_38_UPC"
-				spriteType = "GFX_38_UPC"
+				name = "GFX_38_CAP"
+				spriteType = "GFX_38_CAP"
 				position = { x = 45 y = 212 }
 				scale = 0.8
 				pdx_tooltip = "CAR_38_controller"
 			}
 			iconType = {
-				name = "GFX_39_UPC"
-				spriteType = "GFX_39_UPC"
+				name = "GFX_39_CAP"
+				spriteType = "GFX_39_CAP"
 				position = { x = 60 y = 250 }
 				scale = 0.8
 				pdx_tooltip = "CAR_39_controller"
 			}
 			iconType = {
-				name = "GFX_43_UPC"
-				spriteType = "GFX_43_UPC"
+				name = "GFX_43_CAP"
+				spriteType = "GFX_43_CAP"
 				position = { x = 123 y = 190 }
 				scale = 0.8
 				pdx_tooltip = "CAR_43_controller"
 			}
 			iconType = {
-				name = "GFX_44_UPC"
-				spriteType = "GFX_44_UPC"
+				name = "GFX_44_CAP"
+				spriteType = "GFX_44_CAP"
 				position = { x = 52 y = 173 }
 				scale = 0.8
 				pdx_tooltip = "CAR_44_controller"
 			}
 			iconType = {
-				name = "GFX_45_UPC"
-				spriteType = "GFX_45_UPC"
+				name = "GFX_45_CAP"
+				spriteType = "GFX_45_CAP"
 				position = { x = 56 y = 140 }
 				scale = 0.8
 				pdx_tooltip = "CAR_45_controller"
 			}
 			iconType = {
-				name = "GFX_46_UPC"
-				spriteType = "GFX_46_UPC"
+				name = "GFX_46_CAP"
+				spriteType = "GFX_46_CAP"
 				position = { x = 103 y = 128 }
 				scale = 0.8
 				pdx_tooltip = "CAR_46_controller"
 			}
 			iconType = {
-				name = "GFX_47_UPC"
-				spriteType = "GFX_47_UPC"
+				name = "GFX_47_CAP"
+				spriteType = "GFX_47_CAP"
 				position = { x = 178 y = 108 }
 				scale = 0.8
 				pdx_tooltip = "CAR_47_controller"
 			}
 			iconType = {
-				name = "GFX_48_UPC"
-				spriteType = "GFX_48_UPC"
+				name = "GFX_48_CAP"
+				spriteType = "GFX_48_CAP"
 				position = { x = 188 y = 185 }
 				scale = 0.6
 				pdx_tooltip = "CAR_48_controller"
 			}
 			iconType = {
-				name = "GFX_49_UPC"
-				spriteType = "GFX_49_UPC"
+				name = "GFX_49_CAP"
+				spriteType = "GFX_49_CAP"
 				position = { x = 214 y = 165 }
 				scale = 0.8
 				pdx_tooltip = "CAR_49_controller"
 			}
 			iconType = {
-				name = "GFX_50_UPC"
-				spriteType = "GFX_50_UPC"
+				name = "GFX_50_CAP"
+				spriteType = "GFX_50_CAP"
 				position = { x = 250 y = 215 }
 				scale = 0.4
 				pdx_tooltip = "CAR_50_controller"
 			}
 			iconType = {
-				name = "GFX_51_UPC"
-				spriteType = "GFX_51_UPC"
+				name = "GFX_51_CAP"
+				spriteType = "GFX_51_CAP"
 				position = { x = 280 y = 175 }
 				scale = 0.8
 				pdx_tooltip = "CAR_51_controller"
 			}
 			iconType = {
-				name = "GFX_53_UPC"
-				spriteType = "GFX_53_UPC"
+				name = "GFX_53_CAP"
+				spriteType = "GFX_53_CAP"
 				position = { x = 270 y = 55 }
 				scale = 0.8
 				pdx_tooltip = "CAR_53_controller"
 			}
 			iconType = {
-				name = "GFX_54_UPC"
-				spriteType = "GFX_54_UPC"
+				name = "GFX_54_CAP"
+				spriteType = "GFX_54_CAP"
 				position = { x = 260 y = 112 }
 				scale = 1.0
 				pdx_tooltip = "CAR_54_controller"
 			}
 			iconType = {
-				name = "GFX_56_UPC"
-				spriteType = "GFX_56_UPC"
+				name = "GFX_56_CAP"
+				spriteType = "GFX_56_CAP"
 				position = { x = 215 y = 82 }
 				scale = 0.9
 				pdx_tooltip = "CAR_56_controller"
 			}
 			iconType = {
-				name = "GFX_60_UPC"
-				spriteType = "GFX_60_UPC"
+				name = "GFX_60_CAP"
+				spriteType = "GFX_60_CAP"
 				position = { x = 345 y = 165 }
 				scale = 0.6
 				pdx_tooltip = "CAR_60_controller"
 			}
 			iconType = {
-				name = "GFX_76_UPC"
-				spriteType = "GFX_76_UPC"
+				name = "GFX_76_CAP"
+				spriteType = "GFX_76_CAP"
 				position = { x = 188 y = 245 }
 				scale = 0.3
 				pdx_tooltip = "CAR_76_controller"
 			}
 			iconType = {
-				name = "GFX_78_UPC"
-				spriteType = "GFX_78_UPC"
+				name = "GFX_78_CAP"
+				spriteType = "GFX_78_CAP"
 				position = { x = 127 y = 108 }
 				scale = 1.0
 				pdx_tooltip = "CAR_78_controller"
 			}
 			iconType = {
-				name = "GFX_80_UPC"
-				spriteType = "GFX_80_UPC"
+				name = "GFX_80_CAP"
+				spriteType = "GFX_80_CAP"
 				position = { x = 57 y = 120 }
 				scale = 0.7
 				pdx_tooltip = "CAR_80_controller"

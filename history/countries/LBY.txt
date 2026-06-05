@@ -54,7 +54,7 @@ create_dynamic_country = {
 	reserve_dynamic_country = yes
 	set_capital = {
 		state = 150
-		remember_old_capital = no
+  		remember_old_capital = no
 	}
 	
 	set_cosmetic_tag = LBY_toubou_front_for_the_salvation_of_libya
@@ -158,7 +158,7 @@ create_dynamic_country = {
 		set_province_controller = 5107
 	}
 	
-	set_oob = "DLG_oob"
+	set_oob = "WLB_oob"
 	set_air_oob = "DLG_air_oob"
 	recruit_character = LBY_Fayez_al_Sarraj     
 	promote_character = LBY_Fayez_al_Sarraj  
@@ -175,4 +175,5 @@ create_dynamic_country = {
 		autonomous_state = autonomy_puppet
 	}
 	TOU = { declare_war_on = { target = LBY type = civil_war } }
+	GAT = { declare_war_on = { target = LBY type = civil_war } }
 }

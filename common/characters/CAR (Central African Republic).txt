@@ -1,14 +1,13 @@
 characters = {
+
 	CAR_Faustin_Archange_Touadera = {
 		name = CAR_Faustin_Archange_Touadera
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/CAR/CAR_Faustin_Archange_Touadera.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Faustin_Archange_Touadera.dds"
 			}
 			army = {
 				large = "gfx/leaders/CAR/CAR_Faustin_Archange_Touadera.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Faustin_Archange_Touadera.dds"
 			}
 		}
 		country_leader = {
@@ -30,7 +29,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/CAR/CAR_Francois_Bozize.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Francois_Bozize.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -45,7 +46,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/CAR/CAR_Anicet_Georges_Dologuele.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Anicet_Georges_Dologuele.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -59,7 +62,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/CAR/CAR_Jan_Serj_Bocassa.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Jan_Serj_Bocassa.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -70,12 +75,7 @@ characters = {
 	
 	CAR_Gilles_Potolot = {
 		name = CAR_Gilles_Potolot
-		portraits = { 
-			civilian = { 
-				large = "gfx/leaders/CAR/CAR_Gilles_Potolot.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Gilles_Potolot.dds"
-				} 
-			}
+		portraits = { civilian = { small = "gfx/leaders/CAR/CAR_Gilles_Potolot_small.dds" } }
 		advisor = {
 			slot = political_advisor
 			idea_token = CAR_Gilles_Potolot
@@ -270,7 +270,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/CAR/CAR_Zephlin_Mamadou.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Zephlin_Mamadou.dds"
+				small = "gfx/leaders/CAR/CAR_Zephlin_Mamadou_small.dds"
 			}
 		}
 		advisor = {
@@ -298,7 +298,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/CAR/CAR_Freddy_Sakama.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Freddy_Sakama.dds"
+				small = "gfx/leaders/CAR/CAR_Freddy_Sakama_small.dds"
 			}
 		}
 		corps_commander={
@@ -316,7 +316,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/CAR/CAR_Marie_Noelle_Coyaroy.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Marie_Noelle_Coyaroy.dds"
+				small = "gfx/leaders/CAR/CAR_Marie_Noelle_Coyaroy_small.dds"
 			}
 		}
 		corps_commander={
@@ -334,7 +334,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/CAR/CAR_Seregaza_Ralph_Igor.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Seregaza_Ralph_Igor.dds"
+				small = "gfx/leaders/CAR/CAR_Seregaza_Ralph_Igor_small.dds"
 			}
 		}
 		corps_commander={
@@ -352,7 +352,7 @@ characters = {
 		portraits = {
 			army = {
 				large = "gfx/leaders/CAR/CAR_Jean_Jacques_Ngombe.dds"
-				small = "gfx/interface/ideas/CAR/CAR_Jean_Jacques_Ngombe.dds"
+				small = "gfx/leaders/CAR/CAR_Jean_Jacques_Ngombe_small.dds"
 			}
 		}
 		corps_commander={
@@ -368,6 +368,10 @@ characters = {
 	CAR_Abdou_Aziz_Fall = {
 		name = CAR_Abdou_Aziz_Fall
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
@@ -406,11 +410,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Noureddine_Adam"
-				small = "gfx/interface/ideas/CAR/CAR_Noureddine_Adam.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Noureddine_Adam"
-				small = "gfx/interface/ideas/CAR/CAR_Noureddine_Adam.dds"
 			}
 		}
 		country_leader = {
@@ -453,11 +455,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Zakaria_Damane"
-				small = "gfx/interface/ideas/CAR/CAR_Zakaria_Damane.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Zakaria_Damane"
-				small = "gfx/interface/ideas/CAR/CAR_Zakaria_Damane.dds"
 			}
 		}
 		country_leader = {
@@ -479,11 +479,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Abakar_Sabone"
-				small = "gfx/interface/ideas/CAR/CAR_Abakar_Sabone.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Abakar_Sabone"
-				small = "gfx/interface/ideas/CAR/CAR_Abakar_Sabone.dds"
 			}
 		}
 		country_leader = {
@@ -505,11 +503,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Bi_Sidi_Souleymane"
-				small = "gfx/interface/ideas/CAR/CAR_Bi_Sidi_Souleymane.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Bi_Sidi_Souleymane"
-				small = "gfx/interface/ideas/CAR/CAR_Bi_Sidi_Souleymane.dds"
 			}
 		}
 		country_leader = {
@@ -528,6 +524,10 @@ characters = {
 	CAR_Doborodje_Goska = {
 		name = CAR_Doborodje_Goska
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
@@ -548,11 +548,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Ali_Darassa"
-				small = "gfx/interface/ideas/CAR/CAR_Ali_Darassa.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Ali_Darassa"
-				small = "gfx/interface/ideas/CAR/CAR_Ali_Darassa.dds"
 			}
 		}
 		country_leader = {
@@ -571,6 +569,10 @@ characters = {
 	CAR_Abakar_Amadou = {
 		name = CAR_Abakar_Amadou
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
@@ -588,6 +590,10 @@ characters = {
 	CAR_Ibrahim_Garga = {
 		name = CAR_Ibrahim_Garga
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
@@ -608,11 +614,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Maxime_Mokom"
-				small = "gfx/interface/ideas/CAR/CAR_Maxime_Mokom.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Maxime_Mokom"
-				small = "gfx/interface/ideas/CAR/CAR_Maxime_Mokom.dds"
 			}
 		}
 		country_leader = {
@@ -631,6 +635,10 @@ characters = {
 	CAR_Bienvenue_Nguiambi = {
 		name = CAR_Bienvenue_Nguiambi
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
@@ -648,6 +656,10 @@ characters = {
 	CAR_Dimitri_Ayoloma = {
 		name = CAR_Dimitri_Ayoloma
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_3.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_3.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
@@ -665,6 +677,10 @@ characters = {
 	CAR_Marcel_Ndale = {
 		name = CAR_Marcel_Ndale
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
@@ -685,11 +701,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_CAR_Mahamat_Al_Khatim"
-				small = "gfx/interface/ideas/CAR/CAR_Mahamat_Al_Khatim.dds"
 			}
 			army = {
 				large = "GFX_portrait_CAR_Mahamat_Al_Khatim"
-				small = "gfx/interface/ideas/CAR/CAR_Mahamat_Al_Khatim.dds"
 			}
 		}
 		country_leader = {
@@ -708,6 +722,10 @@ characters = {
 	CAR_Ahmat_Bahar = {
 		name = CAR_Ahmat_Bahar
 		portraits = {
+			civilian = {
+				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
+			}
 			army = {
 				large = "gfx/leaders/ALL/ALL_Generic_land_2.dds"
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
@@ -735,7 +753,7 @@ characters = {
 		}
 		country_leader = {
 			desc = "POLITICS_MOHAMMED_ADAM_DESC"
-			ideology = centrism_subtype_tribalism
+			ideology = centrism_subtype_irregular_organization
 		}
 		corps_commander={
 			traits={ organizer }

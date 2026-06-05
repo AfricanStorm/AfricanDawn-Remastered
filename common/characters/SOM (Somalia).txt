@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SOM/SOM_Mohamed_Abdullahi_Mohamed.dds"
-				small = "gfx/interface/ideas/SOM/SOM_Mohamed_Abdullahi_Mohamed.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SOM/SOM_Hassan_Sheikh_Mohamud.dds"
-				small = "gfx/interface/ideas/SOM/SOM_Hassan_Sheikh_Mohamud.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

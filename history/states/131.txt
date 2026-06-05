@@ -1,10 +1,10 @@
-state = {
-	id = 131
-	name = "STATE_131"
-	provinces = {
+state={
+	id=131
+	name="STATE_131"
+	provinces={
 		654 818 1102 1860 2215 3547 3549 4974 4976 
 	}
-	history = {
+	history={
 		owner = MLI
 		add_core_of = MLI
 		victory_points = { 818 3 }
@@ -12,8 +12,8 @@ state = {
 			infrastructure = 1
 		}
 	}
-	manpower = 11273
-	buildings_max_level_factor = 1
-	state_category = wasteland
-	local_supplies = 0
+	manpower=11273
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
 }

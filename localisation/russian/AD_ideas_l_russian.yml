@@ -63,7 +63,7 @@
  AD_surrender_limit_spirit_idea: "Нерегулярное вооруженнное формирование"
  AD_surrender_limit_spirit_idea_1: "Нерегулярное вооруженнное формирование"
  AD_volunteer_battalions_idea: "[ROOT.GetAdjective] добровольческие батальоны"
- AD_our_lands: "Наша земля"
+ AMB_our_lands: "Наша земля"
  AD_ECOWAS: "Член ЭКОВАС"
  AD_ECOWAS_desc: "Экономическое сообщество западноафриканских государств (ЭКОВАС/ECOWAS - Economic Community of West African States) основано в 1975 году (обновленный Договор об ЭКОВАС вступил в силу в июле 1995 г.).\nДеятельность ЭКОВАС – важное звено общеафриканских интеграционных процессов. В перспективе ставится задача образования на его базе своего рода федерации западноафриканских государств с введением паспорта унифицированного образца (уже начат процесс выдачи таких паспортов гражданам государств – членов) и возможным учреждением в последующем института единого гражданства Сообщества."
  AD_ECOWAS_sanctions_idea: "Санкции ЭКОВАС"
@@ -132,18 +132,6 @@
  AD_hunger: "Голод"
  AD_problems_with_nutrition_in_the_majority_of_the_population: "Проблемы с питанием у большинства населения"
  AD_three_meals_a_day_for_the_majority_of_the_population: "Трёхразовое питание у большинства населения"
- 
- education_level: "Уровень образования ([?AD_education_level_var|1%%])"
- AD_no_education: "Нет образования"
- AD_primary_education: "Начальное образование"
- AD_secondary_education: "Среднее образование"
- AD_higher_education: "Высшее образование"
- 
- medical_level: "Уровень медицины ([?AD_medical_level_var|1%%])"
- AD_no_medcine: "Нет медицины"
- AD_first_aid: "Первая помощь"
- AD_paid_medcine: "Платная медицина"
- AD_modern_level: "Современный уровень"
  
  corruption_level: "Уровень коррупции"
  extr_corruption: "Экстремальная коррупция"

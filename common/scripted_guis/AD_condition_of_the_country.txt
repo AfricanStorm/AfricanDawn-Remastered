@@ -38,14 +38,6 @@ scripted_gui = {
 					limit = { check_variable = { AD_cc_idea_idx = 3 } }
 					check_variable = { AD_food_supply_level_growth < 0 }
 				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 4 } }
-					check_variable = { AD_medical_level_growth < 0 }
-				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 5 } }
-					check_variable = { AD_education_level_growth < 0 }
-				}
 				else = { # TODO corruption?
 					always = no
 				}
@@ -67,14 +59,6 @@ scripted_gui = {
 					limit = { check_variable = { AD_cc_idea_idx = 3 } }
 					check_variable = { AD_food_supply_level_growth = 0 }
 				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 4 } }
-					check_variable = { AD_medical_level_growth = 0 }
-				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 5 } }
-					check_variable = { AD_education_level_growth = 0 }
-				}
 				else = {
 					always = no
 				}
@@ -95,14 +79,6 @@ scripted_gui = {
 				else_if = {
 					limit = { check_variable = { AD_cc_idea_idx = 3 } }
 					check_variable = { AD_food_supply_level_growth > 0 }
-				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 4 } }
-					check_variable = { AD_medical_level_growth > 0 }
-				}
-				else_if = {
-					limit = { check_variable = { AD_cc_idea_idx = 5 } }
-					check_variable = { AD_education_level_growth > 0 }
 				}
 				else = {
 					always = no

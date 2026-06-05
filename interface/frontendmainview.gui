@@ -599,7 +599,7 @@ guiTypes = { # TODO
 			quadTextureSprite ="instagram"
 			#clicksound = click_default
 			pdx_tooltip = ""
-			web_link = "https://github.com/African-Dawn-Remaster-Team/african-dawn-remastered"
+			web_link = "https://www.instagram.com/hearts_of_iron_pdx"
 			scale = 1
 			
 			hide = no

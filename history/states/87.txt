@@ -1,13 +1,13 @@
-state = {
-	id = 87
-	name = "STATE_87"
-	provinces = {
-		538 1290 1906 2620 3268 5337 5339 5340 5346 
+state={
+	id=87
+	name="STATE_87"
+	provinces={
+		538 1290 1906 2620 3268 
 	}
 	resources = {
 		oil = 4
 	}
-	history = {
+	history={
 		owner = CMR
 		add_core_of = CMR
 		victory_points = { 1290 5 }
@@ -20,8 +20,8 @@ state = {
 			3268 = { dam = 1 }
 		}
 	}
-	manpower = 3354978
-	buildings_max_level_factor = 1
-	state_category = rural
-	local_supplies = 0
+	manpower=3354978
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
 }

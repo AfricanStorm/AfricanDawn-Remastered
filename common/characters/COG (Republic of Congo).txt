@@ -1,10 +1,13 @@
 characters = {
+
 	COG_Denis_Sassou_Nguesso = {
 		name = COG_Denis_Sassou_Nguesso
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/COG/COG_Denis_Sassou_Nguesso.dds"
-				small = "gfx/interface/ideas/COG/COG_Denis_Sassou_Nguesso.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

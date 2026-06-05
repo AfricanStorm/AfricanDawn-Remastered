@@ -30,8 +30,6 @@ idea_categories = {
 		slot = unemployment_rate_level
 		slot = society_development_level
 		slot = food_supply_level
-		slot = education_level
-		slot = medical_level
 		slot = corruption_level
 		
 		ledger = civilian

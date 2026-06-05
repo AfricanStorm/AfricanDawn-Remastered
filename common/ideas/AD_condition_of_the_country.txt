@@ -1,13 +1,3 @@
-## Чтобы добавить/обновить новый показатель состояния государства:
-##  0. Подумать, а надо ли оно на самом деле. Если да - добавить в AD_modifier_definitions модификаторы роста (если необходимо)
-## 	1. Добавить в idea_tags в condition_of_the_country слот показателя
-##	2. Прописать здесь законы для показателя, обязательно добавить on_add. Значение индека берете по порядку (последний - 6)
-##	3. Создать в AD_condition_of_the_country_on_actions в on_startup массив global.AD_coc_list_[YOUR_IDX] с токенами нацдухов
-##	   Там же в on_monthly прописать рост/падение для параметра
-##	4. В файле AD_condition_of_the_country_scripted_effects в эффекте AD_cc_list_init объявить ваши нацдухи по аналогии с уже прописанными
-##	5. В файле _AD_condition_of_the_country_scripted_localisation добавить скриптолоку вашему параметру по аналогии с уже прописанными
-##	6. Прописать локу для вашей категории, привязать картинки к вашим нацдухам
-
 ideas = {
 	
 	poverty_level = {
@@ -607,278 +597,6 @@ ideas = {
 		}
 	}
 	
-	education_level = {	
-		law = yes
-		use_list_view = yes
-		
-		AD_no_education = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 4
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_no_education
-						index = 4
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_no_education set in index 4"
-				}
-			}
-			
-			modifier = {
-				research_speed_factor = -0.1
-				AD_personal_value_factor_modifier = -0.25
-			}
-		}
-		
-		AD_primary_education = {
-			removal_cost = -1
-			cancel_if_invalid = no
-			default = yes
-			
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 4
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_primary_education
-						index = 4
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_primary_education set in index 4"
-				}
-			}
-			
-			modifier = {
-				research_speed_factor = -0.05
-			}
-		}
-		
-		AD_secondary_education = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 4
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_secondary_education
-						index = 4
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_secondary_education set in index 4"
-				}
-			}
-			
-			modifier = {
-				research_speed_factor = 0.05
-				AD_personal_value_factor_modifier = 0.25
-			}
-		}
-		
-		AD_higher_education = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 4
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_higher_education
-						index = 4
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_higher_education set in index 4"
-				}
-			}
-			
-			modifier = {
-				research_speed_factor = 0.10
-				AD_personal_value_factor_modifier = 0.5
-				conscription_factor = -0.10
-			}
-		}
-	}
-	
-	medical_level = {
-		law = yes
-		use_list_view = yes
-		
-		AD_no_medcine = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 5
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_no_medcine
-						index = 5
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_no_medcine set in index 5"
-				}
-			}
-			
-			modifier = {
-				monthly_population = -0.15
-				stability_factor = -0.20
-				experience_loss_factor = 0.25
-			}
-		}
-		
-		AD_first_aid = {
-			removal_cost = -1
-			cancel_if_invalid = no
-			default = yes
-			
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 5
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_first_aid
-						index = 5
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_first_aid set in index 5"
-				}
-			}
-			
-			modifier = {
-				monthly_population = -0.05
-				stability_factor = -0.05
-				experience_loss_factor = 0.10
-			}
-		}
-		
-		AD_paid_medcine = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 5
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_paid_medcine
-						index = 5
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_paid_medcine set in index 5"
-				}
-			}
-			
-			modifier = {
-				monthly_population = 0.05
-				stability_factor = 0.05
-				experience_loss_factor = -0.1
-			}
-		}
-		
-		AD_modern_level = {
-			removal_cost = -1
-			cancel_if_invalid = no
-		
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = AD_law_unavailable_tt
-					always = no
-				}
-			}
-			
-			on_add = {
-				ROOT = {
-					remove_from_array = {
-						array = AD_condition_of_the_country_ideas
-						index = 5
-					}
-					add_to_array = { 
-						array = AD_condition_of_the_country_ideas 
-						value = token:AD_modern_level
-						index = 5
-					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea AD_modern_level set in index 5"
-				}
-			}
-			
-			modifier = {
-				monthly_population = 0.10
-				stability_factor = 0.15
-				experience_loss_factor = -0.15
-			}
-		}
-	}
-	
 	corruption_level = {
 		law = yes
 		use_list_view = yes
@@ -898,14 +616,14 @@ ideas = {
 				ROOT = {
 					remove_from_array = {
 						array = AD_condition_of_the_country_ideas
-						index = 6
+						index = 4
 					}
 					add_to_array = { 
 						array = AD_condition_of_the_country_ideas 
 						value = token:extr_corruption
-						index = 6
+						index = 4
 					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea extr_corruption set in index 6"
+					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea extr_corruption set in index 4"
 				}
 			}
 			
@@ -939,14 +657,14 @@ ideas = {
 				ROOT = {
 					remove_from_array = {
 						array = AD_condition_of_the_country_ideas
-						index = 6
+						index = 4
 					}
 					add_to_array = { 
 						array = AD_condition_of_the_country_ideas 
 						value = token:high_corruption
-						index = 6
+						index = 4
 					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea high_corruption set in index 6"
+					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea high_corruption set in index 4"
 				}
 			}
 			
@@ -979,12 +697,12 @@ ideas = {
 				ROOT = {
 					remove_from_array = {
 						array = AD_condition_of_the_country_ideas
-						index = 6
+						index = 4
 					}
 					add_to_array = { 
 						array = AD_condition_of_the_country_ideas 
 						value = token:med_corruption
-						index = 6
+						index = 4
 					}
 					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea med_corruption set in index 4"
 				}
@@ -1013,14 +731,14 @@ ideas = {
 				ROOT = {
 					remove_from_array = {
 						array = AD_condition_of_the_country_ideas
-						index = 6
+						index = 4
 					}
 					add_to_array = { 
 						array = AD_condition_of_the_country_ideas 
 						value = token:low_corruption
-						index = 6
+						index = 4
 					}
-					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea low_corruption set in index 6"
+					log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): AD_condition_of_the_country: idea low_corruption set in index 4"
 				}
 			}
 			

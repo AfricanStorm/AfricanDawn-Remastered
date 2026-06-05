@@ -1,40 +1,25 @@
 characters = {
-	BIA_Provisional_Government = {
-		name = BIA_Provisional_Government
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/BIA/BIA_Provisional_Government.dds"
-			}
-		}
-		country_leader = {
-			desc = "POLITICS_BIA_PROVISIONAL_GOVERNMENT_DESC"
-			ideology = centrism_subtype_right_wing_populism
-		}
-	}
-	BIA_Nnamdi_Kanu = {
+    BIA_Nnamdi_Kanu = {
 		name = BIA_Nnamdi_Kanu
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BIA/BIA_Nnamdi_Kanu.png"
-				small = "gfx/interface/ideas/BIA/BIA_Nnamdi_Kanu.dds"
+			}
+			army = {
+				large = "gfx/leaders/BIA/BIA_Nnamdi_Kanu.png"
 			}
 		}
 		country_leader = {
 			desc = "POLITICS_NNAMDI_KANU_DESC"
 			ideology = centrism_subtype_right_wing_populism
 		}
-	}
-	BIA_Simon_Ekpa = {
-		name = BIA_Simon_Ekpa
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/BIA/BIA_Simon_Ekpa.png"
-				small = "gfx/interface/ideas/BIA/BIA_Simon_Ekpa.dds"
-			}
-		}
-		country_leader = {
-			desc = "POLITICS_SIMON_EKPA_DESC"
-			ideology = centrism_subtype_right_wing_populism
+		field_marshal = {
+			traits = { media_personality }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
 		}
 	}
 }

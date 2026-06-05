@@ -33,7 +33,6 @@ country_event = {
 			set_province_controller = 2273
 			
 			load_oob = "FACT_oob"
-			recruit_character = CHA_Rachid_Mahamat_Tahir       
 			recruit_character = CHA_Mahamat_Mahdi_Ali       
 			promote_character = CHA_Mahamat_Mahdi_Ali  
 			declare_war_on = { target = CHA type = civil_war }

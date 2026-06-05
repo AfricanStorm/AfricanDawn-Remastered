@@ -27,36 +27,25 @@ create_dynamic_country = {
 	copy_tag = DRC
 	reserve_dynamic_country = yes
 	
-	set_cosmetic_tag = DRC_allied_democratic_forces
-	set_popularities = { fundamentalism = 100 }
-	set_politics = { ruling_party = fundamentalism elections_allowed = no }
+	set_cosmetic_tag = DRC_cooperative_for_the_development_of_the_congo
+	set_popularities = { centrism = 100 }
+	set_politics = { ruling_party = centrism elections_allowed = no }
 	set_variable = { AD_fog_source_of_power = 2 }
 	set_variable = { AD_fog_power_structure = 0 }
 	set_country_flag = militia_bandits
-
-	set_party_name = {
-		ideology = fundamentalism
-		long_name = ADF_fundamentalism_party_long
-		name = ADF_fundamentalism_party
-	}
 	
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
-		AD_fundamentalism
 	}
 	
-	transfer_state = 66
-	DRC = {
-		set_province_controller = 392
-		set_province_controller = 1942
-		set_province_controller = 3812
-		set_province_controller = 5214
+	transfer_state = 198
+	DRC = { 
+		set_province_controller = 3807
 	}
-	
-	#set_oob = "ADF_oob"
-	recruit_character = DRC_Musa_Baluku    
-	promote_character = DRC_Musa_Baluku    
+	#set_oob = "CODECO_oob"
+	recruit_character = DRC_Tseni_Adrionzi_Raymond    
+	promote_character = DRC_Tseni_Adrionzi_Raymond    
 	declare_war_on = { target = DRC type = civil_war }
 
 	add_civil_war_target = DRC
@@ -68,48 +57,24 @@ create_dynamic_country = {
 	copy_tag = DRC
 	reserve_dynamic_country = yes
 	
-	set_cosmetic_tag = DRC_cooperative_for_the_development_of_the_congo
-	set_popularities = { centrism = 100 }
-	set_politics = { ruling_party = centrism elections_allowed = no }
+	set_cosmetic_tag = DRC_allied_democratic_forces
+	set_popularities = { fundamentalism = 100 }
+	set_politics = { ruling_party = fundamentalism elections_allowed = no }
 	set_variable = { AD_fog_source_of_power = 2 }
 	set_variable = { AD_fog_power_structure = 0 }
 	set_country_flag = militia_bandits
-
-	set_party_name = {
-		ideology = centrism
-		long_name = CDC_centrism_party_long
-		name = CDC_centrism_party
-	}
 	
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
+		AD_fundamentalism
 	}
 	
-	transfer_state = 67
-	DRC = { 
-		set_province_controller = 42
-		set_province_controller = 182
-		set_province_controller = 209
-		set_province_controller = 975
-		set_province_controller = 990
-		set_province_controller = 1078
-		set_province_controller = 1343
-		set_province_controller = 2110
-		set_province_controller = 3800
-		set_province_controller = 3807
-		set_province_controller = 3833
-		set_province_controller = 3834
-		set_province_controller = 3835
-		set_province_controller = 3836
-		set_province_controller = 3837
-		set_province_controller = 5215
-		set_province_controller = 5216
-		set_province_controller = 5217
-	}
-	#set_oob = "CODECO_oob"
-	recruit_character = DRC_Tseni_Adrionzi_Raymond    
-	promote_character = DRC_Tseni_Adrionzi_Raymond    
+	transfer_state = 197
+	
+	#set_oob = "ADF_oob"
+	recruit_character = DRC_Musa_Baluku    
+	promote_character = DRC_Musa_Baluku    
 	declare_war_on = { target = DRC type = civil_war }
 
 	add_civil_war_target = DRC

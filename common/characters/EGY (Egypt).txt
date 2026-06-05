@@ -1,10 +1,13 @@
 characters = {
+
 	EGY_Abdel_Fattah_el_Sisi = {
 		name = EGY_Abdel_Fattah_el_Sisi
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/EGY/EGY_Abdel_Fattah_el_Sisi.dds"
-				small = "gfx/interface/ideas/EGY/EGY_Abdel_Fattah_el_Sisi.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

@@ -2,7 +2,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "AD_condition_of_the_country_gui"	
 		position = { x = 0 y = 474 } 
-		size = { width = 549 height = 130 }
+		size = { width = 545 height = 130 }
 		clipping = no
 		
 		background ={
@@ -34,9 +34,9 @@ guiTypes = {
 		
 		gridboxtype = {
 			name = "ideas_grid"
-			position = { x = 23 y = 56 }
+			position = { x = 56 y = 56 }
 			size = { width = 100%% height = 100%% }
-			slotsize = { width = 70 height = 64 }
+			slotsize = { width = 90 height = 64 }
 			max_slots = { x = 7 y = 1 }
 			format = "UPPER_LEFT"
 		}
@@ -49,20 +49,20 @@ guiTypes = {
 
 		iconType = {
 			name = "idea_status_down"
-			position = { x = -8 y = -8 }
+			position = { x = -14 y = -8 }
 			spriteType = "GFX_division_priority_icon_strip"
 			frame = 1
 			pdx_tooltip = AD_coc_idea_status_down_tt
 		}
 		iconType = {
 			name = "idea_status_stability"
-			position = { x = -8 y = -8 }
+			position = { x = -14 y = -8 }
 			spriteType = "GFX_division_priority_icon_strip"
 			frame = 2
 		}
 		iconType = {
 			name = "idea_status_up"
-			position = { x = -8 y = 0 }
+			position = { x = -14 y = 0 }
 			spriteType = "GFX_division_priority_icon_strip"
 			frame = 3
 			pdx_tooltip = AD_coc_idea_status_up_tt

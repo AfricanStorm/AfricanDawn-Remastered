@@ -1,7 +1,7 @@
 ideas = {
 	country = {
 		
-		AD_our_lands = {
+		AMB_our_lands = {
 			allowed = { always = no }
 			allowed_civil_war = { is_dynamic_country = yes }
 			removal_cost = -1

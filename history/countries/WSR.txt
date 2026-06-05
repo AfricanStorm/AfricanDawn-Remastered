@@ -35,7 +35,3 @@ starting_train_buffer = 5
 set_research_slots = 0
 set_stability = 0.55
 set_war_support = 1
-
-MRT = {
-	give_military_access = PREV
-}

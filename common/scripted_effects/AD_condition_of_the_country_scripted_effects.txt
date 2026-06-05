@@ -9,8 +9,6 @@ AD_cc_list_open = {
 	log = "[?AD_cc_record_idea_idx]"
 }
 
-## Инициализация состояний государства при старте игры
-# Запускать единожды при старте игры
 AD_cc_list_init = {
 	# poverty_level (0)
 	if = {
@@ -92,43 +90,7 @@ AD_cc_list_init = {
 		add_to_array = { AD_condition_of_the_country_ideas = token:AD_three_meals_a_day_for_the_majority_of_the_population }
 	}
 	
-	# medcine level (4)
-	if = {
-		limit = { has_idea = AD_no_medcine }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_no_medcine }
-	}
-	else_if = {
-		limit = { has_idea = AD_first_aid }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_first_aid }
-	}
-	else_if = {
-		limit = { has_idea = AD_paid_medcine }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_paid_medcine }
-	}
-	else_if = {
-		limit = { has_idea = AD_modern_level }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_modern_level }
-	}
-	
-	# education level (5)
-	if = {
-		limit = { has_idea = AD_no_education }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_no_education }
-	}
-	else_if = {
-		limit = { has_idea = AD_primary_education }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_primary_education }
-	}
-	else_if = {
-		limit = { has_idea = AD_secondary_education }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_secondary_education }
-	}
-	else_if = {
-		limit = { has_idea = AD_higher_education }
-		add_to_array = { AD_condition_of_the_country_ideas = token:AD_higher_education }
-	}
-	
-	# corruption_level (6)
+	# corruption_level (4)
 	if = {
 		limit = { has_idea = extr_corruption }
 		add_to_array = { AD_condition_of_the_country_ideas = token:extr_corruption }

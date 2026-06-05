@@ -37,7 +37,7 @@ scripted_gui = {
 		triggers = {
 			CAR_leader_of_mpc_visible = { THIS = { tag = MPC } }
 			CAR_leader_of_antibalaka_visible = { THIS = { tag = ABK } }
-			CAR_leader_of_central_african_peace_union_visible = { THIS = { tag = UPC } }
+			CAR_leader_of_central_african_peace_union_visible = { THIS = { tag = CAP } }
 			CAR_leader_of_return_recovery_rehabilitation_visible = { THIS = { tag = RRR } }
 			CAR_leader_of_patriotic_movement_for_the_renewal_of_central_africa_visible = { THIS = { tag = RPR } }
 			CAR_leader_of_liberation_movement_for_justice_of_central_africa_visible = { THIS = { tag = MLC } }
@@ -123,25 +123,25 @@ scripted_gui = {
 			GFX_78_MLC_visible = { 78 = { controller = { tag = MLC } } }
 			GFX_80_MLC_visible = { 80 = { controller = { tag = MLC } } }
 			
-			GFX_23_UPC_visible = { 23 = { controller = { tag = UPC } } }
-			GFX_38_UPC_visible = { 38 = { controller = { tag = UPC } } }
-			GFX_39_UPC_visible = { 39 = { controller = { tag = UPC } } }
-			GFX_43_UPC_visible = { 43 = { controller = { tag = UPC } } }
-			GFX_44_UPC_visible = { 44 = { controller = { tag = UPC } } }
-			GFX_45_UPC_visible = { 45 = { controller = { tag = UPC } } }
-			GFX_46_UPC_visible = { 46 = { controller = { tag = UPC } } }
-			GFX_47_UPC_visible = { 47 = { controller = { tag = UPC } } }
-			GFX_48_UPC_visible = { 48 = { controller = { tag = UPC } } }
-			GFX_49_UPC_visible = { 49 = { controller = { tag = UPC } } }
-			GFX_50_UPC_visible = { 50 = { controller = { tag = UPC } } }
-			GFX_51_UPC_visible = { 51 = { controller = { tag = UPC } } }
-			GFX_53_UPC_visible = { 53 = { controller = { tag = UPC } } }
-			GFX_54_UPC_visible = { 54 = { controller = { tag = UPC } } }
-			GFX_56_UPC_visible = { 56 = { controller = { tag = UPC } } }
-			GFX_60_UPC_visible = { 60 = { controller = { tag = UPC } } }
-			GFX_76_UPC_visible = { 76 = { controller = { tag = UPC } } }
-			GFX_78_UPC_visible = { 78 = { controller = { tag = UPC } } }
-			GFX_80_UPC_visible = { 80 = { controller = { tag = UPC } } }
+			GFX_23_CAP_visible = { 23 = { controller = { tag = CAP } } }
+			GFX_38_CAP_visible = { 38 = { controller = { tag = CAP } } }
+			GFX_39_CAP_visible = { 39 = { controller = { tag = CAP } } }
+			GFX_43_CAP_visible = { 43 = { controller = { tag = CAP } } }
+			GFX_44_CAP_visible = { 44 = { controller = { tag = CAP } } }
+			GFX_45_CAP_visible = { 45 = { controller = { tag = CAP } } }
+			GFX_46_CAP_visible = { 46 = { controller = { tag = CAP } } }
+			GFX_47_CAP_visible = { 47 = { controller = { tag = CAP } } }
+			GFX_48_CAP_visible = { 48 = { controller = { tag = CAP } } }
+			GFX_49_CAP_visible = { 49 = { controller = { tag = CAP } } }
+			GFX_50_CAP_visible = { 50 = { controller = { tag = CAP } } }
+			GFX_51_CAP_visible = { 51 = { controller = { tag = CAP } } }
+			GFX_53_CAP_visible = { 53 = { controller = { tag = CAP } } }
+			GFX_54_CAP_visible = { 54 = { controller = { tag = CAP } } }
+			GFX_56_CAP_visible = { 56 = { controller = { tag = CAP } } }
+			GFX_60_CAP_visible = { 60 = { controller = { tag = CAP } } }
+			GFX_76_CAP_visible = { 76 = { controller = { tag = CAP } } }
+			GFX_78_CAP_visible = { 78 = { controller = { tag = CAP } } }
+			GFX_80_CAP_visible = { 80 = { controller = { tag = CAP } } }
 			
 			GFX_23_MPC_visible = { 23 = { controller = { tag = MPC } } }
 			GFX_38_MPC_visible = { 38 = { controller = { tag = MPC } } }

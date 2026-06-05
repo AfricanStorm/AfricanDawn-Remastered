@@ -12,31 +12,45 @@ country_event = {
 		name = AD_NGA.0.a
 		BIA = {
 			transfer_state = 101
-			set_province_controller = 183
-			set_province_controller = 711
-			set_province_controller = 4715
-			set_province_controller = 4716
-			set_province_controller = 4720
-			set_province_controller = 5370
-			set_province_controller = 5373
-			set_province_controller = 5374
+			set_province_controller = 4812
 			declare_war_on = { target = ROOT type = civil_war }
 			add_civil_war_target = ROOT
 			add_ideas = {
 				AD_surrender_limit_spirit_idea
 				AD_lack_of_social_programs
-				AD_our_lands
+				AMB_our_lands
 			}
 			add_manpower = 14000
-			ROOT = { add_civil_war_target = BIA }
-			load_oob = "BIA_uprising_oob"
+			ROOT = {add_civil_war_target = BIA}
+			CMR = {add_civil_war_target = BIA}
+			load_oob = "BIA_oob"
 		}
 		add_threat = 0.07
+		set_province_controller = 4814
+		set_province_controller = 713
+		set_province_controller = 741
+		set_province_controller = 1332
+		set_province_controller = 1589
+		set_province_controller = 2284
+		set_province_controller = 2097
+		set_province_controller = 2353
+		set_province_controller = 3181
+		set_province_controller = 3188
+		set_province_controller = 3225
+		set_province_controller = 3754
 		set_province_controller = 3774
-		set_province_controller = 5350
-		set_province_controller = 5356
-		set_province_controller = 5361
-		set_province_controller = 5368
+		set_province_controller = 3782
+		set_province_controller = 4707
+		set_province_controller = 4708
+		set_province_controller = 4709
+		set_province_controller = 4710
+		set_province_controller = 4711
+		set_province_controller = 4712
+		set_province_controller = 4713
+		set_province_controller = 4718
+		set_province_controller = 4719
+		set_province_controller = 4721
+		set_province_controller = 4722
 	}
 }
 

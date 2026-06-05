@@ -2,7 +2,7 @@ strategic_region={
 	id=43
 	name="STRATEGICREGION_43"
 	provinces={
-		41 363 576 2278 2642 2839 3758 4723 4724 4727 4732 4807 5382 5383 5385 5388 
+		41 363 2278 2642 2839 3758 4723 4724 4727 4732 4807 
 	}
 	weather={
 		period={

@@ -92,13 +92,6 @@ create_dynamic_country = {
 	promote_character = CAR_Mahamat_Al_Khatim
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = MPC_centrism_party_long
-		name = MPC_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -134,13 +127,6 @@ create_dynamic_country = {
 	promote_character = CAR_Maxime_Mokom
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = ABK_centrism_party_long
-		name = ABK_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -197,7 +183,7 @@ create_dynamic_country = {
 	copy_tag = CAR
 	reserve_dynamic_country = yes
 	
-	set_cosmetic_tag = CAR_union_for_peace_in_the_central_african_republic
+	set_cosmetic_tag = CAR_central_african_peace_union
 	set_popularities = { centrism = 100 }
 	set_politics = { ruling_party = centrism elections_allowed = no }
 	set_variable = { AD_fog_source_of_power = 2 }
@@ -209,13 +195,6 @@ create_dynamic_country = {
 	promote_character = CAR_Ali_Darassa
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = UPC_centrism_party_long
-		name = UPC_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -262,13 +241,6 @@ create_dynamic_country = {
 	promote_character = CAR_Bi_Sidi_Souleymane
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = RRR_centrism_party_long
-		name = RRR_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -301,13 +273,6 @@ create_dynamic_country = {
 	promote_character = CAR_Zakaria_Damane
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = RPR_centrism_party_long
-		name = RPR_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -344,13 +309,6 @@ create_dynamic_country = {
 	promote_character = CAR_Abakar_Sabone
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = MLC_centrism_party_long
-		name = MLC_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -379,13 +337,6 @@ create_dynamic_country = {
 	set_country_flag = militia_bandits
 	recruit_character = CAR_Mohammed_Adam
 	promote_character = CAR_Mohammed_Adam
-
-	set_party_name = {
-		ideology = centrism
-		long_name = MSA_centrism_party_long
-		name = MSA_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -415,13 +366,6 @@ create_dynamic_country = {
 	promote_character = CAR_Noureddine_Adam
 	add_to_array = { PREV.CAR_field_commanders_array = THIS }
 	set_variable = { CAR_loyality_for_ccr = 6 }
-
-	set_party_name = {
-		ideology = centrism
-		long_name = FPR_centrism_party_long
-		name = FPR_centrism_party
-	}
-
 	add_ideas = {
 		AD_surrender_limit_spirit_idea
 		AD_lack_of_social_programs
@@ -432,6 +376,7 @@ create_dynamic_country = {
 	transfer_state = 57
 	transfer_state = 58
 	transfer_state = 59
+	transfer_state = 202
 	set_province_controller = 17
 	set_province_controller = 202
 	set_province_controller = 441
@@ -453,11 +398,12 @@ create_dynamic_country = {
 	set_province_controller = 3162
 	set_province_controller = 3417
 	set_province_controller = 3475
+	set_province_controller = 3625
 	set_province_controller = 3726
 	set_province_controller = 3732
 	set_province_controller = 3902
 	set_province_controller = 3911
-	set_province_controller = 5238
+	set_province_controller = 5237
 	set_oob = "FPR_oob"
 	declare_war_on = { target = CAR type = civil_war }
 	add_civil_war_target = CAR

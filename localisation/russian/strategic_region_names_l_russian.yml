@@ -1,98 +1,55 @@
 ﻿l_russian:
  STRATEGICREGION_1: ""
- #Алжирская Народная Демократическая Республика
- STRATEGICREGION_53: "Ахаггар"
- STRATEGICREGION_54: "Восточный Магриб"
- #Республика Бенин
- STRATEGICREGION_36: "Бенин"
- #Буркина-Фасо
- STRATEGICREGION_37: "Буркина-Фасо"
- #Габонская Республика
- STRATEGICREGION_19: "Габон"
- #Республика Гамбия
- STRATEGICREGION_26: "Гамбия"
- #Республика Гана
- STRATEGICREGION_33: "Гана"
- STRATEGICREGION_34: "Западный Тоголенд"
- #Гвинейская Республика
- STRATEGICREGION_29: "Гвинея"
- #Республика Гвинея-Бисау
- STRATEGICREGION_28: "Гвинея-Бисау"
- #Республика Джибути
- STRATEGICREGION_7: "Джибути"
- #Демократическая Республика Конго
  STRATEGICREGION_2: "Восточный Конго"
- #Арабская Республика Египет
- STRATEGICREGION_11: "Египет"
- #Республика Камерун
- STRATEGICREGION_47: "Амбазония"
- STRATEGICREGION_48: "Адамава"
- STRATEGICREGION_49: "Камерун"
- #Республика Кения
+ STRATEGICREGION_3: "Уганда"
  STRATEGICREGION_4: "Кения"
- #Китайская Народная Республика
- #Республика Конго
- STRATEGICREGION_18: "Западный Конго"
- #Республика Кот-д’Ивуар
- STRATEGICREGION_32: "Кот-д'Ивуар"
- #Республика Либерия
- STRATEGICREGION_31: "Либерия"
- #Государство Ливия
+ STRATEGICREGION_5: "Сомали"
+ STRATEGICREGION_6: "Эфиопия"
+ STRATEGICREGION_7: "Джибути"
+ STRATEGICREGION_8: "Эритрея"
+ STRATEGICREGION_9: "Южный Судан"
+ STRATEGICREGION_10: "Судан"
+ STRATEGICREGION_11: "Египет"
+ STRATEGICREGION_12: "Тунис"
  STRATEGICREGION_13: "Киренаика"
  STRATEGICREGION_14: "Феццан"
  STRATEGICREGION_15: "Триполитания"
- #Республика Мали
- STRATEGICREGION_38: "Мали"
- STRATEGICREGION_39: "Азавад"
- #Королевство Марокко
+ STRATEGICREGION_16: "Чад"
+ STRATEGICREGION_17: "Б-Э-Т"
+ STRATEGICREGION_18: "Западный Конго"
+ STRATEGICREGION_19: "Габон"
+ STRATEGICREGION_20: "Сан-Томе"
+ STRATEGICREGION_21: "Экваториальная Гвинея"
  STRATEGICREGION_22: "Западная Сахара"
  STRATEGICREGION_23: "Западный Магриб"
- #Исламская Республика Мавритания
  STRATEGICREGION_24: "Мавритания"
- #Республика Нигер
+ STRATEGICREGION_25: "Сенегал"
+ STRATEGICREGION_26: "Гамбия"
+ STRATEGICREGION_27: "Казаманс"
+ STRATEGICREGION_28: "Гвинея-Бисау"
+ STRATEGICREGION_29: "Гвинея"
+ STRATEGICREGION_30: "Сьерра-Леоне"
+ STRATEGICREGION_31: "Либерия"
+ STRATEGICREGION_32: "Кот Д'Ивуар"
+ STRATEGICREGION_33: "Гана"
+ STRATEGICREGION_34: "Западный Тоголенд"
+ STRATEGICREGION_35: "Того"
+ STRATEGICREGION_36: "Бенин"
+ STRATEGICREGION_37: "Буркина-Фасо"
+ STRATEGICREGION_38: "Мали"
+ STRATEGICREGION_39: "Азавад"
  STRATEGICREGION_40: "Нигер"
  STRATEGICREGION_41: "Аир"
- #Федеративная Республика Нигерия
  STRATEGICREGION_42: "Биафра"
  STRATEGICREGION_43: "Бенин"
  STRATEGICREGION_44: "Ойо"
  STRATEGICREGION_45: "Средний Пояс Нигера"
  STRATEGICREGION_46: "Арева"
- #Российская Федерация
- #Демократическая Республика Сан-Томе и Принсипи
- STRATEGICREGION_20: "Сан-Томе"
- #Республика Сенегал
- STRATEGICREGION_25: "Сенегал"
- STRATEGICREGION_27: "Казаманс"
- #Федеративная Республика Сомали
- STRATEGICREGION_5: "Сомали"
- #Соединённые Штаты Америки
- #Республика Судан
- STRATEGICREGION_10: "Судан"
- #Республика Сьерра-Леоне
- STRATEGICREGION_30: "Сьерра-Леоне"
- #Тоголезская Республика
- STRATEGICREGION_35: "Того"
- #Тунисская Республика
- STRATEGICREGION_12: "Тунис"
- #Республика Турция
- #Республика Уганда
- STRATEGICREGION_3: "Уганда"
- #Французская Республика
- #Центральноафриканская Республика
+ STRATEGICREGION_47: "Амбазония"
+ STRATEGICREGION_48: "Адамава"
+ STRATEGICREGION_49: "Камерун"
  STRATEGICREGION_50: "Логон"
  STRATEGICREGION_51: "Мбому"
  STRATEGICREGION_52: "Убанги"
- #Республика Чад
- STRATEGICREGION_16: "Чад"
- STRATEGICREGION_17: "Б-Э-Т"
- #Государство Эритрея
- STRATEGICREGION_8: "Эритрея"
- #Федеративная Демократическая Республика Эфиопия
- STRATEGICREGION_6: "Эфиопия"
- #Республика Экваториальная Гвинея
- STRATEGICREGION_21: "Экваториальная Гвинея"
- #Республика Южный Судан
- STRATEGICREGION_9: "Экватория"
- STRATEGICREGION_55: "Бахр-эль-Газаль"
- STRATEGICREGION_56: "Большой Верхний Нил"
+ STRATEGICREGION_53: "Ахаггар"
+ STRATEGICREGION_54: "Восточный Магриб"

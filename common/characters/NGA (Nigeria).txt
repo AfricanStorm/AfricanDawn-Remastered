@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/NGA/NGA_Muhammadu_Buhari.dds"
-				small = "gfx/interface/ideas/NGA/NGA_Muhammadu_Buhari.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/NGA/NGA_Bola_Tinubu.dds"
-				small = "gfx/interface/ideas/NGA/NGA_Bola_Tinubu.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

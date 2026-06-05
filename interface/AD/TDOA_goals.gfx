@@ -173,8 +173,8 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/z_goal_MLI_closing_borders.dds"
 	}
 	SpriteType = {
-		name = "GFX_z_goal_MLI_dissolution_of_the_government_of_moctar_ouane"
-		texturefile = "gfx/interface/goals/z_goal_MLI_dissolution_of_the_government_of_moctar_ouane.dds"
+		name = "GFX_z_goal_MLI_dissolution_of_the_government_of_moktar_one"
+		texturefile = "gfx/interface/goals/z_goal_MLI_dissolution_of_the_government_of_moktar_one.dds"
 	}
 	SpriteType = {
 		name = "GFX_z_goal_MLI_extend_the_transition_period"

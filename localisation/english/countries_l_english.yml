@@ -1,204 +1,204 @@
 ﻿l_english:
- #People's Democratic Republic of Algeria
- ALG: "People's Democratic Republic of Algeria"
- ALG_DEF: "Algeria"
- ALG_ADJ: "Algerian"
- #Republic of Benin
- BNN: "Republic of Benin"
- BNN_DEF: "Benin"
- BNN_ADJ: "Beninese"
- #Burkina Faso
- BFA: "Burkina Faso"
- BFA_DEF: "Burkina Faso"
- BFA_ADJ: "Burkina Faso's"
- #Gabonese Republic
- GAB: "Gabonese Republic"
- GAB_DEF: "Gabon"
- GAB_ADJ: "Gabonese"
- #Republic of The Gambia
- GMB: "Republic of The Gambia"
- GMB_DEF: "The Gambia"
- GMB_ADJ: "Gambian"
- #Republic of Ghana
- GHA: "Republic of Ghana"
- GHA_DEF: "Ghana"
- GHA_ADJ: "Ghanaian"
- WTL: "Republic of Western Togoland"
- WTL_DEF: "Western Togoland"
- WTL_ADJ: "Western Togolese"
- #Republic of Guinea
- GNA: "Republic of Guinea"
- GNA_DEF: "Guinea"
- GNA_ADJ: "Guinean"
- #Republic of Guinea-Bissau
- GNB: "Republic of Guinea-Bissau"
- GNB_DEF: "Guinea-Bissau"
- GNB_ADJ: "Guinean"
- #Republic of Djibouti
- DJI: "Republic of Djibouti"
- DJI_DEF: "Djibouti"
- DJI_ADJ: "Djiboutian"
- #Democratic Republic of the Congo
- DRC: "Democratic Republic of the Congo"
- DRC_DEF: "Congo"
- DRC_ADJ: "Congolese"
- #Arab Republic of Egypt
- EGY: "Arab Republic of Egypt"
- EGY_DEF: "Egypt"
- EGY_ADJ: "Egyptian"
- #Kingdom of Spain
- SPA: "Kingdom of Spain"
- SPA_DEF: "Spain"
- SPA_ADJ: "Spanish"
- #Republic of Cameroon
- CMR: "Republic of Cameroon"
- CMR_DEF: "Cameroon"
- CMR_ADJ: "Cameroonian"
- AMB: "Federal Republic of Ambazonia"
- AMB_DEF: "Ambazonia"
- AMB_ADJ: "Ambazonian"
- #Republic of Kenya
- KEN: "Republic of Kenya"
- KEN_DEF: "Kenya"
- KEN_ADJ: "Kenyan"
- #People's Republic of China
- CHI: "People's Republic of China"
- CHI_DEF: "China"
- CHI_ADJ: "Chinese"
- #Republic of the Congo
- COG: "Republic of the Congo"
- COG_DEF: "Congo"
- COG_ADJ: "Congolese"
- #Republic of Cote d'Ivoire
- IVO: "Republic of Cote d'Ivoire"
- IVO_DEF: "Cote d'Ivoire"
- IVO_ADJ: "Cote d'Ivoire's"
- #Republic of Liberia
- LIB: "Republic of Liberia"
- LIB_DEF: "Liberia"
- LIB_ADJ: "Liberian"
- #State of Libya
- LBY: "State of Libya"
- LBY_DEF: "Libya"
- LBY_ADJ: "Libyan"
- GAT: "Ghat Tuareg Militia"
- GAT_DEF: "Ghat"
- GAT_ADJ: "Tuareg's"
- #Republic of Mali
- MLI: "Republic of Mali"
- MLI_DEF: "Mali"
- MLI_ADJ: "Malian"
- #Kingdom of Morocco
- MOR: "Kingdom of Morocco"
- MOR_DEF: "Morocco"
- MOR_ADJ: "Moroccan"
- #Islamic Republic of Mauritania
- MRT: "Islamic Republic of Mauritania"
- MRT_DEF: "Mauritania"
- MRT_ADJ: "Mauritanian"
- #Republic of Niger
- NGR: "Republic of Niger"
- NGR_DEF: "Niger"
- NGR_ADJ: "Nigerien"
- #Federal Republic of Nigeria
- NGA: "Federal Republic of Nigeria"
- NGA_DEF: "Nigeria"
- NGA_ADJ: "Nigerian"
  BIA: "Republic of Biafra"
  BIA_DEF: "Biafra"
  BIA_ADJ: "Biafran"
- BNI: "Republic of Benin"
- BNI_DEF: "Benin"
- BNI_ADJ: "Beninese"
- ARW: "Islamic Republic of Arewa"
- ARW_DEF: "Arewa"
- ARW_ADJ: "Arewa"
- OYO: "Republic of Oduduwa"
- OYO_DEF: "Oduduwa"
- OYO_ADJ: "Oduduwan"
- #Russian Federation
+
+ CHI: "People's Republic of China"
+ CHI_DEF: "China"
+ CHI_ADJ: "Chinese"
+
  RUS: "Russian Federation"
  RUS_DEF: "Russia"
  RUS_ADJ: "Russian"
- #Democratic Republic of Sao Tome and Principe
- SNT: "Democratic Republic of Sao Tome and Principe"
- SNT_DEF: "Sao Tome and Principe"
- SNT_ADJ: "Sao Tome and Principe's"
- #Sahrawi Arab Democratic Republic
- WSR: "Sahrawi Arab Democratic Republic"
- WSR_DEF: "Sahrawi Republic"
- WSR_ADJ: "Sahrawi"
- #Republic of Senegal
- SEN: "Republic of Senegal"
- SEN_DEF: "Senegal"
- SEN_ADJ: "Senegal's"
- CSM: "Democratic Republic of Casamance"
- CSM_DEF: "Casamance"
- CSM_ADJ: "Casamance's"
- #Federal Republic of Somalia
- SOM: "Federal Republic of Somalia"
- SOM_DEF: "Somalia"
- SOM_ADJ: "Somalian"
- #United States of America
+
  USA: "United States of America"
  USA_DEF: "USA"
  USA_ADJ: "American"
- #Republic of Sudan
- SUD: "Republic of Sudan"
- SUD_DEF: "Sudan"
- SUD_ADJ: "Sudanese"
- #Republic of Sierra Leone
- SIE: "Republic of Sierra Leone"
- SIE_DEF: "Sierra Leone"
- SIE_ADJ: "Sierra Leonean"
- #Togolese Republic
- TOG: "Togolese Republic"
- TOG_DEF: "Togo"
- TOG_ADJ: "Togolese"
- #Republic of Tunisia
- TUN: "Republic of Tunisia"
- TUN_DEF: "Tunisia"
- TUN_ADJ: "Tunisian"
- #Republic of Turkey
- TUR: "Republic of Turkey"
- TUR_DEF: "Turkey"
- TUR_ADJ: "Turkish"
- #Republic of Uganda
- UGA: "Republic of Uganda"
- UGA_DEF: "Uganda"
- UGA_ADJ: "Ugandan"
- #United Nations
- UNS: "United Nations"
- UNS_DEF: "UN"
- UNS_ADJ: "UN's"
- #French Republic
+
  FRA: "French Republic"
  FRA_DEF: "France"
  FRA_ADJ: "French"
- #Central African Republic
+
+ ALG: "People's Democratic Republic of Algeria"
+ ALG_DEF: "Algeria"
+ ALG_ADJ: "Algerian"
+
+ BFA: "Burkina Faso"
+ BFA_DEF: "Burkina Faso"
+ BFA_ADJ: "Burkina Faso's"
+
+ LBY: "State of Libya"
+ LBY_DEF: "Libya"
+ LBY_ADJ: "Libyan"
+
+ GAT: "Ghat Tuareg Militia"
+ GAT_DEF: "Ghat"
+ GAT_ADJ: "Tuareg's"
+
+ BNN: "Republic of Benin"
+ BNN_DEF: "Benin"
+ BNN_ADJ: "Beninese"
+
+ TOG: "Togolese Republic"
+ TOG_DEF: "Togo"
+ TOG_ADJ: "Togolese"
+
  CAR: "Central African Republic"
  CAR_DEF: "Central African Republic"
  CAR_ADJ: "Central African"
- #Republic of Chad
+
+ CMR: "Republic of Cameroon"
+ CMR_DEF: "Cameroon"
+ CMR_ADJ: "Cameroonian"
+
+ NGA: "Federal Republic of Nigeria"
+ NGA_DEF: "Nigeria"
+ NGA_ADJ: "Nigerian"
+
+ GHA: "Republic of Ghana"
+ GHA_DEF: "Ghana"
+ GHA_ADJ: "Ghanaian"
+
+ NGR: "Republic of Niger"
+ NGR_DEF: "Niger"
+ NGR_ADJ: "Nigerien"
+
+ MLI: "Republic of Mali"
+ MLI_DEF: "Mali"
+ MLI_ADJ: "Malian"
+
+ MRT: "Islamic Republic of Mauritania"
+ MRT_DEF: "Mauritania"
+ MRT_ADJ: "Mauritanian"
+
+ MOR: "Kingdom of Morocco"
+ MOR_DEF: "Morocco"
+ MOR_ADJ: "Moroccan"
+
+ LIB: "Republic of Liberia"
+ LIB_DEF: "Liberia"
+ LIB_ADJ: "Liberian"
+
+ GMB: "Republic of The Gambia"
+ GMB_DEF: "The Gambia"
+ GMB_ADJ: "Gambian"
+
+ GNA: "Republic of Guinea"
+ GNA_DEF: "Guinea"
+ GNA_ADJ: "Guinean"
+
+ GNB: "Republic of Guinea-Bissau"
+ GNB_DEF: "Guinea-Bissau"
+ GNB_ADJ: "Guinean"
+
+ WSR: "Sahrawi Arab Democratic Republic"
+ WSR_DEF: "Sahrawi Republic"
+ WSR_ADJ: "Sahrawi"
+
  CHA: "Republic of Chad"
  CHA_DEF: "Chad"
  CHA_ADJ: "Chadian"
- #State of Eritrea
+
+ IVO: "Republic of Cote d'Ivoire"
+ IVO_DEF: "Cote d'Ivoire"
+ IVO_ADJ: "Cote d'Ivoire's"
+
+ SEN: "Republic of Senegal"
+ SEN_DEF: "Senegal"
+ SEN_ADJ: "Senegal's"
+
+ SIE: "Republic of Sierra Leone"
+ SIE_DEF: "Sierra Leone"
+ SIE_ADJ: "Sierra Leonean"
+
+ TUN: "Republic of Tunisia"
+ TUN_DEF: "Tunisia"
+ TUN_ADJ: "Tunisian"
+
+ EGY: "Arab Republic of Egypt"
+ EGY_DEF: "Egypt"
+ EGY_ADJ: "Egyptian"
+
+ SUD: "Republic of Sudan"
+ SUD_DEF: "Sudan"
+ SUD_ADJ: "Sudanese"
+
+ SSD: "Republic of South Sudan"
+ SSD_DEF: "South Sudan"
+ SSD_ADJ: "Sudanese"
+
+ SPA: "Kingdom of Spain"
+ SPA_DEF: "Spain"
+ SPA_ADJ: "Spanish"
+
  ERI: "State of Eritrea"
  ERI_DEF: "Eritrea"
  ERI_ADJ: "Eritrean"
- #Federal Democratic Republic of Ethiopia
+
  ETH: "Federal Democratic Republic of Ethiopia"
  ETH_DEF: "Ethiopia"
  ETH_ADJ: "Ethiopian"
- TIG: "Tigray People's Liberation Front"
- TIG_DEF: "Tigray"
- TIG_ADJ: "Tigray"
- #Republic of Equatorial Guinea
+
+ DJI: "Republic of Djibouti"
+ DJI_DEF: "Djibouti"
+ DJI_ADJ: "Djiboutian"
+
+ SOM: "Federal Republic of Somalia"
+ SOM_DEF: "Somalia"
+ SOM_ADJ: "Somalian"
+
+ KEN: "Republic of Kenya"
+ KEN_DEF: "Kenya"
+ KEN_ADJ: "Kenyan"
+
+ UGA: "Republic of Uganda"
+ UGA_DEF: "Uganda"
+ UGA_ADJ: "Ugandan"
+
+ DRC: "Democratic Republic of the Congo"
+ DRC_DEF: "Congo"
+ DRC_ADJ: "Congolese"
+
+ COG: "Republic of the Congo"
+ COG_DEF: "Congo"
+ COG_ADJ: "Congolese"
+
+ GAB: "Gabonese Republic"
+ GAB_DEF: "Gabon"
+ GAB_ADJ: "Gabonese"
+
  EQG: "Republic of Equatorial Guinea"
  EQG_DEF: "Equatorial Guinea"
  EQG_ADJ: "Guinean"
- #Republic of South Sudan
- SSD: "Republic of South Sudan"
- SSD_DEF: "South Sudan"
- SSD_ADJ: "South Sudanese"
+
+ SNT: "Democratic Republic of Sao Tome and Principe"
+ SNT_DEF: "Sao Tome and Principe"
+ SNT_ADJ: "Sao Tome and Principe's"
+
+ WTL: "Republic of Western Togoland"
+ WTL_DEF: "Western Togoland"
+ WTL_ADJ: "Western Togolese"
+
+ CSM: "Democratic Republic of Casamance"
+ CSM_DEF: "Casamance"
+ CSM_ADJ: "Casamance's"
+
+ ARW: "Islamic Republic of Arewa"
+ ARW_DEF: "Arewa"
+ ARW_ADJ: "Arewa"
+
+ BNI: "Republic of Benin"
+ BNI_DEF: "Benin"
+ BNI_ADJ: "Beninese"
+
+ OYO: "Republic of Oduduwa"
+ OYO_DEF: "Oduduwa"
+ OYO_ADJ: "Oduduwan"
+
+ TUR: "Republic of Turkey"
+ TUR_DEF: "Turkey"
+ TUR_ADJ: "Turkish"
+
+ TIG: "Tigray People's Liberation Front"
+ TIG_DEF: "Tigray"
+ TIG_ADJ: "Tigray"

@@ -1306,8 +1306,8 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): focus MLI_formation_of_the_provisional_government"
 			custom_effect_tooltip = MLI_formation_of_the_provisional_government_tt
-			show_ideas_tooltip = MLI_Moctar_Ouane
-			hidden_effect = { add_ideas = MLI_Moctar_Ouane }
+			show_ideas_tooltip = MLI_Moktar_Yan
+			hidden_effect = { add_ideas = MLI_Moktar_Yan }
 			custom_effect_tooltip = empty_line_tooltip
 			effect_tooltip = { remove_mission = MLI_demands_of_the_provisional_government_mission }
 			custom_effect_tooltip = empty_line_tooltip
@@ -1340,8 +1340,8 @@ focus_tree = {
 	}
 	
 	focus = {
-		id = MLI_dissolution_of_the_government_of_moctar_ouane
-		icon = GFX_z_goal_MLI_dissolution_of_the_government_of_moctar_ouane
+		id = MLI_dissolution_of_the_government_of_moktar_one
+		icon = GFX_z_goal_MLI_dissolution_of_the_government_of_moktar_one
 		x = 4
 		y = 1
 		cost = 12.9
@@ -1349,10 +1349,10 @@ focus_tree = {
 		ai_will_do = { factor = 10 }
 		available = {
 			if = {
-				limit = { NOT = { has_country_flag = MLI_dissolution_of_the_government_of_moctar_ouane_UNLOCK_flag } }
+				limit = { NOT = { has_country_flag = MLI_dissolution_of_the_government_of_moktar_one_UNLOCK_flag } }
 				custom_trigger_tooltip = {
 					tooltip = AD_focus_unavailable_tt
-					has_country_flag = MLI_dissolution_of_the_government_of_moctar_ouane_UNLOCK_flag
+					has_country_flag = MLI_dissolution_of_the_government_of_moktar_one_UNLOCK_flag
 				}
 			}
 			has_completed_focus = MLI_formation_of_the_provisional_government
@@ -1361,8 +1361,8 @@ focus_tree = {
 		prerequisite = { focus = MLI_goita_revolution }
 		relative_position_id = MLI_goita_revolution
 		completion_reward = {
-			log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): focus MLI_dissolution_of_the_government_of_moctar_ouane"
-			retire_character = MLI_Moctar_Ouane
+			log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): focus MLI_dissolution_of_the_government_of_moktar_one"
+			retire_character = MLI_Moktar_Yan
 			custom_effect_tooltip = empty_line_tooltip
 			add_ideas = MLI_Shogel_Maiga
 			custom_effect_tooltip = empty_line_tooltip
@@ -1391,7 +1391,7 @@ focus_tree = {
 		available = {  }
 		bypass = {  }
 		prerequisite = { focus = MLI_formation_of_the_provisional_government }
-		prerequisite = { focus = MLI_dissolution_of_the_government_of_moctar_ouane }
+		prerequisite = { focus = MLI_dissolution_of_the_government_of_moktar_one }
 		relative_position_id = MLI_formation_of_the_provisional_government
 		mutually_exclusive = { focus = MLI_compliance_with_ecowas_requirements }
 		completion_reward = {
@@ -1493,10 +1493,10 @@ focus_tree = {
 			custom_effect_tooltip = empty_line_tooltip
 			add_timed_idea = { idea = MLI_transition_to_civilian_rule_idea days = 90 }
 			custom_effect_tooltip = empty_line_tooltip
-			deactivate_advisor = MLI_Moctar_Ouane
+			deactivate_advisor = MLI_Moktar_Yan
 			custom_effect_tooltip = empty_line_tooltip
 			add_country_leader_role = {
-				character = MLI_Moctar_Ouane
+				character = MLI_Moktar_Yan
 				promote_leader = yes
 				country_leader = {
 					ideology = conservatism_subtype_christian_democracy
@@ -2525,8 +2525,6 @@ focus_tree = {
 		completion_reward = {
 			log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): focus MLI_russian_house_in_bamako"
 			add_research_slot = 1
-			custom_effect_tooltip = empty_line_tooltip
-			AD_education_level_grow_effect = yes
 		}
 	}
 }

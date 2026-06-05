@@ -37,7 +37,7 @@ spriteTypes = {		# TODO перенести в папку AD
 	}
 	spriteType = {
 		name = "GFX_portrait_CAR_Mohammed_Adam"
-		texturefile = "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+		texturefile = "gfx/leaders/CAR/CAR_Mohammed_Adam.dds"
 	}
 	spriteType = {
 		name = "GFX_portrait_CAR_Noureddine_Adam"

@@ -1,10 +1,10 @@
-state = {
-	id = 70
-	name = "STATE_70"
-	provinces = {
+state={
+	id=70
+	name="STATE_70"
+	provinces={
 		3859 
 	}
-	history = {
+	history={
 		owner = GAB
 		add_core_of = GAB
 		add_claim_by = EQG
@@ -12,8 +12,8 @@ state = {
 			infrastructure = 1
 		}
 	}
-	manpower = 1000
-	state_category = tiny_island
-	buildings_max_level_factor = 1
-	local_supplies = 0
+	manpower=1000
+	state_category=tiny_island
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
 }

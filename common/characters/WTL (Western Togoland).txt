@@ -1,4 +1,5 @@
 characters = {
+
 	WTL_Provisional_Government = {
 		name = WTL_Provisional_Government
 		portraits = {

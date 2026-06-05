@@ -4,7 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SEN/SEN_Maki_Sall.dds"
-				small = "gfx/interface/ideas/SEN/SEN_Maki_Sall.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -17,7 +19,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/SEN/SEN_Bassirou_Diomaye_Faye.dds"
-				small = "gfx/interface/ideas/SEN/SEN_Bassirou_Diomaye_Faye.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

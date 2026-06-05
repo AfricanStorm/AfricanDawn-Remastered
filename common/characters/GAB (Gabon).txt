@@ -1,10 +1,13 @@
 characters = {
+
 	GAB_Ali_Bongo_Ondimba = {
 		name = GAB_Ali_Bongo_Ondimba
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GAB/GAB_Ali_Bongo_Ondimba.dds"
-				small = "gfx/interface/ideas/GAB/GAB_Ali_Bongo_Ondimba.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -18,7 +21,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/GAB/GAB_Brice_Oligui_Nguema.dds"
-				small = "gfx/interface/ideas/GAB/GAB_Brice_Oligui_Nguema.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

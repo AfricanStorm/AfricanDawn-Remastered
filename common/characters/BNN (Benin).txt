@@ -1,10 +1,13 @@
 characters = {
+
 	BNN_Patrice_Talon = {
 		name = BNN_Patrice_Talon
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/BNN/BNN_Patrice_Talon.dds"
-				small = "gfx/interface/ideas/BNN/BNN_Patrice_Talon.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

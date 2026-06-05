@@ -75,7 +75,7 @@ CAR_field_commanders_category = {
 				country_exists = MLC
 				country_exists = MPC
 				country_exists = RRR
-				country_exists = UPC
+				country_exists = CAP
 			}
 		}
 		available = { NOT = { has_country_flag = CAR_give_free_rein_to_the_ex_seleka_flag } }
@@ -125,7 +125,7 @@ CAR_field_commanders_category = {
 					CAR_loyality_for_ccr_check_effect = yes
 				}
 			}
-			UPC = {
+			CAP = {
 				if = {
 					limit = { exists = yes }
 					add_to_variable = { CAR_loyality_for_ccr = -1 tooltip = CAR_loyality_for_ccr_tt }
@@ -148,7 +148,7 @@ CAR_field_commanders_category = {
 				country_exists = MLC
 				country_exists = MPC
 				country_exists = RRR
-				country_exists = UPC
+				country_exists = CAP
 			}
 		}
 		available = { NOT = { has_country_flag = CAR_threaten_the_islamists_flag } }
@@ -198,7 +198,7 @@ CAR_field_commanders_category = {
 					CAR_loyality_for_ccr_check_effect = yes
 				}
 			}
-			UPC = {
+			CAP = {
 				if = {
 					limit = { exists = yes }
 					add_to_variable = { CAR_loyality_for_ccr = 1 tooltip = CAR_loyality_for_ccr_tt }
@@ -222,7 +222,7 @@ CAR_field_commanders_category = {
 				country_exists = MLC
 				country_exists = MPC
 				country_exists = RRR
-				country_exists = UPC
+				country_exists = CAP
 			}
 		}
 		available = { NOT = { has_country_flag = CAR_conduct_a_joint_patrol_with_the_ex_seleka_flag } }
@@ -279,7 +279,7 @@ CAR_field_commanders_category = {
 					CAR_loyality_for_ccr_check_effect = yes
 				}
 			}
-			UPC = {
+			CAP = {
 				if = {
 					limit = { exists = yes }
 					add_to_variable = { CAR_loyality_for_ccr = -1 tooltip = CAR_loyality_for_ccr_tt }
@@ -303,7 +303,7 @@ CAR_field_commanders_category = {
 				country_exists = MLC
 				country_exists = MPC
 				country_exists = RRR
-				country_exists = UPC
+				country_exists = CAP
 			}
 		}
 		available = { NOT = { has_country_flag = CAR_conduct_a_joint_patrol_with_the_anti_balaka_flag } }
@@ -360,7 +360,7 @@ CAR_field_commanders_category = {
 					CAR_loyality_for_ccr_check_effect = yes
 				}
 			}
-			UPC = {
+			CAP = {
 				if = {
 					limit = { exists = yes }
 					add_to_variable = { CAR_loyality_for_ccr = 1 tooltip = CAR_loyality_for_ccr_tt }
@@ -892,7 +892,7 @@ CAR_civil_war_category = {
 			}
 			every_core_state = {
 				limit = {
-					is_controlled_by = UPC
+					is_controlled_by = CAP
 					NOT = { has_dynamic_modifier = { modifier = CAR_cleansing_from_militants } }
 				}
 				add_dynamic_modifier = {

@@ -1,10 +1,10 @@
 characters = {
+
 	DRC_Felix_Tshisekedi = {
 		name = DRC_Felix_Tshisekedi
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/DRC/DRC_Felix_Tshisekedi.dds"
-				small = "gfx/interface/ideas/DRC/DRC_Felix_Tshisekedi.dds"
 			}
 		}
 		country_leader = {

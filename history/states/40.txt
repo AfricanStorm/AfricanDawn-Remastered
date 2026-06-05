@@ -1,10 +1,11 @@
-state = {
-	id = 40
-	name = "STATE_40"
-	provinces = {
+
+state={
+	id=40
+	name="STATE_40"
+	provinces={
 		2964 3086 3857 
 	}
-	history = {
+	history={
 		owner = EQG
 		add_core_of = EQG
 		victory_points = { 2964 11 }
@@ -14,8 +15,8 @@ state = {
 			2964 = { naval_base = 3 }
 		}
 	}
-	manpower = 596000
-	buildings_max_level_factor = 1
-	state_category = rural
-	local_supplies = 0
+	manpower=596000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
 }

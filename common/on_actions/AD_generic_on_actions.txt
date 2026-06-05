@@ -52,9 +52,209 @@ on_actions = {
 					add_ideas = high_corruption
 				}
 			}
+
+			############################################### 
+			# Животный мир
+
+			create_entity = {
+				entity = hippo_01_entity
+				province = 795              
+				rotation = 17
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 941
+				rotation = 298
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 235
+				rotation = 85
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 4922
+				rotation = 221
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 4618
+				rotation = 35
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 4610
+				rotation = 150
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 4702
+				rotation = 310
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 956
+				rotation = 6
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 3151
+				rotation = 277
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 899
+				rotation = 190
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 3669
+				rotation = 93
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 929
+				rotation = 12
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 3135
+				rotation = 245
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 2942
+				rotation = 78
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 2011
+				rotation = 333
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 2443
+				rotation = 166
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1966
+				rotation = 29
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 3100
+				rotation = 210
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1863
+				rotation = 350
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1748
+				rotation = 105
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1479
+				rotation = 260
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 3864
+				rotation = 44
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1035
+				rotation = 188
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 2580
+				rotation = 315
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 593
+				rotation = 55
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 1509
+				rotation = 230
+				scale = 1
+				min_zoom = 0
+			}
+			create_entity = {
+				entity = hippo_01_entity
+				province = 2122
+				rotation = 11
+				scale = 1
+				min_zoom = 0
+			}
+			#create_entity = {
+			#	entity = croc_entity
+			#	province = 2122
+			#	rotation = -1.5
+			#	scale = 1
+			#	min_zoom = 0
+			#}
 			add_threat = 0.19
 			##стартпак Нигерии 
-			NGA = { country_event = { id = AD_NGA.0 days = 300 } }
+			NGA = { country_event = { id = AD_NGA.0 days = 346 } }
 			ISS = { country_event = { id = AD_ISS.0 days = 594 } }
 			##стартпак Судана
 			SUD = { country_event = { id = AD_SUD.0 days = 1200 } }

@@ -28,18 +28,6 @@ defined_text = {
 		trigger = {
 			check_variable = { AD_cc_idea_idx = 4 }
 		}
-		localization_key = medical_level
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_idea_idx = 5 }
-		}
-		localization_key = education_level
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_idea_idx = 6 }
-		}
 		localization_key = corruption_level
 	}
 }
@@ -69,18 +57,6 @@ defined_text = {
 			check_variable = { AD_cc_idea_idx = 3 }
 		}
 		localization_key = AD_coc_idea_status_food_supply
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_idea_idx = 4 }
-		}
-		localization_key = AD_coc_idea_status_education_level
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_idea_idx = 5 }
-		}
-		localization_key = AD_coc_idea_status_medical_level
 	}
 }
 
@@ -113,18 +89,6 @@ defined_text = {
 	text = {
 		trigger = {
 			check_variable = { AD_cc_record_idea_idx = 4 }
-		}
-		localization_key = medical_level
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_record_idea_idx = 5 }
-		}
-		localization_key = education_level
-	}
-	text = {
-		trigger = {
-			check_variable = { AD_cc_record_idea_idx = 6 }
 		}
 		localization_key = corruption_level
 	}

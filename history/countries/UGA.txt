@@ -36,10 +36,7 @@ create_dynamic_country = {
 		UGA_lord_resistance_army_idea
 		AD_lack_of_social_programs
 	}
-	set_capital = {
-		state = 77
-		remember_old_capital = no
-	}
+	
 	transfer_state = 77
 	transfer_state = 193
 	transfer_state = 194

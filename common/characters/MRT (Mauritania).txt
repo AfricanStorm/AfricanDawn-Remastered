@@ -1,10 +1,13 @@
 characters = {
+
 	MRT_Mohamed_Ould_Ghazouani = {
 		name = MRT_Mohamed_Ould_Ghazouani
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/MRT/MRT_Mohamed_Ould_Ghazouani.dds"
-				small = "gfx/interface/ideas/MRT/MRT_Mohamed_Ould_Ghazouani.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

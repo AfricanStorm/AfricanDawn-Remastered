@@ -25,7 +25,7 @@ ideas = {
 				defense_bonus_against = 1
 			}
 			targeted_modifier = {
-				tag = UPC
+				tag = CAP
 				attack_bonus_against = -2
 				defense_bonus_against = 1
 			}

@@ -5,7 +5,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/LBY/LBY_Mohamed_al_Menfi.dds"
-				small = "gfx/interface/ideas/LBY/LBY_Mohamed_al_Menfi.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -19,11 +21,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/LBY/LBY_Khalifa_Haftar.dds"
-				small = "gfx/interface/ideas/LBY/LBY_Khalifa_Haftar.dds"
 			}
 			army = {
 				large = "gfx/leaders/LBY/LBY_Khalifa_Haftar.dds"
-				small = "gfx/interface/ideas/LBY/LBY_Khalifa_Haftar.dds"
 			}
 		}
 		country_leader = {
@@ -45,7 +45,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/LBY/LBY_Fayez_al_Sarraj.dds"
-				small = "gfx/interface/ideas/LBY/LBY_Fayez_al_Sarraj.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {
@@ -59,7 +61,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/LBY/LBY_Issa_Abdel_Majid_Mansur.dds"
-				small = "gfx/interface/ideas/LBY/LBY_Issa_Abdel_Majid_Mansur.dds"
+			}
+			army = {
+				large = "gfx/leaders/LBY/LBY_Issa_Abdel_Majid_Mansur.dds"
 			}
 		}
 		country_leader = {

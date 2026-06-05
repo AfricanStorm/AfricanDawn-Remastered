@@ -1,14 +1,14 @@
 characters = {
+
 	EQG_Teodoro_Obiang_Nguema_Mbasogo = {
 		name = EQG_Teodoro_Obiang_Nguema_Mbasogo
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/EQG/EQG_Teodoro_Obiang_Nguema_Mbasogo.dds"
-				small = "gfx/interface/ideas/EQG/EQG_Teodoro_Obiang_Nguema_Mbasogo.dds"
 			}
 			army = {
 				large = "gfx/leaders/EQG/EQG_Teodoro_Obiang_Nguema_Mbasogo.dds"
-				small = "gfx/interface/ideas/EQG/EQG_Teodoro_Obiang_Nguema_Mbasogo.dds"
+				small = "gfx/leaders/EQG/EQG_Teodoro_Obiang_Nguema_Mbasogo_small.dds"
 			}
 		}
 		country_leader = {
@@ -31,6 +31,8 @@ characters = {
 		portraits = {
 			civilian = {
 				large =  "gfx/leaders/ALL/ALL_Generic_land_1.dds"
+			}
+			army = {
 				small = "gfx/leaders/ALL/ALL_Generic_land_1_small.dds"
 			}
 		}
@@ -46,6 +48,8 @@ characters = {
 		portraits = {
 			civilian = {
 				large =  "gfx/leaders/ALL/ALL_Generic_land_2.dds"
+			}
+			army = {
 				small = "gfx/leaders/ALL/ALL_Generic_land_2_small.dds"
 			}
 		}
@@ -61,6 +65,8 @@ characters = {
 		portraits = {
 			civilian = {
 				large =  "gfx/leaders/ALL/ALL_Generic_land_3.dds"
+			}
+			army = {
 				small = "gfx/leaders/ALL/ALL_Generic_land_3_small.dds"
 			}
 		}
@@ -323,7 +329,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_EQG_Teodoro_Nguema_Obiang_Manga"
-				small = "gfx/interface/ideas/EQG/EQG_Teodoro_Nguema_Obiang_Manga.dds"
+				small = "gfx/leaders/EQG/EQG_Teodoro_Nguema_Obiang_Manga_small.dds"
 			}
 		}
 		advisor = {
@@ -348,7 +354,7 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "GFX_portrait_EQG_Gabriel_Mbanga_Obiang_Lima"
-				small = "gfx/interface/ideas/EQG/EQG_Gabriel_Mbanga_Obiang_Lima.dds"
+				small = "gfx/leaders/EQG/EQG_Gabriel_Mbanga_Obiang_Lima_small.dds"
 			}
 		}
 		advisor = {

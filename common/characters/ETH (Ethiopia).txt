@@ -1,10 +1,13 @@
 characters = {
+
 	ETH_Abiy_Ahmed = {
 		name = ETH_Abiy_Ahmed
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ETH/ETH_Abiy_Ahmed.dds"
-				small = "gfx/interface/ideas/ETH/ETH_Abiy_Ahmed.dds"
+			}
+			army = {
+				large = "gfx/leaders/To_Be_Added_Portrait.dds"
 			}
 		}
 		country_leader = {

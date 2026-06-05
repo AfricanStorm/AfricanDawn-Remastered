@@ -44,6 +44,7 @@ ideologies = {
 			conservatism_subtype_oligarchic_conservatism = { can_be_randomly_selected = no } # 1
 			conservatism_subtype_despotism = { can_be_randomly_selected = no } # 2
 			conservatism_subtype_anarchy = { can_be_randomly_selected = no } # 3
+			#
 			conservatism_subtype_islamic_democracy = { can_be_randomly_selected = no }
 			conservatism_subtype_christian_democracy = { can_be_randomly_selected = no }
 		}

@@ -1221,28 +1221,28 @@ joint_focus = {
 		if = {
 			limit = { tag = MLI }
 			OR = {
-				NGR = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
-				BFA = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
+				NGR = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
+				BFA = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
 			}
 		}
 		else_if = {
 			limit = { tag = BFA }
 			OR = {
-				MLI = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
-				NGR = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
+				MLI = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
+				NGR = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
 			}
 		}
 		else = {
 			OR = {
-				MLI = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
-				BFA = { has_completed_focus = AD_SSA_we_are_all_brothers_of_the_sahel }
+				MLI = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
+				BFA = { has_completed_focus = AD_SSA_creation_of_the_sahel_states_alliance }
 			}
 		}
 	}
 	prerequisite = { focus = AD_SSA_overcoming_ethnic_contradictions }
 	relative_position_id = AD_SSA_overcoming_ethnic_contradictions
 	completion_reward_joint_originator = {
-		log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): joint focus (originator) AD_SSA_we_are_all_brothers_of_the_sahel"
+		log = "[GetDateText]: [Root.GetName] ([Root.GetTag]): joint focus (originator) AD_SSA_creation_of_the_sahel_states_alliance"
 		custom_effect_tooltip = {
 			localization_key = AD_form_of_government_change_tt
 			FORM = "AD_federation_structure"

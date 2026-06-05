@@ -4,11 +4,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ISW/ISW_Abu_Musab_Umar_Al_Barnawi.dds"
-				small = "gfx/interface/ideas/ISW/ISW_Abu_Musab_Umar_Al_Barnawi.dds"
 			}
 			army = {
 				large = "gfx/leaders/ISW/ISW_Abu_Musab_Umar_Al_Barnawi.dds"
-				small = "gfx/interface/ideas/ISW/ISW_Abu_Musab_Umar_Al_Barnawi.dds"
 			}
 		}
 		country_leader = {
@@ -29,11 +27,9 @@ characters = {
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/ISW/ISW_Abubakar_Shekau.dds"
-				small = "gfx/interface/ideas/ISW/ISW_Abubakar_Shekau.dds"
 			}
 			army = {
 				large = "gfx/leaders/ISW/ISW_Abubakar_Shekau.dds"
-				small = "gfx/interface/ideas/ISW/ISW_Abubakar_Shekau.dds"
 			}
 		}
 		country_leader = {
